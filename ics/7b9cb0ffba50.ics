@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7b9cb0ffba50@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261214T190000
+DTEND;TZID=America/Los_Angeles:20261214T210000
+SUMMARY:The Global History of Psychedelics
+LOCATION:473A Haight St\, 473A Haight St\, San Francisco\, CA 94117\, USA\
+ , San Francisco
+URL:https://luma.com/ej51xp9k
+DESCRIPTION:Discourse\nhttps://luma.com/ej51xp9k\n\n🍄 Humans have been 
+ using psychedelics to alter their consciousness for thousands of years. W
+ hat have we been looking for? Mushrooms\, vines\, cacti\, flowers\, even 
+ toad secretions: cultures around the world have turned to psychedelic sub
+ stances to reach visionary states. Today\, a wave of medical research is 
+ positioning psychedelics as breakthrough treatments for PTSD\, depression
+ \, and other conditions
+END:VEVENT
+END:VCALENDAR

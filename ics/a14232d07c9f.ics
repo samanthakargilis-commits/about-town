@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a14232d07c9f@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Are We Hunting w/ Getaway Dogs
+LOCATION:The Lost Church\, 988 Columbus Ave\, SF\, CA\, SF
+URL:https://sf.funcheap.com/hunting-getaway-dogs/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/hunting-getaway-dogs
+ /\n\n$15 General Admission Doors at 7:30pm. Show from 8:15-10:30pm with o
+ ne intermission ALL AGES Earlybirds! $3 off each ticket when you use the 
+ code earlybird2 at checkout. Offer ends December 6th. Promo Codes are not
+  applicable at the door. Codes are not case sensitive\, but must be typed
+  as one word. Ryan Ayala is Santa Cruz based songwriter who plays ...
+END:VEVENT
+END:VCALENDAR

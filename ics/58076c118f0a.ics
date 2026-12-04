@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:58076c118f0a@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T193000
+DTEND;TZID=America/Los_Angeles:20261204T213000
+SUMMARY:Janet Thornburg: Cognitive Divine
+LOCATION:The Marsh San Francisco\, San Francisco
+URL:https://ma.to/event/janet-thornburg-cognitive-divine-04-dec-2026
+DESCRIPTION:Comedy + Fairs & festivals\nhttps://ma.to/event/janet-thornbur
+ g-cognitive-divine-04-dec-2026\n\nJanet Thornburg performs her award-winn
+ ing solo comedy\, Cognitive Divine\, at The Marsh San Francisco. The show
+  features seven wonderfully opinionated sides of Janet clashing over part
+ ies\, shopping\, writing\, and life choices. It won Best Full-Length Come
+ dy at The Marsh's In Front of Your Eyes Festival 2026. Performances are F
+ ridays at 7:30 PM through December 11. Includes a special opening recepti
+ o
+END:VEVENT
+END:VCALENDAR

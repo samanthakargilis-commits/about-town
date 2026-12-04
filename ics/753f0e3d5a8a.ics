@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:753f0e3d5a8a@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T000000
+DTEND;TZID=America/Los_Angeles:20261204T020000
+SUMMARY:Standup Comedy with Ki' Shae
+LOCATION:San Francisco Trivia & Bingo\, San Francisco
+URL:https://ma.to/event/standup-comedy-with-ki-shae-04-dec-2026
+DESCRIPTION:Comedy\nhttps://ma.to/event/standup-comedy-with-ki-shae-04-dec
+ -2026\n\nDec 4 · San Francisco Trivia & Bingo. Ki' Shae hosts standup co
+ medy. When Friday\, 4 December Add to Calendar Add to Calendar About Ki' 
+ Shae hosts standup comedy. Organisers and promoters San Francisco Trivia 
+ & Bingo Where San Francisco Trivia & Bingo \, San Francisco Open in Googl
+ e Maps
+END:VEVENT
+END:VCALENDAR

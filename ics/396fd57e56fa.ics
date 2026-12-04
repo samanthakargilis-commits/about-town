@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:396fd57e56fa@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T174500
+DTEND;TZID=America/Los_Angeles:20261204T194500
+SUMMARY:Ethan Hillman Live Jazz
+LOCATION:Old Skool Cafe\, 1429 Mendell St\, San Francisco\, San Francisco
+URL:https://ma.to/event/ethan-hillman-live-jazz-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/ethan-hillman-live-jazz-
+ 04-dec-2026\n\nEthan Hillman performs live jazz at Old Skool Cafe\, a sou
+ l food jazz supper club\, during dinner service. Dinner runs 5–9 PM and
+  the music begins at 5:45 PM. The weekly specials for the Wednesday–Sat
+ urday run of December 2–5 include roasted butternut squash soup\, mixed
+  beet and goat cheese salad\, classic mixed seafood cioppino\, and warm a
+ pple cobbler. Reservations are available through the cafe's b
+END:VEVENT
+END:VCALENDAR

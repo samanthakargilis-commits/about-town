@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b467749d231b@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T180000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Tokyo Beatniks Vinyl Happy Hour
+LOCATION:The Knockout\, 3223 Mission St\, San Francisco\, San Francisco
+URL:https://ma.to/event/tokyo-beatniks-vinyl-happy-hour-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/tokyo-beatniks-vinyl-hap
+ py-hour-04-dec-2026\n\nTokyo Beatniks' all-vinyl happy hour at The Knocko
+ ut. The DJ plays 1960s–70s beat\, pop and GS along with shibuya-kei\, r
+ are groove and modern indie-pop\, and a Japanese vinyl pop-up shop carrie
+ s anime soundtracks\, J-pop\, city pop and kayokyoku. Runs 6–9pm\; entr
+ y is free before 8pm.
+END:VEVENT
+END:VCALENDAR

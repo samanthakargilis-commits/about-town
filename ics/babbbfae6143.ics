@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:babbbfae6143@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261205T150000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+SUMMARY:Calle24 Welcomes Pissed Off Moms
+LOCATION:3344 24th Street\, 3344 24th Street\, San Francisco\, San Francis
+ co
+URL:https://ma.to/event/lullabies-in-the-mission-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/lullabies-in-the-mission
+ -05-dec-2026\n\nCalle24 Latino Cultural District welcomes Pissed Off Moms
+  to their new home at 3344 24th Street in the Mission. This public celebr
+ ation features a performance by Diana Gameros in partnership with Noe Mus
+ ic. Diana will sing songs from the Lullaby Project\, in which parents wri
+ te one-of-a-kind lullabies for their little ones together with musicians.
+  Visitors are invited to meet the moms\, see the spac
+END:VEVENT
+END:VCALENDAR

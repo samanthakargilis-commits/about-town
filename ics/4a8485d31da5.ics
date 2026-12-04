@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4a8485d31da5@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T193000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Salsa Lessons & Live Music
+LOCATION:Cigar Bar & Grill / Bochica\, 850 Montgomery St.\, San Francisco\
+ , San Francisco
+URL:https://ma.to/event/salsa-lessons-with-ava-rodolfo-04-dec-2026
+DESCRIPTION:Concerts\nhttps://ma.to/event/salsa-lessons-with-ava-rodolfo-0
+ 4-dec-2026\n\nJoin award-winning instructors Ava Apple & Rodolfo Guzman f
+ or all-levels salsa lessons\; no partner required. Check-in is at 7:00 PM
+ \, with lessons running from 7:30 PM to 9:00 PM. Advance registration is 
+ $14\, with $20 walk-in admission. Following the class\, enjoy live salsa 
+ music from the Bay Area's best orchestras every Friday and Saturday start
+ ing at 9:30 PM. Admission for live music is separate 
+END:VEVENT
+END:VCALENDAR

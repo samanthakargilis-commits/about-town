@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3dcba5433064@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261204T120000
+DTEND;TZID=America/Los_Angeles:20261204T133000
+SUMMARY:De-Escalation Training Workshop
+LOCATION:3900 Telegraph Ave\, 3900 Telegraph Ave\, Oakland\, CA\, Oakland
+URL:https://ma.to/event/de-escalation-training-workshop-04-dec-2026
+DESCRIPTION:Oakland\nhttps://ma.to/event/de-escalation-training-workshop-0
+ 4-dec-2026\n\nA free community workshop led by Joey Harrison\, covering d
+ e-escalation training and safety tips on communication\, body language an
+ d decision-making for calming tense situations and preventing conflict wi
+ thout force. The session is co-hosted by the Temescal Telegraph Business 
+ District and Love Haven\, and participants receive complimentary take-hom
+ e materials.
+END:VEVENT
+END:VCALENDAR

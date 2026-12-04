@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6bbe70fc4cd6@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261205T090000
+DTEND;TZID=America/Los_Angeles:20261205T120000
+SUMMARY:Dune Revegetation at Ocean Beach
+LOCATION:Ocean Beach at Judah Street\, San Francisco
+URL:https://ma.to/event/dune-revegetation-at-ocean-beach-05-dec-2026
+DESCRIPTION:Gay / queer\nhttps://ma.to/event/dune-revegetation-at-ocean-be
+ ach-05-dec-2026\n\nSalted Roots\, Queer Surf\, Surfrider and SF Rec & Par
+ k host a morning of dune restoration at Ocean Beach\, planting native dun
+ e grass and learning about coastal restoration. A few volunteer leads are
+  sought to arrive at 8 AM to help kick things off\; interested people can
+  contact ava@saltedrootssurf.org. Advance sign-up is available through th
+ e organiser's posted link.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1da24d4eb329@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Party In Pacifica
+LOCATION:Winters Tavern\, 1522 Francisco Blvd.\, Pacifica\, CA 94044\, Pac
+ ifica
+URL:https://ma.to/event/party-in-pacifica-04-dec-2026
+DESCRIPTION:Concerts · Pacifica\nhttps://ma.to/event/party-in-pacifica-04
+ -dec-2026\n\nParty In Pacifica is a free\, 21+ live-music bill at Winters
+  Tavern in Pacifica\, also marking Robley D's retirement and a record rel
+ ease for the new LP 'Rock-a-Bye'. Celebrating Bartender Appreciation Day.
+  Lineup: Russian Telegraph (featuring David James\, Beth Custer\, John Ha
+ nes\, Chris Grady\, Keith McArthur\, and Jordan Glasgow) at 7 PM. The Rob
+ ley \;D Variety Show follows at 8 PM\, with a full cast p
+END:VEVENT
+END:VCALENDAR

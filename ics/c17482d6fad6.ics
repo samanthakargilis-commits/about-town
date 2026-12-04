@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c17482d6fad6@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261208T143000
+DTEND;TZID=America/Los_Angeles:20261208T160000
+SUMMARY:SPC Post Training Forum: Harvey
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/spc-post-training-harvey
+DESCRIPTION:Discourse\nhttps://luma.com/spc-post-training-harvey\n\nHow do
+  you bridge the gap between frontier models passing the bar exam and maki
+ ng them good enough to practice real law? Join us for a technical convers
+ ation with Harvey's Adam Sadovsky and Niko Grupen on what it takes to pus
+ h the frontier of vertical AI in the legal domain. We'll get into: Turnin
+ g expert lawyer workflows into data\, environments and reward signals for
+  post-training and RL Evaluati
+END:VEVENT
+END:VCALENDAR

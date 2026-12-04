@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0ccda1005f76@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261205T090000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Sip n’ Zip at SŌHN
+LOCATION:SŌHN\, San Francisco
+URL:https://ma.to/event/sip-n-zip-at-sohn-05-dec-2026
+DESCRIPTION:Dance nights\nhttps://ma.to/event/sip-n-zip-at-sohn-05-dec-202
+ 6\n\nZip and SŌHN host a one-day café takeover at SŌHN in San Francisc
+ o. Guests can enjoy a complimentary drink and two food items\, plus a spe
+ cial drink created with Zip. Limited-edition Sip n’ Zip merch is availa
+ ble to take home\, up to two pieces per guest while supplies last\, with 
+ a live DJ set throughout the day. Everyone is welcome. Entry is first com
+ e\, first served\; an RSVP on Zip’s event page doe
+END:VEVENT
+END:VCALENDAR

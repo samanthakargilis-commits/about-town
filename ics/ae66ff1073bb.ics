@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ae66ff1073bb@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261219T130000
+DTEND;TZID=America/Los_Angeles:20261219T160000
+SUMMARY:Creative Community Mixer Vol. 3
+LOCATION:Jettison Creative\, 47 Jeff Adachi Way San Francisco\, San Franci
+ sco
+URL:https://partiful.com/e/QRtvA98qC88RypABYtVQ
+DESCRIPTION:Craft + Art\nhttps://partiful.com/e/QRtvA98qC88RypABYtVQ\n\n
+ 🎨 Creative Community Mixer Vol. 3 is HERE! Let’s gather together one
+  more time before the end of 2026! We're back for round three! After two 
+ amazing mixers bringing together hundreds of creatives\, artists\, photog
+ raphers\, designers\, and makers\, we're excited to bring everyone togeth
+ er again at Jettison Creative hosted by Jettison Creative and Ted Chin x 
+ Goldie Chan. This time\, we're bringing someth
+END:VEVENT
+END:VCALENDAR

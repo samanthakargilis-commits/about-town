@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8abee42b9015@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Festival of Lessons and Carols
+LOCATION:Memorial Church\, Palo Alto
+URL:https://ma.to/event/festival-of-lessons-and-carols-04-dec-2026
+DESCRIPTION:Fairs & festivals + Singing · Palo Alto\nhttps://ma.to/event/
+ festival-of-lessons-and-carols-04-dec-2026\n\nA service of Advent and Chr
+ istmas readings and music based on the annual Lessons & Carols service at
+  King’s College\, Cambridge. Festive music is sung by the Memorial Chur
+ ch Choir and the Stanford Chamber Chorale. All are welcome\; admission is
+  free. Doors open at 6:30 pm and the service begins at 7:00 pm.
+END:VEVENT
+END:VCALENDAR

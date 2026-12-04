@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4313dae070b8@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Holiday Supper Club - Italian Palestinian Fusion
+LOCATION:Snibspace\, 1088 Branham Ln San Jose\, San Jose
+URL:https://partiful.com/e/2tdwducqFBp14j676ji7
+DESCRIPTION:Discourse · San Jose\nhttps://partiful.com/e/2tdwducqFBp14j67
+ 6ji7\n\nBites by Megg and Snibspace invite you to gather around the table
+  on December 12th at 6pm for a six-course dinner celebrating the unique f
+ usion of Italian and Palestinian cuisine. Rooted in a shared love of food
+  and togetherness\, we're bringing our community together over flavors th
+ at tell a story. Come hungry\, dress for the occasion\, and settle in for
+  a festive evening of conversation and connect
+END:VEVENT
+END:VCALENDAR

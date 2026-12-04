@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5cdb29f5755b@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:The Guardsmen Tree Lot
+LOCATION:Fort Mason Center\, Festival Pavilion\, San Francisco
+URL:https://ma.to/event/the-guardsmen-tree-lot-05-dec-2026
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/the-guardsmen-tree-lot-
+ 05-dec-2026\n\nThe Guardsmen Tree Lot takes place at Fort Mason Center’
+ s Festival Pavilion as a holiday tradition benefiting Bay Area youth. Vis
+ itors can pick out a Christmas tree\, buy food from local food creators\,
+  and support the cause. The food lineup will be announced soon. The tree 
+ lot runs November 28–December 15.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,517 @@
+{
+"source": "Open-Meteo",
+"days": {
+"2026-12-04": {
+"sf": {
+"sun": 0.9,
+"hi": 56,
+"rain": 17,
+"code": 1
+},
+"marin": {
+"sun": 0.91,
+"hi": 58,
+"rain": 16,
+"code": 45
+},
+"peninsula": {
+"sun": 0.88,
+"hi": 58,
+"rain": 24,
+"code": 3
+},
+"eastbay": {
+"sun": 0.9,
+"hi": 56,
+"rain": 8,
+"code": 45
+},
+"sonoma": {
+"sun": 0.95,
+"hi": 58,
+"rain": 19,
+"code": 3
+}
+},
+"2026-12-05": {
+"sf": {
+"sun": 0.8,
+"hi": 57,
+"rain": 1,
+"code": 3
+},
+"marin": {
+"sun": 0.8,
+"hi": 60,
+"rain": 1,
+"code": 3
+},
+"peninsula": {
+"sun": 0.8,
+"hi": 59,
+"rain": 1,
+"code": 3
+},
+"eastbay": {
+"sun": 0.8,
+"hi": 58,
+"rain": 1,
+"code": 3
+},
+"sonoma": {
+"sun": 0.8,
+"hi": 60,
+"rain": 1,
+"code": 3
+}
+},
+"2026-12-06": {
+"sf": {
+"sun": 0.85,
+"hi": 56,
+"rain": 15,
+"code": 65
+},
+"marin": {
+"sun": 0.84,
+"hi": 56,
+"rain": 14,
+"code": 61
+},
+"peninsula": {
+"sun": 0.85,
+"hi": 59,
+"rain": 16,
+"code": 3
+},
+"eastbay": {
+"sun": 0.85,
+"hi": 58,
+"rain": 14,
+"code": 51
+},
+"sonoma": {
+"sun": 0.95,
+"hi": 59,
+"rain": 10,
+"code": 3
+}
+},
+"2026-12-07": {
+"sf": {
+"sun": 0.98,
+"hi": 57,
+"rain": 0,
+"code": 0
+},
+"marin": {
+"sun": 0.98,
+"hi": 60,
+"rain": 0,
+"code": 0
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 60,
+"rain": 0,
+"code": 1
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 60,
+"rain": 0,
+"code": 0
+},
+"sonoma": {
+"sun": 0.98,
+"hi": 64,
+"rain": 0,
+"code": 0
+}
+},
+"2026-12-08": {
+"sf": {
+"sun": 0.98,
+"hi": 60,
+"rain": 0,
+"code": 3
+},
+"marin": {
+"sun": 0.98,
+"hi": 62,
+"rain": 0,
+"code": 3
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 63,
+"rain": 0,
+"code": 3
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 64,
+"rain": 0,
+"code": 3
+},
+"sonoma": {
+"sun": 0.98,
+"hi": 61,
+"rain": 0,
+"code": 3
+}
+},
+"2026-12-09": {
+"sf": {
+"sun": 0.98,
+"hi": 61,
+"rain": 1,
+"code": 3
+},
+"marin": {
+"sun": 0.98,
+"hi": 60,
+"rain": 1,
+"code": 3
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 63,
+"rain": 1,
+"code": 3
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 65,
+"rain": 1,
+"code": 2
+},
+"sonoma": {
+"sun": 0.98,
+"hi": 63,
+"rain": 1,
+"code": 2
+}
+},
+"2026-12-10": {
+"sf": {
+"sun": 0.95,
+"hi": 59,
+"rain": 23,
+"code": 51
+},
+"marin": {
+"sun": 0.94,
+"hi": 64,
+"rain": 22,
+"code": 51
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 62,
+"rain": 16,
+"code": 3
+},
+"eastbay": {
+"sun": 0.95,
+"hi": 62,
+"rain": 19,
+"code": 3
+},
+"sonoma": {
+"sun": 0.97,
+"hi": 64,
+"rain": 16,
+"code": 3
+}
+},
+"2026-12-11": {
+"sf": {
+"sun": 0.98,
+"hi": 56,
+"rain": 20,
+"code": 51
+},
+"marin": {
+"sun": 0.98,
+"hi": 56,
+"rain": 17,
+"code": 51
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 57,
+"rain": 16,
+"code": 3
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 56,
+"rain": 17,
+"code": 51
+},
+"sonoma": {
+"sun": 0.94,
+"hi": 57,
+"rain": 15,
+"code": 3
+}
+},
+"2026-12-12": {
+"sf": {
+"sun": 0.98,
+"hi": 54,
+"rain": 6,
+"code": 3
+},
+"marin": {
+"sun": 0.98,
+"hi": 55,
+"rain": 5,
+"code": 3
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 57,
+"rain": 4,
+"code": 3
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 57,
+"rain": 5,
+"code": 3
+},
+"sonoma": {
+"sun": 0.98,
+"hi": 58,
+"rain": 4,
+"code": 3
+}
+},
+"2026-12-13": {
+"sf": {
+"sun": 0.98,
+"hi": 57,
+"rain": 9,
+"code": 3
+},
+"marin": {
+"sun": 0.98,
+"hi": 60,
+"rain": 7,
+"code": 2
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 59,
+"rain": 6,
+"code": 3
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 58,
+"rain": 7,
+"code": 2
+},
+"sonoma": {
+"sun": 0.97,
+"hi": 60,
+"rain": 5,
+"code": 2
+}
+},
+"2026-12-14": {
+"sf": {
+"sun": 0.98,
+"hi": 59,
+"rain": 6,
+"code": 3
+},
+"marin": {
+"sun": 0.98,
+"hi": 62,
+"rain": 6,
+"code": 3
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 61,
+"rain": 3,
+"code": 3
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 60,
+"rain": 3,
+"code": 2
+},
+"sonoma": {
+"sun": 0.98,
+"hi": 62,
+"rain": 5,
+"code": 2
+}
+},
+"2026-12-15": {
+"sf": {
+"sun": 0.98,
+"hi": 56,
+"rain": 3,
+"code": 1
+},
+"marin": {
+"sun": 0.98,
+"hi": 56,
+"rain": 3,
+"code": 1
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 60,
+"rain": 3,
+"code": 2
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 59,
+"rain": 3,
+"code": 1
+},
+"sonoma": {
+"sun": 0.98,
+"hi": 56,
+"rain": 3,
+"code": 1
+}
+},
+"2026-12-16": {
+"sf": {
+"sun": 0.98,
+"hi": 54,
+"rain": 16,
+"code": 3
+},
+"marin": {
+"sun": 0.98,
+"hi": 54,
+"rain": 16,
+"code": 3
+},
+"peninsula": {
+"sun": 0.98,
+"hi": 58,
+"rain": 15,
+"code": 3
+},
+"eastbay": {
+"sun": 0.98,
+"hi": 57,
+"rain": 16,
+"code": 3
+},
+"sonoma": {
+"sun": 0.98,
+"hi": 57,
+"rain": 16,
+"code": 3
+}
+},
+"2026-12-17": {
+"sf": {
+"sun": 0.58,
+"hi": 55,
+"rain": 19,
+"code": 51
+},
+"marin": {
+"sun": 0.71,
+"hi": 57,
+"rain": 19,
+"code": 3
+},
+"peninsula": {
+"sun": 0.96,
+"hi": 58,
+"rain": 23,
+"code": 51
+},
+"eastbay": {
+"sun": 0.55,
+"hi": 54,
+"rain": 19,
+"code": 3
+},
+"sonoma": {
+"sun": 0.73,
+"hi": 56,
+"rain": 23,
+"code": 3
+}
+},
+"2026-12-18": {
+"sf": {
+"sun": 0.95,
+"hi": 53,
+"rain": 23,
+"code": 3
+},
+"marin": {
+"sun": 0.94,
+"hi": 55,
+"rain": 23,
+"code": 3
+},
+"peninsula": {
+"sun": 0.96,
+"hi": 55,
+"rain": 16,
+"code": 3
+},
+"eastbay": {
+"sun": 0.96,
+"hi": 56,
+"rain": 23,
+"code": 3
+},
+"sonoma": {
+"sun": 0.96,
+"hi": 56,
+"rain": 20,
+"code": 3
+}
+},
+"2026-12-19": {
+"sf": {
+"sun": 0.92,
+"hi": 58,
+"rain": 33,
+"code": 3
+},
+"marin": {
+"sun": 0.91,
+"hi": 58,
+"rain": 33,
+"code": 3
+},
+"peninsula": {
+"sun": 0.93,
+"hi": 60,
+"rain": 25,
+"code": 51
+},
+"eastbay": {
+"sun": 0.89,
+"hi": 58,
+"rain": 33,
+"code": 3
+},
+"sonoma": {
+"sun": 0.82,
+"hi": 58,
+"rain": 30,
+"code": 3
+}
+}
+}
+}

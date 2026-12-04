@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b514adacf7e4@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;TZID=America/Los_Angeles:20270115T193000
+DTEND;TZID=America/Los_Angeles:20270115T213000
+SUMMARY:Gary Gulman’s 7th Hour: An All-New Standup Show
+LOCATION:Presidio Theatre\, 99 Moraga Ave\, San Francisco
+URL:https://www.presidiotheatre.org/ticket-path?EventInstanceId=87601&Show
+ Name=gary-gulmans-7th-hour-an-all-new-standup-show&ShowId=176&performance
+ =1
+DESCRIPTION:Comedy + A walk from home\nhttps://www.presidiotheatre.org/tic
+ ket-path?EventInstanceId=87601&ShowName=gary-gulmans-7th-hour-an-all-new-
+ standup-show&ShowId=176&performance=1\n\nOver 30 years in comedy\, Gary G
+ ulman has established himself as an eminent performer and peerless writer
+ . A product of Boston\, Gulman has been a scholarship col
+END:VEVENT
+END:VCALENDAR

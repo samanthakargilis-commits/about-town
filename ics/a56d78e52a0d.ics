@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a56d78e52a0d@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261206T100000
+DTEND;TZID=America/Los_Angeles:20261206T160000
+SUMMARY:Figure Drawing Marathon
+LOCATION:Monument\, San Francisco
+URL:https://ma.to/event/figure-drawing-marathon-06-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/figure-drawing-marathon-06-dec-2026\n
+ \nSketchboard Co. wraps up their 2026 marathon series at Monument. A fast
+ -paced figure drawing session featuring multiple models and short poses. 
+ This is the third and final fundraiser of the year to support their non-p
+ rofit arts mission. Bring your kit and support local arts.
+END:VEVENT
+END:VCALENDAR

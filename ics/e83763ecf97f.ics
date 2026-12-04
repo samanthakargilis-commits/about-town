@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e83763ecf97f@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;TZID=America/Los_Angeles:20261216T173000
+DTEND;TZID=America/Los_Angeles:20261216T193000
+SUMMARY:SF Fiber Arts Maker's Salon
+LOCATION:1529 Polk Street\, 1529 Polk St\, San Francisco\, CA 94109\, USA\
+ , San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/san-francisco-fiber-arts-makers-salon/events/31
+ 7668152/
+DESCRIPTION:Craft + Discourse\nhttps://www.meetup.com/san-francisco-fiber-
+ arts-makers-salon/events/317668152/\n\nThis gathering of fiber art enthus
+ iasts and beginners is an opportunity to meet new people\, work on a proj
+ ect of your own and/or learn a new fiber art skill. We will offer various
+  beginner's level informal instruction to learn a new modality. We have s
+ upplies on hand to teach anyone who might want to learn to knit or croche
+ t. We will meet every Wednesday\, 5:30pm -7:30pm\, accept those that fall
+  on 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b65832a12a4e@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T193000
+SUMMARY:Free Talk: Catherine Breed on Swimming California’s Entire Coast
+LOCATION:KALW\, 220 Montgomery Street\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/free-talk-catherine-breed-swimming-californias
+ -entire-coast-sf/
+DESCRIPTION:Discourse\nhttps://sf.funcheap.com/free-talk-catherine-breed-s
+ wimming-californias-entire-coast-sf/\n\nThe endurance athlete\, ocean exp
+ lorer & storyteller comes to KALW to discuss her landmark journey swimmin
+ g California’s coastline. Catherine Breed is redefining what modern adv
+ enture can look like — where human performance\, environmental connecti
+ on\, and community impact meet. Earlier this year\, she became the first 
+ person ...
+END:VEVENT
+END:VCALENDAR

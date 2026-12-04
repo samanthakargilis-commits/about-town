@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5d82ceb10f80@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T163000
+DTEND;TZID=America/Los_Angeles:20261204T190000
+SUMMARY:Winter Wonderland Photos with Santa
+LOCATION:Splash Sports Bar's Backyard Patio at Thrive City\, San Francisco
+URL:https://ma.to/event/winter-wonderland-photos-with-santa-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/winter-wonderland-photos
+ -with-santa-04-dec-2026\n\nWinter Wonderland Photos with Santa is a famil
+ y holiday photo opportunity at Splash Sports Bar's Backyard Patio at Thri
+ ve City. Santa Charles is available from 4:30PM to 7PM. RSVP is offered t
+ hrough Thrive City.
+END:VEVENT
+END:VCALENDAR

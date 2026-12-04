@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7a52cfee67bb@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T150000
+SUMMARY:lately’s first pop-up
+LOCATION:1397 46th Ave\, 1397 46th Ave San Francisco\, San Francisco
+URL:https://partiful.com/e/oe4BtdxiLW3MhSk59xxz
+DESCRIPTION:New in your area\nhttps://partiful.com/e/oe4BtdxiLW3MhSk59xxz\
+ n\nwe are excited to announce our first pop-up in collaboration with a fl
+ oral shop called bright moments⭐️ 💌 as it is our first event\, we
+ ’d love to invite you to come support not only us but the other small v
+ endors participating as well (we are one of four). it has been a great st
+ art to our journey and we want to continue creating a community!! this pa
+ rtiful is just to allow us to easily invite peopl
+END:VEVENT
+END:VCALENDAR

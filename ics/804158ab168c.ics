@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:804158ab168c@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Free Winter Market w/ Local Makers + Ceramics Sale (Oakland)
+LOCATION:Kollektiv Clay Studio\, 3911 Piedmont Ave Oakland
+URL:https://sf.funcheap.com/free-winter-market-local-makers-ceramics-sale-
+ oakland/
+DESCRIPTION:Craft + Art · A yearly tradition\nhttps://sf.funcheap.com/fre
+ e-winter-market-local-makers-ceramics-sale-oakland/\n\nJoin us for Kollek
+ tiv’s second annual Winter Market on Sunday\, December 6th at 11am-5pm!
+  Shop a wonderful selection of local artists and makers\, browse our larg
+ e ceramics sale\, and enjoy our annual bake sale fundraiser supporting th
+ e Julie Johnson Scholarship Fund. We can’t wait to ...
+END:VEVENT
+END:VCALENDAR

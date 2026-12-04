@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:48de0a1a1bcd@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261205T160000
+DTEND;TZID=America/Los_Angeles:20261205T180000
+SUMMARY:Meals That Made Us: Film & Panel
+LOCATION:Oakland Asian Cultural Center\, 388 9th Street\, Ste 290\, Oaklan
+ d\, Oakland
+URL:https://ma.to/event/meals-that-made-us-film-panel-05-dec-2026
+DESCRIPTION:Discourse · Oakland\nhttps://ma.to/event/meals-that-made-us-f
+ ilm-panel-05-dec-2026\n\nMeals That Made Us is a screening of director Ni
+ sha Balaram's CAAM-funded digital series about how Asian Americans use fo
+ od to shape identity\, nurture one another and imagine new futures. The p
+ rogramme at Oakland Asian Cultural Center also includes a panel discussio
+ n and a culinary marketplace with early holiday shopping. It runs from 4 
+ to 6 pm\, and admission is free with registration.
+END:VEVENT
+END:VCALENDAR

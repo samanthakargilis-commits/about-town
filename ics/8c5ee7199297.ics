@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8c5ee7199297@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;TZID=America/Los_Angeles:20261205T101500
+DTEND;TZID=America/Los_Angeles:20261205T111500
+SUMMARY:ASL Stories and Songs
+LOCATION:Civic Center Library\, 1188 S. Livermore Ave.\, Livermore\, Liver
+ more
+URL:https://ma.to/event/asl-stories-and-songs-05-dec-2026
+DESCRIPTION:Craft + Reading · Livermore\nhttps://ma.to/event/asl-stories-
+ and-songs-05-dec-2026\n\nAn ASL storytelling and music experience for fam
+ ilies in the Storytime Room at the Civic Center Library in Livermore. A B
+ lack Deaf woman shares favourite books in ASL with artistic performance\,
+  and the audience is invited to learn ASL handshapes and vocabulary. Ms. 
+ Kei-Che leads the storytelling with English voicing by Apryl\, and a craf
+ t activity follows the performance. All ages and all signing l
+END:VEVENT
+END:VCALENDAR

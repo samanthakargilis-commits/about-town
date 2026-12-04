@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1caf909798c4@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T220000
+SUMMARY:MIRRORING
+LOCATION:Berkeley\, CA\, Berkeley
+URL:https://luma.com/ruq6e0x2
+DESCRIPTION:Comedy + Discourse · Berkeley\nhttps://luma.com/ruq6e0x2\n\n
+ “MIRRORING”: Lalin St. Juste and Sandu Ndu Dec 4th @ Open Doors! We w
+ ere born just a day apart and at some point we landed in front of each ot
+ her ~ and thank goodness for that because witnessing our parallels has al
+ ways been so curious\, so cathartic\, so supportive\, so funny\, so tearf
+ ul and so loving We’ve been building as friends and as sisters inside o
+ f our dreams. Years of witnessing each other’
+END:VEVENT
+END:VCALENDAR

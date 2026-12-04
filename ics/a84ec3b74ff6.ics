@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a84ec3b74ff6@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261205T140000
+DTEND;TZID=America/Los_Angeles:20261205T180000
+SUMMARY:Annual Holiday Toy Drive
+LOCATION:African American Art & Culture Complex\, 762 Fulton St\, San Fran
+ cisco\, CA 94102\, San Francisco
+URL:https://ma.to/event/annual-holiday-toy-drive-05-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/annual-holiday-toy-drive-05-dec-2026\
+ n\nAlpha Kappa Alpha Sorority\, Inc. – Delta Zeta Omega Chapter\, in pa
+ rtnership with the San Francisco Black Firefighters\, hosts an afternoon 
+ of holiday cheer\, community and giving back\, themed "Tis the Season for
+  Joy & Jazz." Donations of toys\, dolls and books support children and fa
+ milies in the community. Each Black doll donated earns one raffle ticket\
+ ; those ordering a doll through Amazon should l
+END:VEVENT
+END:VCALENDAR

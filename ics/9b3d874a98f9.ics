@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9b3d874a98f9@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T183000
+DTEND;TZID=America/Los_Angeles:20261204T203000
+SUMMARY:Swirl Circuit\, Pluie & Guests
+LOCATION:Little Green A Plant Bar\, Redwood City\, Redwood City
+URL:https://ma.to/event/swirl-circuit-pluie-guests-04-dec-2026
+DESCRIPTION:Concerts · Redwood City\nhttps://ma.to/event/swirl-circuit-pl
+ uie-guests-04-dec-2026\n\nA four-act live show at Little Green A Plant Ba
+ r in Redwood City on Friday\, December 4\, 2026. Swirl Circuit\, Pluie\, 
+ Rusting and Retrace perform\, with Rusting playing an acoustic set. loose
+  fit garments and ThankFriendly present the show\, which starts at 6:30pm
+ . Admission is $5\, with NOTAFLOF.
+END:VEVENT
+END:VCALENDAR

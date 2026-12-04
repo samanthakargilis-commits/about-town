@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:41899739d7e3@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261213T110000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+SUMMARY:Holiday Craft Fair\, Harvey Milk Center for the Arts
+LOCATION:Harvey Milk Center for the Arts\, 50 Scott St San Francisco\, San
+  Francisco
+URL:https://partiful.com/e/S7tWYwRL50QL2E3wOfOP
+DESCRIPTION:Craft + Fairs & festivals\nhttps://partiful.com/e/S7tWYwRL50QL
+ 2E3wOfOP\n\nThe Harvey Milk Center for the Arts hosts its 9th annual Holi
+ day Craft Fair\, with local artists selling handmade holiday gifts throug
+ hout the center. Family craft activities\, a free photo booth\, and free 
+ hot apple cider. Free admission. This is a recommendation\, not hosted by
+  Partiful - hosted by Harvey Milk Center for the Arts. Learn more using t
+ he link above.
+END:VEVENT
+END:VCALENDAR

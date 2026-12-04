@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:93974e0ebbc7@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261224T150000
+DTEND;TZID=America/Los_Angeles:20261224T170000
+SUMMARY:Sign up for holiday volunteer opportunities
+LOCATION:
+URL:https://www.littlebrotherssf.org/holiday-opportunities
+DESCRIPTION:Featured on Funcheap\nhttps://www.littlebrotherssf.org/holiday
+ -opportunities\n\n. Christmas Eve visits are scheduled for December 24 fr
+ om 1-3 pm\, and Christmas Day visits are December 25 from 11 am-1 pm. Gif
+ t-only deliveries are available December 19-20 from 11 am-4 pm. New volun
+ teers must complete a virtual orientation and background check before par
+ ticipating. At least one person in each group must have completed both. 
+ – Confirmed as of 12/3/2026
+END:VEVENT
+END:VCALENDAR

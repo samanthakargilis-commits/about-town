@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3fba789d1789@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261227T160000
+DTEND;TZID=America/Los_Angeles:20261227T200000
+SUMMARY:Local band showcase\, featuring Secret Emchy Society\, Devoted Fan
+ s\, Funeral Cake\, Sweetwater Black\, Mark Eitzel and more...
+LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, Californi
+ a 94107\, United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6ad56d8015438100015b99a8
+DESCRIPTION:Weird & unusual + Art\nhttps://dice.fm/event/6ad56d80154381000
+ 15b99a8\n\nLocal band showcase! Devoted Fans\, Funeral Cake\, Sweetwater 
+ Black\, Strange Cities\, Sunday Artist\, Mark Eitzel\, Indianna Hale\, Co
+ wboy Beauty Queen and more! The Bottom of the Hill does not use QR codes 
+ for entry. You must present a valid photo ID that matches the name on you
+ r DICE ticket to enter. All ticket transfers must be completed through th
+ e DICE app before the transfer deadline. Instructions
+END:VEVENT
+END:VCALENDAR

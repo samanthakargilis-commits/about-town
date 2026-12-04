@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:30579ac03626@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261205T170000
+DTEND;TZID=America/Los_Angeles:20261205T190000
+SUMMARY:Singles Night Cookie Swap
+LOCATION:Snibspace\, 1088 Branham Ln San Jose\, San Jose
+URL:https://partiful.com/e/hkFWQOJJnJf2usgGySjB
+DESCRIPTION:San Jose\nhttps://partiful.com/e/hkFWQOJJnJf2usgGySjB\n\nSingl
+ es Night Cookie Swap with Bites by Megg Bring a dozen. Take home a mix & 
+ maybe a boo. 🍪💘 Bring the cookies your friends always ask you to ma
+ ke\, or use this as your excuse to try that new recipe you’ve been savi
+ ng. We’ll spend the evening casually meeting each other and swapping co
+ okies. Come solo or bring your single friends! WHAT TO BRING Bring 12 coo
+ kies of one kind. When you arrive\, you’ll
+END:VEVENT
+END:VCALENDAR

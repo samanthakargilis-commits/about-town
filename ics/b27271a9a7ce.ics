@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b27271a9a7ce@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20270114T183000
+DTEND;TZID=America/Los_Angeles:20270114T203000
+SUMMARY:Skee-Ball League Kickoff Party
+LOCATION:Joey the Cat’s Mission Arcade\, 3252 19th St San Francisco\, Sa
+ n Francisco
+URL:https://partiful.com/e/FZsV1HhXRuqgHnC2KhFA
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/FZsV1HhXRuqgHnC2KhFA\
+ n\nGrab your windbreakers folks\, we’re kicking off Skeeson 4: APRÈS-S
+ KEE! New year. New skeeson. Same game. Whether you’re a seasoned roller
+ \, a total rookie\, or just here for the vibes\, consider this your invit
+ e. We’re reuniting the Roller League family\, welcoming fresh faces\, a
+ nd getting everyone ready for another season of Thursday shenanigans.
+END:VEVENT
+END:VCALENDAR

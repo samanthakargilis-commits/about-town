@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5c14d21d695b@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Suzanna Smith Sings Peggy Lee
+LOCATION:Keys Jazz Bistro\, 498 Broadway\, San Francisco\, San Francisco
+URL:https://ma.to/event/suzanna-smith-sings-peggy-lee-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/suzanna-smith-sings-pegg
+ y-lee-04-dec-2026\n\nSuzanna Smith returns to Keys Jazz Bistro with a ste
+ llar ensemble for a night performing the Peggy Lee songbook. Performance 
+ at 7pm. Admission is $40. Tickets are first come\, first served\; arrivin
+ g one hour early is advised to secure a place in line. Will-call check-in
+  uses the last name. The venue is an all-ages jazz club\, and the Bar & L
+ ounge has no cover charge. Happy Hour is held Wed–Sat\, 5–6p
+END:VEVENT
+END:VCALENDAR

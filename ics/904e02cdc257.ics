@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:904e02cdc257@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261211T193000
+DTEND;TZID=America/Los_Angeles:20261211T213000
+SUMMARY:Dark Entries presents: An Evening with JD Slater
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+URL:https://ticketing.uswest.veezi.com/purchase/20552?siteToken=d2atbcege5
+ knqsavntt91g1250
+DESCRIPTION:Gay / queer · Your kind of movie\nhttps://ticketing.uswest.ve
+ ezi.com/purchase/20552?siteToken=d2atbcege5knqsavntt91g1250\n\nRated NC-1
+ 7. Spend an evening with J.D. Slater\, legendary actor\, director\, and c
+ omposer. Sometimes known as “the Lou Reed of gay porn\,” Slater's car
+ eer has transcended all the boundaries of sex. Slater cut his teeth in th
+ e New York punk scene\, even opening for the Talking Heads and Blondie at
+  CBGB with his project Frenzy. A true polymath of the erotic\, he co-foun
+ ded Raging Stallion Studios with Ch
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ced6a6f9af47@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20270127T190000
+DTEND;TZID=America/Los_Angeles:20270127T200000
+SUMMARY:Pico Iyer with Angie Coiro
+LOCATION:Kepler's Books\, 1010 El Camino Real Menlo Park\, CA\, 94025\, Me
+ nlo Park
+URL:https://www.keplers.org/upcoming-events-internal/pico-iyer-2027
+DESCRIPTION:Reading · Menlo Park\nhttps://www.keplers.org/upcoming-events
+ -internal/pico-iyer-2027\n\nKepler’s is overjoyed to welcome Pico Iyer 
+ back to discuss The Messenger in White \, his life-affirming memoir on th
+ e challenges–and unexpected grace–of caregiving and facing mortality 
+ .
+END:VEVENT
+END:VCALENDAR

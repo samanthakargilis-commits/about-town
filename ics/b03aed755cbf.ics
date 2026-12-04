@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b03aed755cbf@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261210T183000
+DTEND;TZID=America/Los_Angeles:20261210T210000
+SUMMARY:Devin Community Meetup
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/ryonl5pn
+DESCRIPTION:Discourse · Thursday evening\nhttps://luma.com/ryonl5pn\n\nCo
+ me hang out with the Devin community! Come spend an evening watching live
+  demos\, building with Devin\, eating pizza\, and meeting other developer
+ s. Bring a project you’re working on\, an idea you’ve been meaning to
+  try\, or just your curiosity. We’ll be giving out Devin credits when y
+ ou arrive so you can open your laptop and jump in. The Cognition team has
+  shipped a lot this fall\, and we want to giv
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2d4b8558a3c7@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T180000
+DTEND;TZID=America/Los_Angeles:20261204T200000
+SUMMARY:Grinch: Whoville's Whos of Change
+LOCATION:Trellis\, 1981 Mission St\, San Francisco
+URL:https://ma.to/event/grinchs-whovilles-whos-of-change-04-dec-2026
+DESCRIPTION:Gay / queer\nhttps://ma.to/event/grinchs-whovilles-whos-of-cha
+ nge-04-dec-2026\n\nThe Grinch: Whoville's Whos of Change is an end-of-yea
+ r community celebration at Trellis\, transformed into Whoville. The event
+  honors local trailblazers\, presents awards\, and looks ahead. Honorees 
+ include Jupiter Peraza\, Voodoo Woman Andrea Horne\, Rev. Dr. Megan Rohre
+ r\, SFCHC/Trans Thrive/TBNC\, Trans March\, Suzanne Ford\, and Ms. Billie
+  Cooper. Hosted by Co-EDs @breonna_mccree and Carlo Gomez. Perf
+END:VEVENT
+END:VCALENDAR

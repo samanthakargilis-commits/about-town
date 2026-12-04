@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9660c6736788@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261215T193000
+DTEND;TZID=America/Los_Angeles:20261215T213000
+SUMMARY:All the details
+LOCATION:
+URL:https://www.instagram.com/p/Df-JFgElTj_/?utm_source=ig_embed&utm_campa
+ ign=loading
+DESCRIPTION:Theatre + Concerts\nhttps://www.instagram.com/p/Df-JFgElTj_/?u
+ tm_source=ig_embed&utm_campaign=loading\n\nThis December 15\, the talente
+ d jazz vocalist visits SFJAZZ’s Miner Stage for the very first time. In
+  this Holiday for Strings session\, she’s teaming up with the Bay Area
+ ’s own Del Sol Quartet for a night of live Christmas music with a youth
+ ful jazz spin full of soul. View this post on Instagram 📍Miner Auditor
+ ium\, SFJAZZ Center\, 201 Franklin St\, Hayes Valley 🗓️ Tuesday Dece
+ mber 15\, 7:30 p.m. 🎟️ Tic
+END:VEVENT
+END:VCALENDAR

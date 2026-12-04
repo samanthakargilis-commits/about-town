@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:39352d284297@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T180000
+DTEND;TZID=America/Los_Angeles:20261204T200000
+SUMMARY:Baharak Khaleghi: Don't Look at Me
+LOCATION:James Flood Building\, James Flood Building\, 870 Market St\, San
+  Francisco\, CA 94102\, USA\, San Francisco
+URL:https://luma.com/5d6ysyxi
+DESCRIPTION:Museum exhibits + Art\nhttps://luma.com/5d6ysyxi\n\nMASS Arts 
+ presents Don't Look at Me\, a new exhibition by Baharak Khaleghi. Don't L
+ ook at Me embraces the discomfort of a revolutionary act. It holds a para
+ dox loosely in both hands: in one\, the anxiety of being genuine in a wor
+ ld not ready to see her\; in the other\, the bold announcement of self\, 
+ with all its intimate secrets. Born in Iran in 1984\, Baharak Khaleghi be
+ gan her practice with street ph
+END:VEVENT
+END:VCALENDAR

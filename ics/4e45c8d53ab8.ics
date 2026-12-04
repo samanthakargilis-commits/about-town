@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4e45c8d53ab8@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261204T220000
+DTEND;TZID=America/Los_Angeles:20261205T000000
+SUMMARY:Let’s Glow SF 2026
+LOCATION:
+URL:https://downtownsf.org/things-to-do/lets-glow-sf#locations
+DESCRIPTION:Craft + Fairs & festivals · Featured on Funcheap\nhttps://dow
+ ntownsf.org/things-to-do/lets-glow-sf#locations\n\nStarting on December 4
+ th\, many historic and iconic buildings in Downtown San Francisco will be
+  illuminated with massive light projections. The display is a holiday tra
+ dition in San Francisco\, turning the city into a festive light show\, us
+ ing major landmarks as the canvas. Let’s Glow will run from December 4 
+ through 13 \, and the light projection festival is free and open to all a
+ ges. The projection
+END:VEVENT
+END:VCALENDAR

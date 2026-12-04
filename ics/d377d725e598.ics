@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d377d725e598@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261216T173000
+DTEND;TZID=America/Los_Angeles:20261216T193000
+SUMMARY:Silent Book Club + Holiday Book Swap
+LOCATION:Sol Botanica\, 1355 Market St San Francisco\, San Francisco
+URL:https://partiful.com/e/axtRDq8nbN8l6Xg3Jh2a
+DESCRIPTION:Reading + Comedy\nhttps://partiful.com/e/axtRDq8nbN8l6Xg3Jh2a\
+ n\nRead and discuss books at Sol Botanica. Bring your current read\, grab
+  some food and drink and connect with fellow book lovers. ❄️ Holiday 
+ Book Swap ❄️ Give a book\, get a book! Bring a gently used book to sw
+ ap and discover your next great read. Celebrate the season by sharing sto
+ ries\, finding new favorites\, and spreading a little bookish cheer. At S
+ ilent Book Club\, there's no assigned reading. All 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:011cbbed4642@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T183000
+DTEND;TZID=America/Los_Angeles:20261204T203000
+SUMMARY:Sakura Benefit Show
+LOCATION:Art Mall Studio\, San Francisco
+URL:https://ma.to/event/sakura-benefit-show-04-dec-2026
+DESCRIPTION:Craft + Art\nhttps://ma.to/event/sakura-benefit-show-04-dec-20
+ 26\n\nA benefit show for Sakura\, a new DIY spot in Oakland\, relocated t
+ o Art Mall Studio. The lineup features G.U.T.C. (Cutting Up the Elephant)
+ \, Christina's Trip\, Evelia (Snowing Out of Season)\, Mox\, and Heavy Li
+ fter. Doors at 6:00 PM\, music at 6:30 PM. Admission is $10\; NOTAFLOF (n
+ o one turned away for lack of funds). Space is limited\; first 15 people 
+ receive a free pin. DM for address.
+END:VEVENT
+END:VCALENDAR

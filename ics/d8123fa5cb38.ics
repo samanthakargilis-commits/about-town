@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d8123fa5cb38@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261205T133000
+DTEND;TZID=America/Los_Angeles:20261205T163000
+SUMMARY:SF Baking Club: Holiday Cookie Swap 🍪🎄❄️
+LOCATION:Dolores Park\, 566 Dolores St San Francisco\, San Francisco
+URL:https://partiful.com/e/7zlY4zP4w3dXHb81pmVk
+DESCRIPTION:New in your area\nhttps://partiful.com/e/7zlY4zP4w3dXHb81pmVk\
+ n\nHi everyone!! SF Baking Club is a new social club for people who love 
+ to bake\, try good food\, and meet new people in the city :) For our firs
+ t meetup\, we’re doing a Holiday Cookie Swap! 🍪🎄❄️ Please bri
+ ng a batch of homemade holiday cookies to share if you’re coming! Bring
+  your favorite recipe\, a family classic\, or try something new. Please b
+ ring a list of the ingredients in your cookies and be sur
+END:VEVENT
+END:VCALENDAR

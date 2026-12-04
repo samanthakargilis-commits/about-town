@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e664d07a4f4a@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Charli XCX + Slayyyter Hyperpop Dance Night (Rickshaw Stop)
+LOCATION:Rickshaw Stop\, 155 Fell Street\, San Francisco\, CA\, San Franci
+ sco
+URL:https://sf.funcheap.com/charli-xcx-slayyyter-hyperpop-dance-night-rick
+ shaw-stop/
+DESCRIPTION:Dance nights\nhttps://sf.funcheap.com/charli-xcx-slayyyter-hyp
+ erpop-dance-night-rickshaw-stop/\n\nWhat the Dance Presents Dance... 4 U:
+  Slayyyter X Charli Xcx Night The Wor$t Party in SF: 🪩 Rickshaw Stop S
+ aturday\, January 2 9 Pm ❤️‍ 18+ Dj @noceanbeach Will Be Spinning Y
+ our Favorite Tracks from Slayyyter & Charli Xcx\, Plus Hyperpop and Club 
+ Anthems from Kim Petras\, Sophie\, Adéla\, Shygirl\, Tinashe\, ...
+END:VEVENT
+END:VCALENDAR

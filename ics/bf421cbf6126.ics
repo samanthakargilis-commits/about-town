@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bf421cbf6126@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T230000
+SUMMARY:Date My Friend (30+)
+LOCATION:The Faight\, 473 Haight St\, SF
+URL:https://partiful.com/e/yJKK8geQUFR01rD9hRsR
+DESCRIPTION:New in your area\nhttps://partiful.com/e/yJKK8geQUFR01rD9hRsR\
+ n\nCome hang out with us for a 30+ night at the Faight! Doors at 7\, even
+ t starts at 8! Pitches run from 8-10pm with a mingling session after 🤍
+  ticket link to be announced or head to our Instagram @datemyfriend.sf to
+  get them now! All singles featured will be 30+ :) want to pitch? Sign up
+  here: https://forms.gle/vQoPK8T18TLWac127 Too shy to be pitched? Grab a 
+ ticket (link in Instagram) and be a specta
+END:VEVENT
+END:VCALENDAR

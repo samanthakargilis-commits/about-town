@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9ef74fff07ff@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20270112T130000
+DTEND;TZID=America/Los_Angeles:20270112T143000
+SUMMARY:Understanding the Range of End-of-Life Choices in California
+LOCATION:JCCSF\, 3200 California Street\, San Francisco
+URL:https://www.jccsf.org/event/understanding-the-range-of-end-of-life-cho
+ ices-in-california/
+DESCRIPTION:Discourse\nhttps://www.jccsf.org/event/understanding-the-range
+ -of-end-of-life-choices-in-california/\n\nWhat does it mean to die on you
+ r own terms in California? Join us for this lecture which will demystify 
+ available healthcare alternatives.
+END:VEVENT
+END:VCALENDAR

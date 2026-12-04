@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2fd1b26c99ab@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261206T100000
+DTEND;TZID=America/Los_Angeles:20261206T120000
+SUMMARY:Excelsior District Cafecito Tour
+LOCATION:Excelsior District\, 4495 Mission St.\, San Francisco
+URL:https://ma.to/event/excelsior-district-cafecito-tour-06-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/excelsior-district-cafec
+ ito-tour-06-dec-2026\n\nMission Lotería hosts a guided coffee tour explo
+ ring Excelsior shops. It is part of the December events across the Missio
+ n\, Calle 24\, and the Excelsior.
+END:VEVENT
+END:VCALENDAR

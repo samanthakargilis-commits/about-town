@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ca36d87fb7fc@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T200000
+DTEND;TZID=America/Los_Angeles:20261205T013000
+SUMMARY:Dance Fridays Salsa Bachata Party
+LOCATION:Space 550\, 550 Barneveld Ave\, San Francisco\, CA 94124\, San Fr
+ ancisco
+URL:https://ma.to/event/dance-fridays-salsa-bachata-party-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/dance-fridays-salsa-bach
+ ata-party-04-dec-2026\n\nSpace 550 presents Dance Fridays\, a salsa and b
+ achata party. Lessons open the night: 8pm Beginners Bachata with Ricardo\
+ , 9pm Beginners Salsa with Ricardo\, and 9pm Intermediate Bachata with gu
+ est instructors Javi and Natalie\, filling in for Kristin. In the salsa r
+ oom\, DJ Goodsho plays 9:45–11pm\, DJ Thiencito 11pm–12am\, and DJ Go
+ odsho 12–1:30am. In the bachata room\, DJ Thiencito plays 9:45–11pm\,
+  DJ 
+END:VEVENT
+END:VCALENDAR

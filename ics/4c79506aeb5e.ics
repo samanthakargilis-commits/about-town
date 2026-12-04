@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4c79506aeb5e@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261225T080000
+DTEND;TZID=America/Los_Angeles:20261225T100000
+SUMMARY:How to Volunteer: City Impact’s Christmas Day Outreach 2026
+LOCATION:
+URL:https://sfcityimpact.com/upcoming-events/christmas-outreach-1
+DESCRIPTION:Featured on Funcheap\nhttps://sfcityimpact.com/upcoming-events
+ /christmas-outreach-1\n\nSpend Christmas Day helping San Francisco City I
+ mpact serve its Tenderloin neighbors. Volunteers will serve warm meals\, 
+ distribute toys and clothing\, share holiday treats\, and celebrate with 
+ local families and residents. It’s a chance to spend the holiday giving
+  back to the community. Friday\, December 25\, 2026 | 8 am to 2 pm | 136 
+ Taylor St.\, San Francisco RSVP online – Confirmed as of 12/3/2026
+END:VEVENT
+END:VCALENDAR

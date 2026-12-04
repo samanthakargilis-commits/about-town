@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f7376f60f781@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Kassa Overall Live at SFJAZZ
+LOCATION:Joe Henderson Lab\, SFJAZZ Center\, San Francisco
+URL:https://ma.to/event/kassa-overall-live-at-sfjazz-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/kassa-overall-live-at-sf
+ jazz-04-dec-2026\n\nKassa Overall performs a live set in the Joe Henderso
+ n Lab at SFJAZZ Center. A drummer\, producer and vocalist\, he draws on j
+ azz roots\, adventurous beats\, electronics and hip-hop\, with material f
+ rom CREAM. That project reimagines hip-hop milestones by The Notorious B.
+ I.G.\, A Tribe Called Quest\, Dr. Dre\, OutKast\, Wu-Tang Clan and others
+ \, exploring the jazz roots running through those tracks. Matt Wo
+END:VEVENT
+END:VCALENDAR

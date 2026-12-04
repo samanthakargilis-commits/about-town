@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9b421fda35b5@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261205T170000
+DTEND;TZID=America/Los_Angeles:20261205T230000
+SUMMARY:Fug Studio Presents: Splanc Launch Party + Studio Fundraiser
+LOCATION:1745 Yosemite Ave\, 1745 Yosemite Ave\, San Francisco\, CA 94124\
+ , USA\, San Francisco
+URL:https://luma.com/3qke9mih
+DESCRIPTION:Writing + Dance nights\nhttps://luma.com/3qke9mih\n\nFug Studi
+ o is throwing a party to launch Splanc\, a new software toolkit for creat
+ ive lighting. At 6:30 PM we’ll launch it live and show what happens whe
+ n the whole room becomes a canvas. Come early to explore the light instal
+ lations. Stay for projection mapping\, lasers\, live poetry that the ligh
+ ts respond to\, DJ sets\, and one bloodthirsty AI. Planned lineup Willow 
+ · Dance + light Halim Madi · Live
+END:VEVENT
+END:VCALENDAR

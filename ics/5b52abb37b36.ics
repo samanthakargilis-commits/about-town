@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5b52abb37b36@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T000000
+DTEND;TZID=America/Los_Angeles:20261204T020000
+SUMMARY:SF Ballet's Nutcracker
+LOCATION:San Francisco\, San Francisco
+URL:https://ma.to/event/sf-ballets-nutcracker-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/sf-ballets-nutcracker-04
+ -dec-2026\n\nA performance of SF Ballet's Nutcracker featuring 220 San Fr
+ ancisco Ballet School students from Level 2 through Trainees onstage. The
+  production is onstage Dec 4\, and tickets are available.
+END:VEVENT
+END:VCALENDAR

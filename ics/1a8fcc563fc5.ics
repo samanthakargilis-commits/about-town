@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1a8fcc563fc5@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T190000
+SUMMARY:Free Holiday Market w/ 40+ SF Makers (Gap Inc. Headquarters)
+LOCATION:Gap Inc. Headquarters\, 2 Folsom Street\, San Francisco\, CA 9410
+ 5\, San Francisco
+URL:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-headquart
+ ers/
+DESCRIPTION:Craft + Fairs & festivals · A yearly tradition\nhttps://sf.fu
+ ncheap.com/free-holiday-market-40-sf-makers-gap-headquarters/\n\nShop wit
+ h purpose\, discover unique handcrafted goods\, and support San Francisco
+ ’s vibrant creative community this holiday season. Nest and Gap Inc. ar
+ e teaming up to host their third annual Holiday Market\, an opportunity t
+ o shop and craft with 40+ local makers\, artists\, and creative entrepren
+ eurs. Join ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:76f66d922130@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T203000
+DTEND;TZID=America/Los_Angeles:20261204T230000
+SUMMARY:Hanna Rifkin & The Handsomes
+LOCATION:The Rite Spot\, 2099 Folsom St.\, San Francisco\, San Francisco
+URL:https://ma.to/event/hanna-rifkin-the-handsomes-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/hanna-rifkin-the-handsom
+ es-04-dec-2026\n\nHanna Rifkin & The Handsomes perform a special XXX-mas 
+ show at The Rite Spot. The 8:30–11:00 pm programme features Christmas s
+ ongs in the first half and rewritten Christmas lyrics described as PG-13 
+ or rated R\, debatably. Admission is free.
+END:VEVENT
+END:VCALENDAR

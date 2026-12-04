@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c69e9bfd0bf7@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T220000
+SUMMARY:Countdown to Glow
+LOCATION:Ferry Building\, San Francisco
+URL:https://ma.to/event/lets-glow-sf-dec-4-04-dec-2026
+DESCRIPTION:Craft + Fairs & festivals\nhttps://ma.to/event/lets-glow-sf-de
+ c-4-04-dec-2026\n\nCountdown to Glow takes place on Harry Bridges Plaza\,
+  launching the Let's Glow SF projection arts festival. Join pre-show fest
+ ivities starting at 6 PM\, including a holiday performance by Gap Inc\, f
+ ree hot chocolate courtesy of SFGate\, and a 7 PM countdown. Following th
+ e countdown\, enjoy the After Glow celebration at the Ferry Building (5
+ –8 PM)\, featuring a silent disco\, free cookie decorating\, hol
+END:VEVENT
+END:VCALENDAR

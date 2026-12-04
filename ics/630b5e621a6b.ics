@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:630b5e621a6b@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+SUMMARY:Sunset Holiday Mercantile
+LOCATION:SF County Fair Building\, 1199 9th Ave San Francisco\, San Franci
+ sco
+URL:https://sunsetmercantilesf.com/sunsetholidaymercantile/
+DESCRIPTION:Craft + Fairs & festivals\nhttps://sunsetmercantilesf.com/suns
+ etholidaymercantile/\n\nThe 11th annual holiday market fills the County F
+ air Building with 100+ makers and vendors\, handmade goods\, vintage clot
+ hing\, food\, and live performances. Sunset Mercantile transforms the San
+  Francisco County Fair Building into a festive market for its 11th annual
+  Holiday Mercantile\, a neighborhood tradition in the Sunset. Browse hand
+ made and unique gifts\, vintage clothing\, and food options\, with 
+END:VEVENT
+END:VCALENDAR

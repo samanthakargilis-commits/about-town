@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ea670ff47e6b@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T210000
+DTEND;TZID=America/Los_Angeles:20261204T230000
+SUMMARY:A Very Merry RECESSION INDICATOR
+LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco\, San Francisc
+ o
+URL:https://ma.to/event/a-very-merry-recession-indicator-04-dec-2026
+DESCRIPTION:Dance nights\nhttps://ma.to/event/a-very-merry-recession-indic
+ ator-04-dec-2026\n\nA Very Merry RECESSION INDICATOR brings a 21+ Christm
+ as dance party to Neck of the Woods. The music spans club pop and EDM fro
+ m Britney\, Kesha\, Gaga\, Charli\, 3oh3\, Avicii\, Doechii\, Pitbull\, R
+ ebecca Black\, Rihanna\, Zedd\, David Guetta\, LMFAO\, Robyn and CRJ. The
+  party starts at 9 pm. Admission is $10 in advance or $15 at the door.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:34a9e610aaf9@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261205T070000
+DTEND;TZID=America/Los_Angeles:20261205T074500
+SUMMARY:Buddha's Enlightenment Ceremony
+LOCATION:San Francisco Zen Center\, City Center\, San Francisco
+URL:https://ma.to/event/buddhas-enlightenment-ceremony-05-dec-2026
+DESCRIPTION:Spirituality + Meditation\nhttps://ma.to/event/buddhas-enlight
+ enment-ceremony-05-dec-2026\n\nThe ceremony commemorates Shakyamuni Buddh
+ a's enlightenment with rhythmic drumming\, the tossing of flower petals\,
+  and a circumambulation of the Buddha Hall. All are welcome.
+END:VEVENT
+END:VCALENDAR

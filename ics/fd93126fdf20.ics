@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fd93126fdf20@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+SUMMARY:2nd Saturday "Not quite a book club" in the Richmond District
+LOCATION:Bazaar Café\, 5927 California St\, San Francisco\, CA San Franci
+ sco\, San Francisco
+URL:https://www.meetup.com/the-san-francisco-not-quite-a-book-club-book-cl
+ ub/events/316434281/
+DESCRIPTION:Reading + Discourse\nhttps://www.meetup.com/the-san-francisco-
+ not-quite-a-book-club-book-club/events/316434281/\n\nHi all\, This will b
+ e the last "Not a book club" meeting at Bazaar Cafe I host for the forese
+ eable future. It's been a joy to host the last 3 years\, but my prioritie
+ s for how I spend my weekend have changed and it's time to step down. The
+  good news 🥳: Denis will continue to host 4th Saturdays at Bazaar (not
+ e that for the December holidays\, he changed it to the 3rd Saturday). Th
+ ank you so much to ev
+END:VEVENT
+END:VCALENDAR

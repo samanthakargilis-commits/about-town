@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:50f2c7f30216@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T000000
+DTEND;TZID=America/Los_Angeles:20261204T020000
+SUMMARY:Snow Globe Bingo Scavenger Hunt
+LOCATION:Inner Sunset\, San Francisco
+URL:https://ma.to/event/snow-globe-bingo-scavenger-hunt-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/snow-globe-bingo-scaveng
+ er-hunt-04-dec-2026\n\nThe Snow Globe Bingo scavenger hunt is available i
+ n participating Inner Sunset shops. Pick up a card inside any participati
+ ng shop\, find the Holiday Stroll snow globe\, and get the square stamped
+ . Five in a row makes a bingo\; a full card adds extra raffle entries. Th
+ e grand prize is a $250 gift card from @maggieandmacs_sf\, plus more priz
+ es from local shops. Everyone who turns in a card gets a thank
+END:VEVENT
+END:VCALENDAR

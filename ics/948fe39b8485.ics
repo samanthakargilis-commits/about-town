@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:948fe39b8485@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Free Guided Silence Retreat + Healing Harp
+LOCATION:Brahma Kumaris Meditation Center\, 401 Baker St.\, San Francisco\
+ , CA\, San Francisco
+URL:https://sf.funcheap.com/free-guided-silence-retreat-healing-harp-sf/
+DESCRIPTION:Spirituality + Meditation\nhttps://sf.funcheap.com/free-guided
+ -silence-retreat-healing-harp-sf/\n\nWelcome the quiet\, rest your spirit
+  in the stillness\, and discover the sun you carried inside all along. Jo
+ in us for Sanctuary of the Self\, a gentle\, fully guided one-day silence
+  retreat at the Brahma Kumaris Meditation Center. Through guided meditati
+ ons\, creative exercises\, mindful eating\, light ...
+END:VEVENT
+END:VCALENDAR

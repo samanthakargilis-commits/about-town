@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e22d9b4e42e2@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T000000
+DTEND;TZID=America/Los_Angeles:20261204T020000
+SUMMARY:Gefen Gallery at Art Miami 2026
+LOCATION:Miami Beach Convention Center\, San Francisco
+URL:https://ma.to/event/gefen-gallery-at-art-miami-2026-04-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/gefen-gallery-at-art-miami-2026-04-de
+ c-2026\n\nGefen Gallery's booth presentation at Art Miami 2026 brings tog
+ ether a curated selection of contemporary paintings and sculptures explor
+ ing the relationship between form\, materiality and perception. The works
+  move between abstraction and figuration\, examining movement\, texture a
+ nd the interplay of light and shadow. The presentation is at Booth AM415.
+END:VEVENT
+END:VCALENDAR

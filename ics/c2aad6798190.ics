@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c2aad6798190@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T220000
+SUMMARY:dorkbot @ TIAT !!! with talks from Ken Goldberg\, Scott Snibbe\, a
+ nd Ahna Girshick
+LOCATION:tiat\, tiat\, 151 Powell St\, San Francisco\, CA 94102\, USA\, Sa
+ n Francisco
+URL:https://luma.com/dorkbot
+DESCRIPTION:Animals + Art\nhttps://luma.com/dorkbot\n\npeople doing strang
+ e things with electricity. Our speakers this time are Ken Goldberg\, Scot
+ t Snibbe\, and Ahna Girshick! More about our speakers: ϟ Ahna Girshick -
+  The Grammar of Seeing: From Nature to Machines What if the way we see th
+ e world is shaped by a hidden visual grammarâ€”one shared with anima
+ ls and machine vision models? Our visual systems evolved to extract meani
+ ngful patterns from natu
+END:VEVENT
+END:VCALENDAR

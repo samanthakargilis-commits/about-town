@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d0375dcf95d7@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T000000
+DTEND;TZID=America/Los_Angeles:20261204T020000
+SUMMARY:MINOTAUR at The Roxie
+LOCATION:The Roxie Theater\, San Francisco
+URL:https://ma.to/event/minotaur-at-the-roxie-04-dec-2026
+DESCRIPTION:Theatre\nhttps://ma.to/event/minotaur-at-the-roxie-04-dec-2026
+ \n\nMINOTAUR begins its run at The Roxie Theater on Friday\, December 4. 
+ Andrey Zvyagintsev directs the film\, which won the Grand Prix at Cannes 
+ and reimagines Claude Chabrol’s THE UNFAITHFUL WIFE amid Russian corpor
+ ate corruption and marital suspicion. France submitted it as its official
+  entry for Best International Feature Film at the 2027 Academy Awards. Ti
+ ckets are available through the Roxie Theat
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:15479f7b16c8@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T200000
+DTEND;TZID=America/Los_Angeles:20261204T230000
+SUMMARY:Moody Goose SF Turns 5: Sip & Shop Party!
+LOCATION:Moody Goose Vintage SF\, 2036 Polk St San Francisco\, San Francis
+ co
+URL:https://partiful.com/e/BFV2bNniDBkRyC8li13G
+DESCRIPTION:Dance nights\nhttps://partiful.com/e/BFV2bNniDBkRyC8li13G\n\nC
+ ome celebrate FIVE years of SF Moody Goose with us!!! :) This RSVP is for
+  Friday 12/4 night's party ONLY! We’re throwing an extra-special party 
+ to celebrate five years with the amazing community that’s grown around 
+ Moody Goose 🎂 It'll be 20% off the entire store while you sip\, shop\,
+  and party!! We’ll have: - Live DJ set by Life Symbols - Free alcoholic
+  + N/A drinks from our generous drink sponsor
+END:VEVENT
+END:VCALENDAR

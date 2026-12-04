@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9aa65dcb53be@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Free 2026 Holiday Model Train Show + Open House (San Leandro)
+LOCATION:San Leandro Historical Railway Society\, 1302 Orchard Ave\, San L
+ eandro\, CA\, San Leandro
+URL:https://sf.funcheap.com/free-2026-holiday-model-train-show-open-house-
+ san-leandro/
+DESCRIPTION:San Leandro\nhttps://sf.funcheap.com/free-2026-holiday-model-t
+ rain-show-open-house-san-leandro/\n\nAll aboard for a weekend of trains\,
+  history\, and holiday fun! Join the San Leandro Historical Railway Socie
+ ty’s Model Train Show & Open House on December 5-6\, 2026. Explore impr
+ essive HO-scale indoor layouts\, enjoy G & O-scale outdoor trains (weathe
+ r permitting)\, shop the porch and ...
+END:VEVENT
+END:VCALENDAR

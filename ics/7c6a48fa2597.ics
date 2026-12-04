@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7c6a48fa2597@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T200000
+SUMMARY:There Are No Accidents: First Look
+LOCATION:Chartreuse by Roje\, San Francisco
+URL:https://ma.to/event/there-are-no-accidents-first-look-04-dec-2026
+DESCRIPTION:Gay / queer + Museum exhibits\nhttps://ma.to/event/there-are-n
+ o-accidents-first-look-04-dec-2026\n\nThere Are No Accidents is John Osgo
+ od's December Artist of the Month exhibition at Chartreuse by Roje. The f
+ irst look takes place during the Castro Art Walk\, offering an early view
+  of Osgood's paintings. His work combines golden yellows and deep teal wi
+ th pink\, orange and plum\, using bold black outlines\, curved forms and 
+ repeating geometric details.
+END:VEVENT
+END:VCALENDAR

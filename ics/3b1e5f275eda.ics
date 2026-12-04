@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3b1e5f275eda@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261206T150000
+DTEND;TZID=America/Los_Angeles:20261206T170000
+SUMMARY:FREE LOVE MEDITATION FOR COLLECTIVE HEALING
+LOCATION:Sol Hot Yoga and Movement\, 910 Columbus Ave\, San Francisco\, CA
+  94133\, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/social-meditations/events/317639040/
+DESCRIPTION:Meditation + Theatre\nhttps://www.meetup.com/social-meditation
+ s/events/317639040/\n\n**A free offering for the community looking for a 
+ space to slow down\, reconnect with our hearts\, and experience the heali
+ ng potential of human connection. The Love meditation is a 5 stage social
+  meditation designed by the Osho Humaniversity institute in the Netherlan
+ ds. This innovative process was developed to tap into an underexplored si
+ de of meditation. While meditation is often experienced as a
+END:VEVENT
+END:VCALENDAR

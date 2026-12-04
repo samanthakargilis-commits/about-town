@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e3d55f061ad9@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261205T193000
+DTEND;TZID=America/Los_Angeles:20261205T213000
+SUMMARY:Jon Schnitzer’s SOMETHING SPOOKY
+LOCATION:Roar Shack Live\, 34 7th St\, San Francisco
+URL:https://ma.to/event/jon-schnitzers-something-spooky-05-dec-2026-1
+DESCRIPTION:Camp & Halloween + Musical theatre\nhttps://ma.to/event/jon-sc
+ hnitzers-something-spooky-05-dec-2026-1\n\nJon Schnitzer’s SOMETHING SP
+ OOKY is a supernatural comedy show co-presented by The Living Earth Show 
+ and Terror Vault\, hosted by Peaches Christ. The event takes place at Roa
+ r Shack Live (34 7th St\, San Francisco). The show features an immersive 
+ entrance by Terror Vault and musical performances by The Living Earth Sho
+ w. The event operates on a pay-what-you-can model\, though advance ticket
+ s are reco
+END:VEVENT
+END:VCALENDAR

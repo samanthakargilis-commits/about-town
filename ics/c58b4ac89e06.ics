@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c58b4ac89e06@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Case for Making Holiday Art Market
+LOCATION:Case for Making\, 4035 Judah Avenue\, San Francisco\, San Francis
+ co
+URL:https://ma.to/event/case-for-making-holiday-art-market-05-dec-2026
+DESCRIPTION:Art + Craft\nhttps://ma.to/event/case-for-making-holiday-art-m
+ arket-05-dec-2026\n\nCase for Making hosts its 2nd Annual Holiday Art Mar
+ ket in the Art Room\, featuring original art and handmade goods from arti
+ sts and makers. The market runs Saturday\, December 5\, 10 AM–4 PM at 4
+ 035 Judah Avenue. Participants include Alexis Joseph\, Sight Study\, Kris
+ ten Morabito\, Rachel Cummings\, Lindsay Stripling\, Cloutier Ceramics\, 
+ Bonui\, Jacqui de Borja\, Studio Claudia\, Cool Your Jets\, Gina Hendry
+END:VEVENT
+END:VCALENDAR

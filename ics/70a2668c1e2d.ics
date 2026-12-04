@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:70a2668c1e2d@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;TZID=America/Los_Angeles:20261212T170000
+DTEND;TZID=America/Los_Angeles:20261212T213000
+SUMMARY:SF Neo-Futurists: Best of The Infinite Wrench 2026
+LOCATION:Z Space's Steindler Stage\, 450 Florida St.\, San Francisco\, CA\
+ , San Francisco
+URL:https://sf.funcheap.com/sf-neo-futurists-best-of-the-infinite-wrench-2
+ 026-dec-11-12/
+DESCRIPTION:Theatre + Weird & unusual · A yearly tradition\nhttps://sf.fu
+ ncheap.com/sf-neo-futurists-best-of-the-infinite-wrench-2026-dec-11-12/\n
+ \nThe 30 best plays of the year by SF’s premiere performance art troupe
+ ! The SF Neo-Futurists are back for their annual performance of the year
+ ’s best plays in The Infinite Wrench: Best of 2025! Named “SF’s pre
+ miere performance art troupe” (48 Hills) & one of ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:13b7be5f079e@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261206T150000
+DTEND;TZID=America/Los_Angeles:20261206T170000
+SUMMARY:Very Marian Advent Prayer Service: Lessons and Carols with Abp. Co
+ rdileone
+LOCATION:Star of the Sea Church\, 4420 Geary Boulevard\, San Francisco\, C
+ A 94118 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/very-marian-advent-prayer-service-lessons
+ -and-carols-with-abp-cordileone-tickets-1711130811319
+DESCRIPTION:Spirituality\nhttps://www.eventbrite.com/e/very-marian-advent-
+ prayer-service-lessons-and-carols-with-abp-cordileone-tickets-17111308113
+ 19\n\nWait with Mary for Christ's coming this Advent featuring two new Gu
+ adalupe carols commissioned by +Cordileone and the Benedict XVI Institute
+END:VEVENT
+END:VCALENDAR

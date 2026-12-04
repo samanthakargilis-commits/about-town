@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:059bfe503a33@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261205T170000
+DTEND;TZID=America/Los_Angeles:20261205T200000
+SUMMARY:Ocean Beach Closing & GIANTS Film
+LOCATION:Harvey Milk Photo Center\, 50 Scott Street\, San Francisco\, San 
+ Francisco
+URL:https://ma.to/event/heavy-water-photo-show-closing-05-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/heavy-water-photo-show-closing-05-dec
+ -2026\n\nClosing night of the Heavy Water Collective Photo Show. The gall
+ ery is open 5–8 PM to view and purchase prints and photo books. GIANTS\
+ , a documentary film by Devin Moren\, screens in the studio room: a 5:30
+ –6:30 PM ticketed screening (limited to 60 seats) and a 7–8 PM open\,
+  come-and-go screening. Gallery access is free. Ticketed screening regist
+ ration is available via the link in the host profile.
+END:VEVENT
+END:VCALENDAR

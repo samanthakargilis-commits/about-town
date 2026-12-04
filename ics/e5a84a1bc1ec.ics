@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e5a84a1bc1ec@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;TZID=America/Los_Angeles:20261204T210000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:moonpie & Alice Stribling DJs
+LOCATION:Monarch (Lounge) SF\, 101 6th st.\, San Francisco
+URL:https://ma.to/event/moonpie-alice-stribling-djs-04-dec-2026
+DESCRIPTION:Theatre + Dance nights\nhttps://ma.to/event/moonpie-alice-stri
+ bling-djs-04-dec-2026\n\nmoonpie and Alice Stribling play a back-to-back 
+ DJ set in the Monarch (Lounge) SF on Friday\, December 4\, 2026\, from 9p
+ m to 2am. The set spans synth\, sleaze and smütty basslines alongside el
+ ectro from all eras. Entry is free\, and the event is 21+.
+END:VEVENT
+END:VCALENDAR

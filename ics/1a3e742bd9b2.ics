@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1a3e742bd9b2@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T000000
+DTEND;TZID=America/Los_Angeles:20261204T020000
+SUMMARY:JOSEPHINE Opening Screening
+LOCATION:The Roxie Theater\, San Francisco
+URL:https://ma.to/event/josephine-opening-screening-04-dec-2026
+DESCRIPTION:Fairs & festivals + Theatre\nhttps://ma.to/event/josephine-ope
+ ning-screening-04-dec-2026\n\nJOSEPHINE is Beth de Araújo's San Francisc
+ o-set drama. Channing Tatum and Gemma Chan play a couple struggling to he
+ lp their eight-year-old daughter\, Mason Reeves\, after she witnesses a b
+ rutal crime in Golden Gate Park. The film won both the Grand Jury Prize a
+ nd the Audience Award at the 2026 Sundance Film Festival. It opens at the
+  Roxie on Friday\, December 4. Tickets are available from the Roxie T
+END:VEVENT
+END:VCALENDAR

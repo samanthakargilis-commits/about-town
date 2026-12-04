@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9401578e6e39@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261211T200000
+DTEND;TZID=America/Los_Angeles:20261212T000000
+SUMMARY:Mahjong After Dark
+LOCATION:XeX - lower level\, 1131 Polk St San Francisco\, San Francisco
+URL:https://partiful.com/e/5BMyc9oUD4LJSNHTnuhR
+DESCRIPTION:Museum exhibits + Singing\nhttps://partiful.com/e/5BMyc9oUD4LJ
+ SNHTnuhR\n\nwe’re taking over the downstairs of a Hong Kong-themed kara
+ oke lounge for a night of mahjong\, live DJs\, and drink specials. Mahjon
+ g After Dark (MAD) is a mahjong night for people who want to play\, make 
+ new friends\, and have a good time. what to expect: 8PM-9PM: beginner les
+ sons & coaching 9PM–midnight: open play and live DJs when tables are fu
+ ll\, you can decide: king-of-the-table rules (winner sta
+END:VEVENT
+END:VCALENDAR

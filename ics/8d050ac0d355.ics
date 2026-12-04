@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8d050ac0d355@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261212T090000
+DTEND;TZID=America/Los_Angeles:20261212T140000
+SUMMARY:Black-owned Businesses Holiday Market
+LOCATION:Ferry Plaza Farmers Market\, 1 Ferry Building San Francisco\, San
+  Francisco
+URL:https://partiful.com/e/51WJ7bsanSlUZ8nFJ4Ds
+DESCRIPTION:Fairs & festivals + Craft\nhttps://partiful.com/e/51WJ7bsanSlU
+ Z8nFJ4Ds\n\nCelebrate local Black-owned businesses at the Ferry Plaza Far
+ mers Market\, with 20 Bay Area food makers and designers in the Ferry Bui
+ lding's south arcade. Photos with Black Santa from 11:00 AM–1:00 PM\, l
+ ive screenprinting\, ornament making\, and a hot cider station. Free entr
+ y\; products available for purchase. This is a recommendation\, not hoste
+ d by Partiful - hosted by Foodwise. Learn more using th
+END:VEVENT
+END:VCALENDAR

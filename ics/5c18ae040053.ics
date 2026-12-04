@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5c18ae040053@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261218T220000
+DTEND;TZID=America/Los_Angeles:20261219T000000
+SUMMARY:tech (house) holiday party
+LOCATION:Paris 75\, 515 Broadway San Francisco\, San Francisco
+URL:https://partiful.com/e/OT7CSvsAnedsKwU01qJD
+DESCRIPTION:Discourse\nhttps://partiful.com/e/OT7CSvsAnedsKwU01qJD\n\nWhat
+ 's better than a tech company holiday party? How about a tech HOUSE holid
+ ay party! Brought to you by your friendly neighborhood DJs\, PJ & DEMBA T
+ hat's right– no awkward small-talk with your boss's wife. No cringe tea
+ m photo opp with that one coworker you don't like. Instead\, great compan
+ y and that tech house sound you know and love.. with some holiday bangers
+  mixed in :) For the memers: Match 
+END:VEVENT
+END:VCALENDAR

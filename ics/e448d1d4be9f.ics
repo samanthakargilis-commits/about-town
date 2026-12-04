@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e448d1d4be9f@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261205T093000
+DTEND;TZID=America/Los_Angeles:20261205T133000
+SUMMARY:Felix Bannon at North Beach
+LOCATION:North Beach Farmers Market\, San Francisco
+URL:https://ma.to/event/felix-bannon-at-north-beach-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/felix-bannon-at-north-be
+ ach-05-dec-2026\n\nDec 5 · San Francisco. Felix Bannon performs live at 
+ North Beach Farmers Market\, from 9:30 to 1:30. When Saturday\, 5 Decembe
+ r 09:30–13:30 · America/Los_Angeles Add to Calendar Add to Calendar Ab
+ out Felix Bannon performs live at North Beach Farmers Market\, from 9:30 
+ to 1:30. Organisers and promoters The Saloon Where North Beach Farmers Ma
+ rket \, San Francisco Open in Google Maps
+END:VEVENT
+END:VCALENDAR

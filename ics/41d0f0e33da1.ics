@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:41d0f0e33da1@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261204T180000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Spill the Tea on the T-Line
+LOCATION:TATO\, San Francisco
+URL:https://ma.to/event/spill-the-tea-on-the-t-line-04-dec-2026
+DESCRIPTION:Singing\nhttps://ma.to/event/spill-the-tea-on-the-t-line-04-de
+ c-2026\n\nSpill the Tea on the T-Line is an open mic night series hosted 
+ by Janee Lucas. The first event is December 4\, 6-9 PM at TATO. Guests ca
+ n take the mic to vent or share\, with time to hang out\, drink and relax
+ . Admission is free\; registration is offered through the Trending Social
+ s Instagram bio.
+END:VEVENT
+END:VCALENDAR

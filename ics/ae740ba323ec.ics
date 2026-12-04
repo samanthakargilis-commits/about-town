@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ae740ba323ec@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Jingle Balls Out Ball: Holiday Drag Party + Fundraiser (The Stud)
+LOCATION:The Stud\, 1123 Folsom Street\, San Francisco\, CA\, San Francisc
+ o
+URL:https://sf.funcheap.com/jingle-balls-ball-holiday-drag-party-fundraise
+ r-stud/
+DESCRIPTION:Gay / queer + Camp & Halloween · A yearly tradition\nhttps://
+ sf.funcheap.com/jingle-balls-ball-holiday-drag-party-fundraiser-stud/\n\n
+ The San Francisco Fog Rugby Football Club\, the city’s inclusive rugby 
+ club\, takes over The Stud on Friday\, December 18 for its annual holiday
+  party and fundraiser\, the Jingle Balls Out Ball. For $20 in advance ($2
+ 5 at the door) you get a full night at ...
+END:VEVENT
+END:VCALENDAR

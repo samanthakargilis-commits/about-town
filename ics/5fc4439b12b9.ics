@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5fc4439b12b9@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261205T170000
+DTEND;TZID=America/Los_Angeles:20261206T000000
+SUMMARY:Club Puertorriqueño Dinner Dance
+LOCATION:Club Puertorriqueño de San Francisco\, 3249 A Mission Street\, S
+ an Francisco\, CA 94110\, San Francisco
+URL:https://ma.to/event/club-puertorriqueno-dinner-dance-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/club-puertorriqueno-dinn
+ er-dance-05-dec-2026\n\nClub Puertorriqueño de San Francisco hosts its A
+ nnual Members & Scholarship Dinner Dance Celebration\, celebrating member
+ s and honoring the 2026 Scholarship honorees. The 18-and-over dinner and 
+ dance includes Puerto Rican food\; no children. Admission is free for mem
+ bers and $45 for non-members. Payment can be made by Zelle to clubpuertor
+ riquenosf@gmail.com or by card\; cash only at the door.
+END:VEVENT
+END:VCALENDAR

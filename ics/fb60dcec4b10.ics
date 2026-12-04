@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fb60dcec4b10@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261206T100000
+DTEND;TZID=America/Los_Angeles:20261206T170000
+SUMMARY:SFMOMA Holiday Makers Market
+LOCATION:SF MoMA\, 151 3rd St San Francisco\, San Francisco
+URL:https://partiful.com/e/txs3YiyDJqN13vQBLyKC
+DESCRIPTION:Craft + Fairs & festivals\nhttps://partiful.com/e/txs3YiyDJqN1
+ 3vQBLyKC\n\nhttps://www.sfmoma.org/event/sfmoma-holiday-makers-market/ "F
+ ind one-of-a-kind gifts and support local artists in this festive one-day
+  curated shopping experience. Browse uniquely crafted selections from 20 
+ diverse Bay Area makers\, including jewelry\, ceramics\, accessories\, ar
+ t prints\, watercolor art kits\, and more. Wrap up your holiday shopping 
+ or find something that’s just for you. Please note th
+END:VEVENT
+END:VCALENDAR

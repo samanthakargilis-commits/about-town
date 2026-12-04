@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e5aa513e8608@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261206T190000
+DTEND;TZID=America/Los_Angeles:20261206T230000
+SUMMARY:Moda's Poker Night
+LOCATION:576 Folsom St\, 576 Folsom St\, San Francisco\, CA 94105\, USA\, 
+ San Francisco
+URL:https://luma.com/4sjzwoiv
+DESCRIPTION:Gay / queer\nhttps://luma.com/4sjzwoiv\n\nWe moved into a new 
+ office\, and we're teaming up with OpenRelay to break it in properly. Joi
+ n Pranav and Mohammad\, co-founders of the Moda team\, alongside Jaden an
+ d Prashant\, co-founders of OpenRelay\, at 576 Folsom St for a night of p
+ oker. Professional dealers will run a full tournament with a $5\,000 priz
+ e pool across the final table\, and there'll be food and drinks all night
+ . Initial Buy-ins are 
+END:VEVENT
+END:VCALENDAR

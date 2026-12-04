@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a6a45c41e809@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261205T090000
+DTEND;TZID=America/Los_Angeles:20261205T120000
+SUMMARY:Headlands Group Ride Powered by Rox\, Pink Puffin & NorCal Breaker
+ s
+LOCATION:Pink Puffin Bicycles\, Pink Puffin Bicycles\, 776 Haight St\, San
+  Francisco\, CA 94117\, USA\, San Francisco
+URL:https://luma.com/6098fikm
+DESCRIPTION:New in your area\nhttps://luma.com/6098fikm\n\nHEADLANDS GROUP
+  RIDE Powered by Rox\, Pink Puffin & NorCal Breakers Join us for a mornin
+ g ride through the Headlands led by NorCal Breakers\, followed by fresh d
+ onuts\, giveaways\, and a DJ at Pink Puffin. THE PLAN 9:00 AM: Meet at Pi
+ nk Puffin. We'll have Equator coffee 9:30 AM: Roll out for the group ride
+  through the Headlands (~1.5 hours) 11:00 AM: Return to Pink Puffin for f
+ reshly made pastries\, ra
+END:VEVENT
+END:VCALENDAR

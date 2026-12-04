@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8286f16f15b8@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Happy Hour with DJ NOSILENCE
+LOCATION:El Rio\, San Francisco
+URL:https://ma.to/event/happy-hour-with-dj-nosilence-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/happy-hour-with-dj-nosil
+ ence-04-dec-2026\n\nDec 4 · San Francisco. DJ NOSILENCE plays a happy-ho
+ ur set in El Rio's Front Room. Entry is free. Free entry. When Friday\, 4
+  December 17:00–21:00 · America/Los_Angeles Add to Calendar Add to Cal
+ endar Price Free About DJ NOSILENCE plays a happy-hour set in El Rio's Fr
+ ont Room. Entry is free. Organisers and promoters El Rio Love Come Down W
+ here El Rio \, San Francisco Open in Google Maps
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:569814eb5db8@bay-events
+DTSTAMP:20261204T215050Z
+DTSTART;TZID=America/Los_Angeles:20261219T140000
+DTEND;TZID=America/Los_Angeles:20261219T160000
+SUMMARY:Chant to Calm the Mind: Afternoon Amitabha Recitation\, San Franci
+ sco
+LOCATION:Dharma Treasury Temple\, 3201 Ulloa St\, San Francisco\, CA 94116
+ \, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/bay-area-meditation-group/events/317547749/
+DESCRIPTION:Spirituality + Meditation\nhttps://www.meetup.com/bay-area-med
+ itation-group/events/317547749/\n\nTwo and a half hours\, one thing for t
+ he mind to hold: the name of Amitabha Buddha. Join the assembly at 2 PM a
+ nd let the mind settle on a single thought. Amitabha Recitation Week\, kn
+ own as FoQi\, is a one-week practice at Dharma Treasury Temple. In each a
+ fternoon session we recite Amitabha Buddha's name while sitting\, walking
+  and in silence. Many practitioners tell us that after two or three days 
+ s
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ce45ce62fc49@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T200000
+SUMMARY:Winter Wonderland at the Ruth Williams Opera House
+LOCATION:
+URL:https://www.instagram.com/p/DfI0vSyDX0i/?utm_source=ig_embed&utm_campa
+ ign=loading
+DESCRIPTION:Concerts + Craft\nhttps://www.instagram.com/p/DfI0vSyDX0i/?utm
+ _source=ig_embed&utm_campaign=loading\n\nView this post on Instagram The 
+ opera house’s annual Winter Wonderland is returning for its 14th year o
+ n December 12\, 2026\, running from 12 to 6 pm. The event is free and fam
+ ily-friendly\, offering live performances by performers including Guilio 
+ Xavier\, Vinjana Chorale\, and Feline Finesse Dance Company. Attendees ca
+ n also look forward to craft stations hosted by the Museum of Craft and D
+ esign . Fi
+END:VEVENT
+END:VCALENDAR

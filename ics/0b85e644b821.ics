@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0b85e644b821@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T133000
+SUMMARY:Bayview Family Summit
+LOCATION:Southeast Community Center\, 1550 Evans Ave.\, San Francisco
+URL:https://ma.to/event/bayview-family-summit-05-dec-2026
+DESCRIPTION:Discourse\nhttps://ma.to/event/bayview-family-summit-05-dec-20
+ 26\n\nThe Bayview edition of the This Is Your City Family Listening Serie
+ s\, a family summit for sharing experiences\, ideas and hopes for making 
+ San Francisco a better place for families. Children\, young people\, pare
+ nts\, caregivers\, grandparents and families from every neighborhood are 
+ welcome. Free food\, free child care and interpretation are provided. Thi
+ s is the District 10 summit\, held at Southeast C
+END:VEVENT
+END:VCALENDAR

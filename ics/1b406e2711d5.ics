@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1b406e2711d5@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261204T210000
+DTEND;TZID=America/Los_Angeles:20261205T000000
+SUMMARY:Sushi After Dark: Grand Opening
+LOCATION:Taverna\, 800 Emerson St\, Palo Alto\, Palo Alto
+URL:https://ma.to/event/sushi-after-dark-grand-opening-04-dec-2026
+DESCRIPTION:Museum exhibits + Greek · Palo Alto\nhttps://ma.to/event/sush
+ i-after-dark-grand-opening-04-dec-2026\n\nGrand opening of Sushi After Da
+ rk at Taverna\, an elevated late-night sushi experience by Chef Jase that
+  brings together Japanese flavors\, Greek beach club atmosphere\, house m
+ usic and craft cocktails. The $45 admission includes one signature dish p
+ lus a choice of craft cocktail or Greek wine pairing. The evening runs 9 
+ PM to midnight\, and Sushi After Dark continues on Thursday\, Friday and 
+ Saturday 
+END:VEVENT
+END:VCALENDAR

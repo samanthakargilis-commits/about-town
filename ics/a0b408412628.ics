@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a0b408412628@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:threads winter art soiree
+LOCATION:Kash Cafe\, 2480 Bancroft Way Berkeley\, Berkeley
+URL:https://partiful.com/e/4KTe0AQur52pCI2o63PA
+DESCRIPTION:Art · Berkeley\nhttps://partiful.com/e/4KTe0AQur52pCI2o63PA\n
+ \nWe’re excited to see you at threads magazine’s annual winter art so
+ iree - a pop-up showcase of work from Muslim artists at UC Berkeley and b
+ eyond\, hosted in Berkeley’s Kash Cafe. The first 50 RSVPs will receive
+  free drinks and bites catered by Kash Cafe. Interested in submitting you
+ r work? Visit https://threadsatcal.org/apply1 to view guidelines and subm
+ it your work to be showcased!
+END:VEVENT
+END:VCALENDAR

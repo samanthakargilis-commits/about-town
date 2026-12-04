@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f44cf1e5066d@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20261204T113000
+DTEND;TZID=America/Los_Angeles:20261204T130000
+SUMMARY:Joint Volunteer Community Service Awards of Los Altos and Los Alto
+ s Hills Luncheon 2026
+LOCATION:Los Altos Hills
+URL:https://business.losaltoschamber.org/events/details/joint-volunteer-co
+ mmunity-service-awards-of-los-altos-and-los-altos-hills-luncheon-2026-606
+ 3
+DESCRIPTION:Concerts · Los Altos Hills\nhttps://business.losaltoschamber.
+ org/events/details/joint-volunteer-community-service-awards-of-los-altos-
+ and-los-altos-hills-luncheon-2026-6063\n\nStay updated with the latest ev
+ ents in Palo Alto. Explore our comprehensive calendar featuring local fes
+ tivals\, concerts\, workshops\, and more. Plan your visit with Destinatio
+ n Palo Alto.
+END:VEVENT
+END:VCALENDAR

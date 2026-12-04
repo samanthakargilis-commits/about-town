@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9c5fa11e653b@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T180000
+DTEND;TZID=America/Los_Angeles:20261204T200000
+SUMMARY:French Pioneers in California
+LOCATION:Alliance Française de Berkeley\, Berkeley
+URL:https://ma.to/event/french-pioneers-in-california-04-dec-2026
+DESCRIPTION:Discourse · Berkeley\nhttps://ma.to/event/french-pioneers-in-
+ california-04-dec-2026\n\nPart of the lecture tour The French heritage of
+  the Gold Rush in California. Historian and author Dr. Claudine Chalmers 
+ draws on decades of research in French and American archives to present t
+ he stories\, writings and illustrations of those who witnessed the transf
+ ormation of the American West. The lecture Y a-t-il encore des traces des
+  pionniers français de Californie? is delivered in French.
+END:VEVENT
+END:VCALENDAR

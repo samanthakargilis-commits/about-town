@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7dab9d43c87d@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:First Friday: Dr. Howard Whitehouse
+LOCATION:Professor Seagull’s Smartshop & Gallery\, 1351 Grant Avenue\, S
+ an Francisco\, 94133\, San Francisco
+URL:https://ma.to/event/first-friday-dr-howard-whitehouse-04-dec-2026
+DESCRIPTION:Museum exhibits + Art\nhttps://ma.to/event/first-friday-dr-how
+ ard-whitehouse-04-dec-2026\n\nProfessor Seagull’s Smartshop & Gallery p
+ resents an open exhibit for First Friday and the North Beach Art Walk\, f
+ eaturing Dr. Howard Whitehouse. His long-running work and place in the lo
+ cal art community are celebrated. Admission is free.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cbf6bea71be9@bay-events
+DTSTAMP:20261204T215047Z
+DTSTART;TZID=America/Los_Angeles:20261204T180000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+SUMMARY:Fabulous Women Festival of Trees
+LOCATION:Life On Art\, 133 Copeland St. Ste. C1A\, Petaluma\, CA\, Petalum
+ a
+URL:https://ma.to/event/fabulous-women-festival-of-trees-04-dec-2026
+DESCRIPTION:Fairs & festivals + Musical theatre · Petaluma\nhttps://ma.to
+ /event/fabulous-women-festival-of-trees-04-dec-2026\n\nA charity holiday 
+ festival at Life On Art in Petaluma\, with dozens of decorated Christmas 
+ trees\, live musical performances\, and bidding on one-of-a-kind trees. T
+ reats are offered at the Snowflake Sweet Shoppe\, pictures with Santa are
+  part of the festivities\, and drinks are served by Barber Lee Spirits. F
+ riday hours are 6-9 pm. Admission is free.
+END:VEVENT
+END:VCALENDAR

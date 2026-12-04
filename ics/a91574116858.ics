@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a91574116858@bay-events
+DTSTAMP:20261204T215052Z
+DTSTART;TZID=America/Los_Angeles:20270106T130000
+DTEND;TZID=America/Los_Angeles:20270106T140000
+SUMMARY:Sephardic Women: Guardians of Culture & Tradition
+LOCATION:JCCSF\, 3200 California Street\, San Francisco
+URL:https://www.jccsf.org/event/sephardic-women-guardians-of-culture-and-t
+ radition/
+DESCRIPTION:New in your area\nhttps://www.jccsf.org/event/sephardic-women-
+ guardians-of-culture-and-tradition/\n\nExplore the stories\, songs\, and 
+ rituals of these powerful and inspiring women and their impact on the pre
+ servation and recreation of their culture.
+END:VEVENT
+END:VCALENDAR

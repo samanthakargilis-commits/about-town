@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0f9d79183407@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T000000
+DTEND;TZID=America/Los_Angeles:20261204T020000
+SUMMARY:Ray Obiedo Latin Jazz Ensemble
+LOCATION:Meyhouse Restaurant & Jazz Club – San Ramon\, San Ramon
+URL:https://ma.to/event/ray-obiedo-latin-jazz-ensemble-04-dec-2026
+DESCRIPTION:San Ramon\nhttps://ma.to/event/ray-obiedo-latin-jazz-ensemble-
+ 04-dec-2026\n\nPart of the Meyhouse Jazz December programme at Meyhouse R
+ estaurant & Jazz Club – San Ramon. The Ray Obiedo Latin Jazz Ensemble p
+ erforms.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:35c72a0c3ce6@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261207T180000
+DTEND;TZID=America/Los_Angeles:20261207T200000
+SUMMARY:Annual Castro Menorah Lighting
+LOCATION:Jane Warner Plaza\, San Francisco
+URL:https://ma.to/event/annual-castro-menorah-lighting-07-dec-2026
+DESCRIPTION:Gay / queer + Fairs & festivals\nhttps://ma.to/event/annual-ca
+ stro-menorah-lighting-07-dec-2026\n\nThe annual Castro Menorah Lighting c
+ elebrates the Festival of Lights on the fourth night of Hanukkah. The com
+ munity gathering begins at 6 pm on Monday\, December 7 at Jane Warner Pla
+ za\, and all are invited.
+END:VEVENT
+END:VCALENDAR

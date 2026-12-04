@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b85b26fe2c8b@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261218T190000
+DTEND;TZID=America/Los_Angeles:20261218T210000
+SUMMARY:Oakland BIPOC Lesbian\, Bi\, Trans & Queer+ Speed Dating
+LOCATION:Golden Ratio\, 1517 Franklin St\, Oakland\, CA 94612\, USA\, Oakl
+ and\, CA Oakland\, Oakland
+URL:https://www.meetup.com/oakland-san-francisco-lesbian-mixers-events-act
+ ivities/events/317457404/
+DESCRIPTION:Gay / queer + Discourse · Oakland\nhttps://www.meetup.com/oak
+ land-san-francisco-lesbian-mixers-events-activities/events/317457404/\n\n
+ **Meet Intentional BIPOC LBTQ+ Singles. Create Real Connections.** Swipin
+ g can feel endless. Bars can be hit or miss. Little Gay Book creates a cu
+ rated space designed specifically for LBTQ+ singles\, where every convers
+ ation has the potential to lead to a new connection. Whether you are newl
+ y single\, newly out\, returning to dating\, or simply ready to try somet
+ hing new\, this event offers a fun\, low-
+END:VEVENT
+END:VCALENDAR

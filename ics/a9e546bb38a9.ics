@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a9e546bb38a9@bay-events
+DTSTAMP:20261204T215048Z
+DTSTART;TZID=America/Los_Angeles:20261207T190000
+DTEND;TZID=America/Los_Angeles:20261207T220000
+SUMMARY:San Francisco Philosophy Club x CIMC
+LOCATION:Gray Area / Grand Theater\, Gray Area / Grand Theater\, 2665 Miss
+ ion St\, San Francisco\, CA 94110\, USA\, San Francisco
+URL:https://luma.com/h3nk660k
+DESCRIPTION:Discourse + Theatre\nhttps://luma.com/h3nk660k\n\nThis is a sp
+ ecial event for the launch of SFPC in collaboration with the California I
+ nstitute of Machine Consciousness and Gray Area We discuss the night’s 
+ topic in three half-hour sessions\, speaking with new groups each time. M
+ ost guests stay much longer afterwards to continue their most fulfilling 
+ conversations. No previous experience required. We aim to bring together 
+ the broadest range of peop
+END:VEVENT
+END:VCALENDAR

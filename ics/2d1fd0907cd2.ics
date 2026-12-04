@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2d1fd0907cd2@bay-events
+DTSTAMP:20261204T215049Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T210000
+SUMMARY:Madrone Monthly Trivia Night (Bring Your Own Food)
+LOCATION:Madrone Art Bar\, 500 Divisadero Street\, San Francisco\, CA 9411
+ 7\, San Francisco
+URL:https://sf.funcheap.com/madrone-monthly-trivia-night/
+DESCRIPTION:Art\nhttps://sf.funcheap.com/madrone-monthly-trivia-night/\n\n
+ Grab your smartest (or most confidently incorrect) friends and join us fo
+ r our monthly Trivia Night at Madrone! Expect a mix of categories\, plent
+ y of curveballs\, drinks\, friendly competition\, and prizes. Team Cap & 
+ Table Reservations: To keep the game moving\, we will be capping it at 16
+  ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ce24b6f97508@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261204T160000
+DTEND;TZID=America/Los_Angeles:20261204T190000
+SUMMARY:Sanctuary Happy Hour Benefit
+LOCATION:El Rio\, 3158 Mission St.\, San Francisco
+URL:https://ma.to/event/sanctuary-happy-hour-benefit-04-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/sanctuary-happy-hour-ben
+ efit-04-dec-2026\n\nThe Sanctuary Happy Hour Benefit is hosted on the pat
+ io at El Rio. Thirty percent of drink proceeds support the Legal Defense 
+ Fund\, helping SFUSD immigrant families and unaccompanied minors access l
+ egal representation. The event also features a fundraiser for Where The T
+ ide Turns Home. Donations are suggested. Admission is free. Attendance is
+  21+.
+END:VEVENT
+END:VCALENDAR

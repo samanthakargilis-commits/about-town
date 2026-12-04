@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:10309d9b1a78@bay-events
+DTSTAMP:20261204T215051Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:SF GROW Center Community Meeting
+LOCATION:McLaren Park\, San Francisco
+URL:https://ma.to/event/sf-grow-center-community-meeting-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/sf-grow-center-community
+ -meeting-05-dec-2026\n\nSan Francisco Recreation & Parks hosts a communit
+ y meeting on the proposed SF GROW Center at McLaren Park\, a project that
+  would turn the vacant horse stable at Louis Sutter Playground into a com
+ munity space for gardening workshops\, seed and plant giveaways\, and you
+ th programs. The session covers the concept design\, with time for questi
+ ons and public feedback. It is one of three community meetings\;
+END:VEVENT
+END:VCALENDAR
