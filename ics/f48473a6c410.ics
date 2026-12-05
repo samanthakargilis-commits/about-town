@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f48473a6c410@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T140000
+DTEND;TZID=America/Los_Angeles:20261205T153000
+SUMMARY:Acrylic Pour Workshop with Nalini
+LOCATION:Jiaren Cafe\, 1171 Homestead Rd\, Suite 140B\, Santa Clara\, Sant
+ a Clara
+URL:https://ma.to/event/acrylic-pour-workshop-with-nalini-05-dec-2026
+DESCRIPTION:Art · Santa Clara\nhttps://ma.to/event/acrylic-pour-workshop-
+ with-nalini-05-dec-2026\n\nArtist Nalini leads a 90-minute guided acrylic
+  pour workshop. Participants explore Flip Cup and Dutch Pour techniques a
+ nd create two unique canvas paintings\, with all materials included and n
+ o prior experience required. The session suits solo visitors\, friends\, 
+ or a creative date. Advance reservations are available.
+END:VEVENT
+END:VCALENDAR

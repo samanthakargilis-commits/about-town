@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f53cca15821d@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Clayroom SF Annual Holiday Sale!
+LOCATION:Drawing Room Annex\, 599 Valencia Street
+URL:https://partiful.com/e/QnSI5LAW46htjCckZzno
+DESCRIPTION:Craft + Animals\nhttps://partiful.com/e/QnSI5LAW46htjCckZzno\n
+ \nClayroom returns to the Drawing Room Annex at 599 Valencia Street for i
+ ts annual holiday sale. Shop handmade ceramics\, art\, and gifts from ove
+ r 30 local creatives\, including ceramic plates by Bethanie Brandon\, wor
+ k by Jonathan (@joongdesign)\, and raccoon and opossum trinket dishes by 
+ Sabrina\, with proceeds from her sales supporting Yggdrasil wildlife. Fea
+ tures new incense burner designs. ShelBeast
+END:VEVENT
+END:VCALENDAR

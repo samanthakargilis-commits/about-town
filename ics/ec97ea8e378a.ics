@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ec97ea8e378a@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261217T173000
+DTEND;TZID=America/Los_Angeles:20261217T213000
+SUMMARY:Together at the Movies - Avengers: Doomsday
+LOCATION:Alamo Drafthouse Cinema New Mission\, Alamo Drafthouse Cinema New
+  Mission\, 2550 Mission St\, San Francisco\, CA 94110\, USA\, San Francis
+ co
+URL:https://luma.com/together-7qta
+DESCRIPTION:Theatre · Thursday evening\nhttps://luma.com/together-7qta\n\
+ nAvengers: Doomsday at Alamo Drafthouse The Avengers are back\, with a st
+ acked cast\, Robert Downey Jr. returning to the MCU in a whole new role\,
+  and the multiverse colliding like never before. Join us for a private pr
+ e-screening of Avengers: Doomsday at Alamo Drafthouse in San Francisco\, 
+ one night before its North American release. The full Alamo experience\, 
+ with food and drinks delivered to your se
+END:VEVENT
+END:VCALENDAR

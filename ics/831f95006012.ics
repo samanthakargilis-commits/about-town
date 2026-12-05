@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:831f95006012@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261219T140000
+DTEND;TZID=America/Los_Angeles:20261219T160000
+SUMMARY:Calme la mente: Recitación de Amitabha por la tarde\, San Francis
+ co
+LOCATION:Dharma Treasury Temple\, 3201 Ulloa St\, San Francisco\, CA 94116
+ \, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/bay-area-meditation-group/events/317634758/
+DESCRIPTION:Meditation\nhttps://www.meetup.com/bay-area-meditation-group/e
+ vents/317634758/\n\nDos horas y media con una sola cosa en la que apoyar 
+ la mente: el nombre del Buda Amitabha. Venga a las 14:00 y acompañe a la
+  asamblea. La Semana de Recitación de Amitabha\, conocida como FoQi\, es
+  una práctica de una semana en el Dharma Treasury Temple. En cada sesió
+ n de la tarde recitamos el nombre del Buda Amitabha sentados\, caminando 
+ y en silencio. Muchas personas cuentan que\, después de dos o t
+END:VEVENT
+END:VCALENDAR

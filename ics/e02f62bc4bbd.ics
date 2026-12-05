@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e02f62bc4bbd@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T120000
+SUMMARY:Mercatino di Natale 2026 at Fort Mason Center
+LOCATION:
+URL:https://secretsanfrancisco.com/italian-christmas-market-fort-mason-sf/
+DESCRIPTION:Museum exhibits\nhttps://secretsanfrancisco.com/italian-christ
+ mas-market-fort-mason-sf/\n\nThis weekend\, the Museo Italo Americano is 
+ hosting a festive Italian Christmas market featuring a wide array of vend
+ ors. The market will take place at the museum in Fort Mason Center from D
+ ecember 5 through 6\, 10 am to 5 pm each day. The two-day market will fea
+ ture over 20 vendors\, selling treats perfect for the holidays\, along wi
+ th plenty of unique gifts. The market is perfect if you want to expl
+END:VEVENT
+END:VCALENDAR

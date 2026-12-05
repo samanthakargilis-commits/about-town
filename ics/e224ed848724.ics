@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e224ed848724@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20270101T153000
+DTEND;TZID=America/Los_Angeles:20270101T173000
+SUMMARY:Polar Bear Skate
+LOCATION:
+URL:https://unionsquareicerink.com/san-francisco-events/
+DESCRIPTION:Featured on Funcheap\nhttps://unionsquareicerink.com/san-franc
+ isco-events/\n\nFriday\, January 1\, 2027 | 2:30-3:30 p.m. | $30 Start th
+ e new year in swimwear at this chilly twist on the traditional Polar Bear
+  plunge. Skaters can wear their most creative beachwear on the ice\, with
+  prizes for the best outfits. Find tickets and details for special events
+  at unionsquareicerink.com . Wednesday Night Theme Skates The new Mid-Wee
+ k Merriment series brings a different theme to the rin
+END:VEVENT
+END:VCALENDAR

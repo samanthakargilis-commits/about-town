@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7987189fe822@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261213T110000
+DTEND;TZID=America/Los_Angeles:20261213T123000
+SUMMARY:Date a Witch SF (this partiful is for QUEER WITCHES ONLY)
+LOCATION:De León Studio\, 391 Ashton Ave San Francisco\, San Francisco
+URL:https://partiful.com/e/Q7JBVTvCIv3SZpXz8MKq
+DESCRIPTION:Gay / queer + Spirituality\nhttps://partiful.com/e/Q7JBVTvCIv3
+ SZpXz8MKq\n\nFor purposes of this event\, "Witch" is defined as anyone wh
+ o identifies as "woo-woo" and/or consistently engages with spiritual prac
+ tices (energy work\, shamanism\, tarot/oracle\, spell work\, mediumship\,
+  psychism\, etc). We will kick off our Date a Witch event with a QUEER ON
+ LY SPACE! Sign up with THIS partiful if you identify as a queer witch and
+  you want to date other queer witches. Schedule as foll
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:838c275d771e@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Burlingame Winter Market
+LOCATION:Burlingame Community Center\, 850 Burlingame Ave.\, Burlingame
+URL:https://ma.to/event/burlingame-winter-market-05-dec-2026
+DESCRIPTION:Burlingame\nhttps://ma.to/event/burlingame-winter-market-05-de
+ c-2026\n\nThe annual Winter Market features unique local and handmade gif
+ ts for holiday shopping\, along with family-friendly activities\, holiday
+  music and tasty treats. Admission is free\, and the market is open 10am
+ –4pm.
+END:VEVENT
+END:VCALENDAR

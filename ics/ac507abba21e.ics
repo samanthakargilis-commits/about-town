@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ac507abba21e@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T113000
+DTEND;TZID=America/Los_Angeles:20261205T133000
+SUMMARY:Winter Blues Cake Decorating
+LOCATION:The Crossing at East Cut\, 250 Main St\, San Francisco\, CA\, San
+  Francisco
+URL:https://ma.to/event/winter-blues-cake-decorating-class-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/winter-blues-cake-decora
+ ting-class-05-dec-2026\n\nThe Winter Blues cake decorating class is a beg
+ inner-friendly session presented by Amidulce\, a mother-daughter Mexican 
+ bakery. Participants learn to pipe buttercream snowflakes and a border us
+ ing a tipless bag (no piping tips required) on a 4-inch coconut cake fill
+ ed with tejocote-guava compote. Finished with grated coconut “snow” a
+ nd fresh cranberries\, cakes are boxed for transport. All decoratin
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bf6127a47b36@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T150000
+SUMMARY:Madrone Holiday Market
+LOCATION:Madrone Art Bar\, 500 Divisadero St
+URL:https://partiful.com/e/R3H9ycTqEwr0qzkxFUbc
+DESCRIPTION:Fairs & festivals + Craft\nhttps://partiful.com/e/R3H9ycTqEwr0
+ qzkxFUbc\n\nThe Madrone Holiday Market features 15 local makers and artis
+ ans selling unique gifts and handmade crafts inside the bar and in the pa
+ rklet. The vendor lineup includes @halfbakedhapa\, @language_by_km\, @lav
+ ender_relic\, @littleseasonsclub\, @luminousdarlings\, @mijamujer\, @nick
+ elopsus\, @nico_woodcraft\, @odessa.eats_\, @patandcake and @sstargirlfri
+ endd. @mijamujer will also host a curated vintage clothi
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b30864158f75@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Bea Arthur Documentary + “Golden Girls” Live Drag Cast (Castro
+  Theatre)
+LOCATION:The Castro\, The Castro\, San Francisco\, CA 94114\, San Francisc
+ o
+URL:https://sf.funcheap.com/bea-arthur-documentary-golden-girls-live-drag-
+ cast-castro-theatre/
+DESCRIPTION:Gay / queer + Camp & Halloween · Your kind of movie\nhttps://
+ sf.funcheap.com/bea-arthur-documentary-golden-girls-live-drag-cast-castro
+ -theatre/\n\nBEA ARTHUR: THE DOCUMENTARY – “I’VE DONE EVERYTHING EX
+ CEPT PORN” Featuring a special appearance from the cast of Golden Girls
+  Live! and a post-film Q&A with producer & director Dan Watt and Coco Per
+ u Thank you for being a friend to the ultimate comedic icon\, Bea Arthur!
+  Join ...
+END:VEVENT
+END:VCALENDAR

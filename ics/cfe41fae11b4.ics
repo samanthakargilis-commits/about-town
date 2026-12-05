@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cfe41fae11b4@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:Greg Fitzsimmons
+LOCATION:Punch Line San Francisco\, San Francisco
+URL:https://ma.to/event/greg-fitzsimmons-at-punch-line-05-dec-2026
+DESCRIPTION:Comedy\nhttps://ma.to/event/greg-fitzsimmons-at-punch-line-05-
+ dec-2026\n\nGreg Fitzsimmons headlines a stand-up comedy performance at P
+ unch Line San Francisco. This show is part of a December 3–5\, 2026 eng
+ agement\; this specific event date is December 5. Tickets are available t
+ hrough the club's show listings.
+END:VEVENT
+END:VCALENDAR

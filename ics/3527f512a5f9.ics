@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3527f512a5f9@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261207T181500
+DTEND;TZID=America/Los_Angeles:20261207T213000
+SUMMARY:cine cue a-listers ★: behemoth!
+LOCATION:AMC Metreon 16\, 135 4th St San Francisco\, San Francisco
+URL:https://partiful.com/e/f9tNsLJXo3As6HieEKQx
+DESCRIPTION:Theatre\nhttps://partiful.com/e/f9tNsLJXo3As6HieEKQx\n\ncine c
+ ue is a film club with a pool bar debrief 🎱 on a mission to save indep
+ endent theatre and bring back pool bar culture 💿 ◈ a gifted cellist\
+ , Alex Serian\, returns home to Los Angeles after 20 years on the road. M
+ usic\, which has been the constant\, all-consuming river of his life\, be
+ gins to carry Alex on an adventure that will change him forever. ☆ make
+  sure to buy tickets before they sell out! ☆
+END:VEVENT
+END:VCALENDAR

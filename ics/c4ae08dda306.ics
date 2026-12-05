@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c4ae08dda306@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T130000
+SUMMARY:Willow Older: Talk & Signing
+LOCATION:Book Passage Corte Madera\, 51 Tamal Vista Blvd\, Corte Madera\, 
+ CA 94925\, Corte Madera
+URL:https://ma.to/event/willow-older-talk-signing-05-dec-2026
+DESCRIPTION:Reading + Discourse · Corte Madera\nhttps://ma.to/event/willo
+ w-older-talk-signing-05-dec-2026\n\nWillow Older gives a presentation and
+  signs copies of Get Off That Screen at Book Passage in Corte Madera. The
+  event includes a meet-and-greet\, with books available to purchase at th
+ e event for signing. Copies can also be purchased by those unable to atte
+ nd.
+END:VEVENT
+END:VCALENDAR

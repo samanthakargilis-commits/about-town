@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:367e1818cd02@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:Hey Diva x off the internet pop-up
+LOCATION:Clarion Alley Mural Project\, null Between 17th & 18th St/ Missio
+ n and Valencia St San Francisco\, San Francisco
+URL:https://partiful.com/e/161cs6irzy84INpKLeLK
+DESCRIPTION:Art\nhttps://partiful.com/e/161cs6irzy84INpKLeLK\n\nMUNI SLUT 
+ TOTES HAVE ARRIVED!!️ The first-ever MUNI SLUT totes are here\, and you
+  can grab one at our pop-up!! They're a collab with my friend Jag of @off
+ theinternet.sf\, an art project celebrating physical community (think any
+ thing analog). He picked his favorite hand-carved stamps\, I divafied the
+ m\, and they're printed on the back of the bag in that GOOOOD puff paint.
+  ALSO my friend Vijay is bringi
+END:VEVENT
+END:VCALENDAR

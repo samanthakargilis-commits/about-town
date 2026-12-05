@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:96906be142fd@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261226T200000
+DTEND;TZID=America/Los_Angeles:20261226T220000
+SUMMARY:'twas the Dane after Christmas
+LOCATION:Filarmonica Artista Amadora\, 844 Alvarado St San Leandro\, San L
+ eandro
+URL:https://partiful.com/e/azpSbhc0l7iuPR02dhOZ
+DESCRIPTION:Comedy · San Leandro\nhttps://partiful.com/e/azpSbhc0l7iuPR02
+ dhOZ\n\nThe tree is still up\, the leftovers are almost gone\, and Dane A
+ nthony is closing out Christmas 🎄🎤 🗓️ December 26\, 2026 🕗 
+ Doors 7:30 PM\, show 8:00 PM 🎟️ $20 tickets\, seats are limited so g
+ rab yours early 📍 Filarmonica Artista Amadora\, 844 Alvarado St\, San 
+ Leandro\, CA Dane is bringing some of his favorite comics along for the s
+ leigh ride: Tom Johnson Claire Jolliffe Stephen Cha There is a small park
+END:VEVENT
+END:VCALENDAR

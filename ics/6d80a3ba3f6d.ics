@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6d80a3ba3f6d@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:MNF Charity Horse Show
+LOCATION:Murieta Equestrian Center\, Palo Alto
+URL:https://ma.to/event/mnf-charity-horse-show-05-dec-2026
+DESCRIPTION:Weird & unusual · Palo Alto\nhttps://ma.to/event/mnf-charity-
+ horse-show-05-dec-2026\n\nOpening day of the MNF Charity Horse Show\, pre
+ sented by GGT Footing\, at Murieta Equestrian Center. The show features c
+ ompetition classes continuing across the weekend. Featured activities inc
+ lude the Elves Special Ride & Sleigh\, Costume Hunter/Jumper Team Relay\,
+  Rudolph’s Gambler’s Choice\, Christmas Costume Equitation Derby\, an
+ d Jingle Bell 2’6 Jr/Am Hunter Derby. Competitor entries close November
+END:VEVENT
+END:VCALENDAR

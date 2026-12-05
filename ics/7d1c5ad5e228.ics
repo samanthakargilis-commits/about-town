@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7d1c5ad5e228@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261209T163000
+DTEND;TZID=America/Los_Angeles:20261209T180000
+SUMMARY:Design Chat with John Bai\, SpaceXSI
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/john-bai-spc
+DESCRIPTION:Craft + Theatre\nhttps://luma.com/john-bai-spc\n\nSouth Park C
+ ommons is delighted to host John Bai for our Design Chat series with Sole
+ io. Event Details 4:30pm: Doors Open 5pm-6pm: Design Chat John Bai is a p
+ roduct designer at SpaceXSI\, working on AI-native product experiences ac
+ ross Grok Bot\, X\, and Cursor. Over the past decade\, he has designed pr
+ oducts at Plaid\, Lyft\, and Dropbox. A RISD graduate based in New York\,
+  he explores how emerging tool
+END:VEVENT
+END:VCALENDAR

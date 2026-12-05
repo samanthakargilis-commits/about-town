@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:327fc0462fff@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T130000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+SUMMARY:Merry on Fourth
+LOCATION:Fourth St Makers Row\, 1919 Fourth St Berkeley\, Berkeley
+URL:https://partiful.com/e/sjoEJ3c4645hR4lyGjWa
+DESCRIPTION:Craft + Concerts · Berkeley\nhttps://partiful.com/e/sjoEJ3c46
+ 45hR4lyGjWa\n\nIt’s snowing on Fourth Street. (Yes\, really.) Spend the
+  afternoon in a winter wonderland with local makers\, handcrafted gifts y
+ ou won’t find anywhere else\, live music\, and good food. Meet Santa an
+ d Mrs. Claus\, make your own snow globe on us\, and cross a few names off
+  your list while you’re at it. ❄️ Snow on Fourth Street 🎅 Santa 
+ & Mrs. Claus\, 2–4pm 🔮 Complimentary DIY Ornament 3-5pm. 🎁 Handma
+ de gi
+END:VEVENT
+END:VCALENDAR

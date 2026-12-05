@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cfe0591550a1@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T193000
+SUMMARY:What's worth building now?
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/helv3730
+DESCRIPTION:Discourse\nhttps://luma.com/helv3730\n\nA design leadership pa
+ nel at Ivo HQ In the age of AI\, you can build almost anything overnight.
+  So the hard question is what's actually worth building. Join us at Ivo H
+ Q for a live panel discussion with designers behind some of the most-used
+  products in tech: Lia Napolitano designed Siri at Apple\, led design for
+  the first Oculus Quest at Meta\, and as VP of Design helped grow Caffein
+ e to 60M+ monthl
+END:VEVENT
+END:VCALENDAR

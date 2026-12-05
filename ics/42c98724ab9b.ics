@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:42c98724ab9b@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+SUMMARY:Mercatino di Natale
+LOCATION:Museo Italo Americano\, Building C\, Fort Mason Center\, San Fran
+ cisco
+URL:https://ma.to/event/mercatino-di-natale-2026-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/mercatino-di-natale-2026
+ -05-dec-2026\n\nMercatino di Natale 2026\, the Italian Christmas Market\,
+  returns to the Museo Italo Americano on the first floor of Building C\, 
+ Fort Mason Center\, for a weekend of Italian traditions\, handmade gifts\
+ , treats and holiday cheer. Entry is free.
+END:VEVENT
+END:VCALENDAR

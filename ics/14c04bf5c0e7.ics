@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:14c04bf5c0e7@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20270101T000000
+SUMMARY:Shannon Shaw ~ Will Sprott ~ DJ Sid Presley
+LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, Californi
+ a 94107\, United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6ad5763e7139940001d5823b
+DESCRIPTION:Thursday evening\nhttps://dice.fm/event/6ad5763e7139940001d582
+ 3b\n\nThis is it! Our final show after 35 years. Join our friends\, famil
+ ies and fans while DJ Sid Presley spins platters for your dance revolutio
+ ns. Plus! Very special performances from Will Sprott & our favorite headl
+ iner: Shannon Shaw. The Bottom of the Hill does not use QR codes for entr
+ y. You must present a valid photo ID that matches the name on your DICE t
+ icket to enter. All ticket transfers must 
+END:VEVENT
+END:VCALENDAR

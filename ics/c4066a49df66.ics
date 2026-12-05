@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c4066a49df66@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T120000
+SUMMARY:Celebration of Life: Ricardo Peña
+LOCATION:24th Street & Capp\, San Francisco\, San Francisco
+URL:https://ma.to/event/celebration-of-life-ricardo-pena-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/celebration-of-life-rica
+ rdo-pena-05-dec-2026\n\nCalle 24 Latino Cultural District hosts a Celebra
+ tion of Life for culture bearer Ricardo “El Tigre” Peña on the first
+  anniversary of his passing. The program opens at 10:00 AM with Alabanzas
+  (prayers and songs)\, followed by Danza at 11:00 AM. A gathering with fo
+ od and music begins at 3:00 PM. All are invited to honor his legacy and c
+ ommunity impact.
+END:VEVENT
+END:VCALENDAR

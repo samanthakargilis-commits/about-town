@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3970a3a6e208@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261213T120000
+DTEND;TZID=America/Los_Angeles:20261213T140000
+SUMMARY:Second Sunday: Writing & Weeding
+LOCATION:Hayes Valley Art Works\, 275 Oak Street\, San Francisco\, CA San 
+ Francisco\, San Francisco
+URL:https://www.meetup.com/art-in-the-garden-at-hayes-valley-art-works/eve
+ nts/317556604/
+DESCRIPTION:Art + Writing\nhttps://www.meetup.com/art-in-the-garden-at-hay
+ es-valley-art-works/events/317556604/\n\nJoin us Sundays for Writing & We
+ eding! Join us for Writing & Weeding! We've all had times when we just ca
+ n't seem to figure out how to the words out. Sitting with other writers i
+ n the garden really helps break writer's block. In our unique garden sett
+ ing\, you can also literally weed out your thoughts by taking some time t
+ o pull weeds in a community garden. Getting our hands in the dirt can som
+ etim
+END:VEVENT
+END:VCALENDAR

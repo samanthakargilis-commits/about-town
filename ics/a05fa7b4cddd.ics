@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a05fa7b4cddd@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T180000
+DTEND;TZID=America/Los_Angeles:20261205T200000
+SUMMARY:Sinterklaas Family Paint Night
+LOCATION:Earthfire Arts Studio\, 438 Judah St\, San Francisco\, San Franci
+ sco
+URL:https://ma.to/event/sinterklaas-family-paint-night-05-dec-2026-1
+DESCRIPTION:Craft\nhttps://ma.to/event/sinterklaas-family-paint-night-05-d
+ ec-2026-1\n\nA family paint night at Earthfire Arts Studio in the Inner S
+ unset\, San Francisco\, themed around Sinterklaas and the holidays. Parti
+ cipants choose their own pottery pieces to paint. Pieces painted at this 
+ session will be finished before Christmas. Reservations are required\; bo
+ ok your spot via the studio website (earthfireartsstudio.com) or by calli
+ ng 415-213-5579 or emailing earthfireartsstudio@gma
+END:VEVENT
+END:VCALENDAR

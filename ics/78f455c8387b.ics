@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:78f455c8387b@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Holiday Pop Culture Trivia at Wine Down
+LOCATION:Wine Down\, 685 Folsom Street\, San Francisco\, Ca\, Ca
+URL:https://sf.funcheap.com/holiday-pop-culture-trivia-wine/
+DESCRIPTION:Ca\nhttps://sf.funcheap.com/holiday-pop-culture-trivia-wine/\n
+ \nOur last trivia of the year is a holiday edition! We’ll cover holiday
+  songs\, movies\, TV specials\, and the most famous pop culture moments o
+ f the season\, from the 80s\, 90s\, and 2000s to today. Get your team tog
+ ether (up to six) and come compete ...
+END:VEVENT
+END:VCALENDAR

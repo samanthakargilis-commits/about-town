@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:07e3a1efa284@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:The Living Room Show: Holiday Special + Irish Dancers
+LOCATION:Decentered Arts\, 1175 Folsom St\, Suite 2A\, San Francisco\, San
+  Francisco
+URL:https://sf.funcheap.com/living-room-show-holiday-special-irish-dancers
+ -sf/
+DESCRIPTION:Comedy + Art\nhttps://sf.funcheap.com/living-room-show-holiday
+ -special-irish-dancers-sf/\n\nJoin us for the Living Room Show! ️ We’
+ re a monthly variety show that shows off amazing artists in the Bay! ✨ 
+ From comedy to music to all kinds of creatives we’ve got you covered! O
+ ur acts for our Holiday special include: ☘️ Irish Dancers Standup wit
+ h Tirumari ...
+END:VEVENT
+END:VCALENDAR

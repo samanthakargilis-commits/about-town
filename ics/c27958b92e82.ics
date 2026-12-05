@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c27958b92e82@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Free French Café Music Dinner Concert
+LOCATION:Scopo DiVino\, 2800 California Street San Francisco\, California 
+ 94115
+URL:https://sf.funcheap.com/free-french-caf-music-dinner-concert-sf/
+DESCRIPTION:Concerts\nhttps://sf.funcheap.com/free-french-caf-music-dinner
+ -concert-sf/\n\nBistro Moustache plays French Café music\, a style that 
+ mixes Manouche\, Gypsy Jazz\, Musette\, Swing\, and that was popular in F
+ rance before and after the Second World War\, and that is still very much
+  alive today. We go from the popular timeless classics (Les Feuilles Mort
+ es\, ...
+END:VEVENT
+END:VCALENDAR

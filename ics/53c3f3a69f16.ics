@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:53c3f3a69f16@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20270122T183000
+DTEND;TZID=America/Los_Angeles:20270122T220000
+SUMMARY:Snowfro: Press Start
+LOCATION:NODE\, NODE\, 180 University Ave\, Palo Alto\, CA 94301\, USA\, P
+ alo Alto
+URL:https://luma.com/node-Snowfro
+DESCRIPTION:Theatre + Museum exhibits · Palo Alto\nhttps://luma.com/node-
+ Snowfro\n\nNODE is pleased to announce Snowfro: Press Start\, an interact
+ ive exhibition of Erick Calderon’s art\, code\, and play. Erick is a pi
+ oneering figure and a central node in the onchain generative art communit
+ y. As artist and entrepreneur\, he treats code as a living medium and ded
+ icates himself to elevating this practice within the world of contemporar
+ y art. At the center of Calderon’s practice is a bel
+END:VEVENT
+END:VCALENDAR

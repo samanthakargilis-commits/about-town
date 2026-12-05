@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e7e841cf0390@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:Polyester: Odorama Screening
+LOCATION:Roxie Theater\, San Francisco
+URL:https://ma.to/event/polyester-odorama-screening-05-dec-2026
+DESCRIPTION:Camp & Halloween + Theatre\nhttps://ma.to/event/polyester-odor
+ ama-screening-05-dec-2026\n\nJohn Waters' Polyester screens with scratch-
+ and-sniff Odorama cards\, letting the audience smell along with the film'
+ s kitschy Baltimore setting. The evening marks Frameline's 50th anniversa
+ ry and the Roxie's 50 years as an arthouse cinema. Divine and Tab Hunter 
+ star. Tickets are sold through the Roxie Theater.
+END:VEVENT
+END:VCALENDAR

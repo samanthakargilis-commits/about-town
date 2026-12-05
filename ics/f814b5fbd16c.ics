@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f814b5fbd16c@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Vinyl Record Pop Up & Soul Kitchen
+LOCATION:Victory Hall\, 360 Ritch St\, San Francisco\, CA 94107\, San Fran
+ cisco
+URL:https://ma.to/event/vinyl-record-pop-up-shop-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/vinyl-record-pop-up-shop
+ -05-dec-2026\n\nSoul Kitchen Saturdays is a weekly brunch at Victory Hall
+  featuring comfort food by Little Skillet and all-vinyl sets from residen
+ t DJs Dug Infinite\, Max Champ\, and Weyland. This session features a Vin
+ yl Record Pop Up Shop in the Parlor with independent sellers offering cra
+ tes to buy\, sell and trade. Pop-up runs 11:30am–4pm\; brunch runs 11am
+ –4pm. Free entry\, all ages. Residents Weyland\, Dug Infini
+END:VEVENT
+END:VCALENDAR

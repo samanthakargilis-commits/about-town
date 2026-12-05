@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d49683c6f050@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261206T130000
+DTEND;TZID=America/Los_Angeles:20261206T160000
+SUMMARY:Mahjong and Bites: Nyonya Tea
+LOCATION:180 Haverly Pl\, 180 Haverly Pl.\, 3rd Fl\, San Francisco\, China
+ town\, San Francisco
+URL:https://ma.to/event/mahjong-bites-nyonya-tea-06-dec-2026
+DESCRIPTION:Theatre\nhttps://ma.to/event/mahjong-bites-nyonya-tea-06-dec-2
+ 026\n\nThe final Mahjong and Bites of 2026 is an afternoon of mahjong and
+  Malaysian Nyonya food with Mo Pai Mahjong Club\, running 1–4 PM. The N
+ yonya tea time kuih-muih spread is created with Chef Linda Tay Esposito o
+ f @flavor_explosions\, served over tiles with rose “Boh” tea from the
+  Cameron Highlands. Play includes Hong Kong-style mahjong plus 1–2 Mala
+ ysian-style tables. The $60 ticket covers a dedicate
+END:VEVENT
+END:VCALENDAR

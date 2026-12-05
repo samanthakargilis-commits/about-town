@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8f31506ec985@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Holly Jolly Holiday Bar at Westwood Annex
+LOCATION:2036 Lombard St\, San Francisco\, CA Dates: November 12 – Decem
+ ber 27\, 2026 Cost: Tickets st
+URL:https://bucketlisters.com/experience/holly-jolly-bar-at-westwood-annex
+DESCRIPTION:Featured on Funcheap\nhttps://bucketlisters.com/experience/hol
+ ly-jolly-bar-at-westwood-annex\n\nLocation: 2036 Lombard St\, San Francis
+ co\, CA Dates: November 12 – December 27\, 2026 Cost: Tickets start at 
+ $22.50 per person\, including a 90-minute seating reservation and one wel
+ come cocktail (nonalcoholic option available) The Holly Jolly Holiday Bar
+  returns to the Marina District’s Westwood Annex for another season of 
+ over-the-top holiday cheer. Expect floor-to-ceiling tinsel\, festive orna
+ ments
+END:VEVENT
+END:VCALENDAR

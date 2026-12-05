@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:629b9fa0c6d0@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T203000
+DTEND;TZID=America/Los_Angeles:20261205T223000
+SUMMARY:SF Saturday Night Pub Crawl + Public Works
+LOCATION:Zeitgeist\, 199 Valencia St\, San Francisco\, CA 94103\, USA\, Sa
+ n Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/meetup-group-pyqtysgj/events/317684233/
+DESCRIPTION:Museum exhibits\nhttps://www.meetup.com/meetup-group-pyqtysgj/
+ events/317684233/\n\nI’m visiting San Francisco from Texas and pretty m
+ uch starting from scratch when it comes to SF nightlife. I’d love to ge
+ t a group together\, meet some new people\, and end the night dancing and
+  having fun. Saturday\, Dec. 5 8:30 p.m. — Zeitgeist\, 199 Valencia St.
+  We’ll meet in the beer garden\, grab a drink or a bite\, and get to kn
+ ow each other. Around 10:30 p.m. — Public Works Loft\, 161 Erie St. We
+ ’
+END:VEVENT
+END:VCALENDAR

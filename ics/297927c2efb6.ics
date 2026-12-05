@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:297927c2efb6@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Holiday Tintype Photos
+LOCATION:Foppiano Vineyards\, San Francisco
+URL:https://ma.to/event/holiday-tintype-photos-05-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/holiday-tintype-photos-05-dec-2026\n\
+ nPhotographer Vania Francesca transforms the historic barn at Foppiano Vi
+ neyards in Healdsburg\, California\, into a vintage photo parlor for one 
+ day\, creating authentic tintype portraits with antique cameras and a pro
+ cess dating back to the 1850s. Attendees can watch their photograph devel
+ op. Portraits are available from 10 AM to 4 PM\; portraits start at $75\,
+  with limited appointments available. DM 
+END:VEVENT
+END:VCALENDAR

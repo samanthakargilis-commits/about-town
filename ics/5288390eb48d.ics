@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5288390eb48d@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20270124T150000
+DTEND;TZID=America/Los_Angeles:20270124T170000
+SUMMARY:Young Concert Artists on Tour (violins\, cello\, accordion)
+LOCATION:Presidio Theatre\, 99 Moraga Ave\, San Francisco
+URL:https://www.cityboxoffice.com/orderticketsvenue.asp?p=16040
+DESCRIPTION:Concerts + Art\nhttps://www.cityboxoffice.com/orderticketsvenu
+ e.asp?p=16040\n\nPresented by Chamber Music San FranciscoWhat happens whe
+ n you intersect accordion with strings? An exhilarating program of music 
+ in motion—restless\, rhythmic\, s
+END:VEVENT
+END:VCALENDAR

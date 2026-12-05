@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2ba89c37df3e@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:Kyle Kinane Live
+LOCATION:Cobb's Comedy Club\, San Francisco
+URL:https://ma.to/event/kyle-kinane-live-05-dec-2026
+DESCRIPTION:Comedy · 2-drink minimum\nhttps://ma.to/event/kyle-kinane-liv
+ e-05-dec-2026\n\nThe December 5 performance is part of Kyle Kinane's two-
+ night stand-up run at Cobb's Comedy Club. Tickets are not sold out\, but 
+ availability is limited.
+END:VEVENT
+END:VCALENDAR

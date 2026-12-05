@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9a05b11a85e3@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Free Art Workshop: Mini Parol Sun Catchers
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
+ , CA\, San Francisco
+URL:https://sf.funcheap.com/free-art-workshop-mini-parol-sun-catchers/
+DESCRIPTION:Art + Fairs & festivals\nhttps://sf.funcheap.com/free-art-work
+ shop-mini-parol-sun-catchers/\n\nCreate art inspired by our programming a
+ t this drop-in art workshop! All ages welcome\, all materials provided. D
+ raw inspiration from parol lantern shapes and make a mini Parol sun catch
+ er in celebration of the Parol Lantern Festival.
+END:VEVENT
+END:VCALENDAR

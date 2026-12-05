@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:690bb65c955b@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261210T170000
+DTEND;TZID=America/Los_Angeles:20261210T190000
+SUMMARY:Bar Belafonte Jamaican Patty Pop-up
+LOCATION:991 Oak St\, 991 Oak St San Francisco\, San Francisco
+URL:https://partiful.com/e/TS4nabATBG7rKge0YhPf
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/TS4nabATBG7rKge0YhPf\
+ n\nBar Belafonte is so excited to be back at Third Wheel serving Jamaican
+  patties! Come by for some delicious food and mocktails and hang for a bi
+ t ☺️ Menu Beef Patty Chicken Patty Impossible Patty (NOW VEGAN!) All 
+ varieties contain: wheat\, soy\, non-vegan options contain eggs We will t
+ ry to have enough to go around\, but come early to make sure you get one!
+  Why patties\, you ask? Bar Belafonte co-owner
+END:VEVENT
+END:VCALENDAR

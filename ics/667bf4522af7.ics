@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:667bf4522af7@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261206T000000
+DTEND;TZID=America/Los_Angeles:20261206T020000
+SUMMARY:Talk to Her
+LOCATION:The Roxie Theater\, San Francisco
+URL:https://ma.to/event/talk-to-her-06-dec-2026-1
+DESCRIPTION:Discourse + Theatre\nhttps://ma.to/event/talk-to-her-06-dec-20
+ 26-1\n\nPedro Almodóvar's Oscar-winning 2002 drama TALK TO HER screens a
+ t the Roxie Theater as part of the 'In the Mood for Almodóvar' series\, 
+ presented in anticipation of the theater's upcoming run of BITTER CHRISTM
+ AS (opening December 11). Tickets are available through the Roxie Theater
+ .
+END:VEVENT
+END:VCALENDAR

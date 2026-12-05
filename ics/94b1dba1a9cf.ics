@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:94b1dba1a9cf@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Conundrum Chronicles StorySlam
+LOCATION:The Marsh San Francisco\, 1062 Valencia Street\, San Francisco
+URL:https://ma.to/event/conundrum-chronicles-storyslam-08-dec-2026
+DESCRIPTION:Theatre + Writing\nhttps://ma.to/event/conundrum-chronicles-st
+ oryslam-08-dec-2026\n\nThe Marsh's Conundrum Chronicles StorySlam brings 
+ live storytelling to the stage. Fred Brill hosts\, and featured storytell
+ er Keith Lowell Jensen joins the December 8 edition. The theme is YOU DON
+ 'T KNOW ME!\, with stories about being underestimated\, boxed into a labe
+ l\, or surprised by one's own assumptions. Tickets are available through 
+ The Marsh.
+END:VEVENT
+END:VCALENDAR

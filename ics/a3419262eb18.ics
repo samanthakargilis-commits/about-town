@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a3419262eb18@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deck The Halls
+LOCATION:2026 location TBA Dates: Opens December 8\, 2026\; closing date T
+ BA SF’s “Deck the Halls” ho
+URL:https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars
+ /
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/sf-ba
+ y-areas-festive-christmas-bars/\n\nLocation: 2026 location TBA Dates: Ope
+ ns December 8\, 2026\; closing date TBA SF’s “Deck the Halls” holid
+ ay pop-up returns for another season of over-the-top holiday cheer. Known
+  for its playful seasonal cocktails\, candy-themed décor\, and weekend b
+ runch\, this festive bar has previously transformed into a “naughty can
+ dy shop” with outdoor seating and fire pits. Follow its Instagram for t
+ he 2026 locat
+END:VEVENT
+END:VCALENDAR

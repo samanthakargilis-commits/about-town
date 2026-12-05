@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cee8ab590b40@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261213T150000
+DTEND;TZID=America/Los_Angeles:20261213T170000
+SUMMARY:Lavender Literati Social: Book Exchange
+LOCATION:Mother\, 3079 16th St San Francisco\, San Francisco
+URL:https://partiful.com/e/70O8RzS3Cp4WBXvOU7Qu
+DESCRIPTION:Gay / queer + Theatre\nhttps://partiful.com/e/70O8RzS3Cp4WBXvO
+ U7Qu\n\nJoin @LavenderLiterati for a social afternoon of queer community 
+ going into the holidays! Bring a wrapped book that you have read and love
+ d in the last year. Everyone will draw a random number and we will unwrap
+  books white elephant style\, with the opportunity for limited steals. At
+  the end\, everyone will go home with a new favorite and the full list of
+  books to add to your TBR! Please try to arri
+END:VEVENT
+END:VCALENDAR

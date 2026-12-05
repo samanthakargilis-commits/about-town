@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2654892936da@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261205T170000
+DTEND;TZID=America/Los_Angeles:20261205T230000
+SUMMARY:Give Until Gone - One Simple Wish Fundraiser
+LOCATION:Claude Ln\, null Claude Ln San Francisco\, San Francisco
+URL:https://partiful.com/e/0yCoah2ZS1HJv1gtIVf9
+DESCRIPTION:New in your area\nhttps://partiful.com/e/0yCoah2ZS1HJv1gtIVf9\
+ n\nGive Until Gone is giving back this holiday season <3 One Simple Wish 
+ brings love\, hope\, and joy to children and young adults impacted by fos
+ ter care\, crisis\, and hardship. Through our wish-granting platform\, pe
+ ople can choose a real wish submitted by a child or young adult and make 
+ it happen. Sometimes it's something they need\, like a winter coat or a l
+ aptop. Other times\, it's something just for 
+END:VEVENT
+END:VCALENDAR

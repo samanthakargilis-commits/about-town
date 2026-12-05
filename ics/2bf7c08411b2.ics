@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2bf7c08411b2@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261211T160000
+DTEND;TZID=America/Los_Angeles:20261211T190000
+SUMMARY:Berkeley Master of Design 2026 Graduate Exhibition
+LOCATION:Jacobs Institute for Design Innovation\, Jacobs Institute for Des
+ ign Innovation\, 2530 Ridge Rd\, Berkeley\, CA 94709\, USA\, Berkeley
+URL:https://luma.com/jcpuc3tp
+DESCRIPTION:Museum exhibits + Art · Berkeley\nhttps://luma.com/jcpuc3tp\n
+ \nPlease join us on Friday\, December 11th from 4–7 PM for the Berkeley
+  Master of Design (MDes) 2026 Graduate Exhibition. Taking over two floors
+  of Jacobs Hall\, the showcase will feature over 50 captivating installat
+ ions—the culminating thesis projects of this year’s Master of Design 
+ cohort. The exhibition highlights innovative use of emerging technologies
+  as creative materials\, offering an inspiring
+END:VEVENT
+END:VCALENDAR

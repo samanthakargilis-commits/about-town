@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:03da044a17d4@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T130000
+DTEND;TZID=America/Los_Angeles:20261205T140000
+SUMMARY:Slow Down: Mindfulness Meditation
+LOCATION:Palo Alto Art Center\, 1313 Newell Road\, Palo Alto\, CA\, Palo A
+ lto
+URL:https://ma.to/event/slow-down-mindfulness-meditation-2026-12-05
+DESCRIPTION:Meditation + Reading · Palo Alto\nhttps://ma.to/event/slow-do
+ wn-mindfulness-meditation-2026-12-05\n\nSlow Down with Mindfulness Medita
+ tion is a special series co-presented by the Palo Alto Library and held i
+ nside the Palo Alto Art Center galleries. This Saturday session runs for 
+ one hour\, from 1:00 PM to 2:00 PM\, with participants seated amid the ar
+ t for guided meditation. It is open to everyone\, from complete beginners
+  to those with an established practice\, and admission is free. Earlier s
+ ession
+END:VEVENT
+END:VCALENDAR

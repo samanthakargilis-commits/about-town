@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:455198749517@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T090000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Zip x SŌHN | Fuel your flow pop-up
+LOCATION:SOHN\, SOHN\, 2535 3rd St\, San Francisco\, CA 94107\, USA\, San 
+ Francisco
+URL:https://luma.com/7j43kr3g
+DESCRIPTION:New in your area\nhttps://luma.com/7j43kr3g\n\nZip is covering
+  the bill at SŌHN for a full takeover on 12/5. Grab cream-top matchas\, 
+ kimchi-fried rice\, free swag and more\, brought to you by Zip\, the AI p
+ latform for business spend. First come first serve. Limited to 2 swag ite
+ ms per person.
+END:VEVENT
+END:VCALENDAR

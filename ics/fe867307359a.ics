@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fe867307359a@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T190000
+DTEND;TZID=America/Los_Angeles:20261206T020000
+SUMMARY:Howdyversary feat. Forty Feet Tall\, Catnip and Town Bully + DJs C
+ herry Picker\, Almost Barely and Blonde Ambition
+LOCATION:Kilowatt\, 3160 16th Street\, San Francisco\, California 94103\, 
+ United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6aea3eb673dd3500011aa2a3
+DESCRIPTION:New in your area\nhttps://dice.fm/event/6aea3eb673dd3500011aa2
+ a3\n\nHowdy Gals celebrates their 3rd anniversay with Forty Feet Tall\, C
+ atnip and Town Bully + DJs Cherry Picker\, Almost Barely and Blonde Ambit
+ ion
+END:VEVENT
+END:VCALENDAR

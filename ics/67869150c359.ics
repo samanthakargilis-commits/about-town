@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:67869150c359@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T123000
+DTEND;TZID=America/Los_Angeles:20261205T143000
+SUMMARY:Sabrina's Calendar Pick-Up Party
+LOCATION:Clarion Performing Arts Center\, 2 Waverly Place\, San Francisco\
+ , San Francisco
+URL:https://ma.to/event/sabrinas-calendar-pick-up-party-05-dec-2026-1
+DESCRIPTION:Theatre\nhttps://ma.to/event/sabrinas-calendar-pick-up-party-0
+ 5-dec-2026-1\n\nSabrina's 2027 calendar pick-up party. RSVP to reserve a 
+ complimentary calendar. Features nibbles at 12:30 PM followed by live per
+ formances at 1:00 PM with Son of Paper\, Parangal\, Jubilee American Danc
+ e Theatre\, shabdancer\, BCA Dance Company (Isidro Fajardo)\, and feature
+ d dancer Megan Lowe. Held at Clarion Performing Arts Center in San Franci
+ sco's Chinatown.
+END:VEVENT
+END:VCALENDAR

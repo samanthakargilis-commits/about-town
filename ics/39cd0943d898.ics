@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:39cd0943d898@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Nights of Wonder: Pyramid of Light
+LOCATION:Transamerica Redwood Park\, 600 Montgomery St San Francisco\, San
+  Francisco
+URL:https://partiful.com/e/M0V9JpGIKeelY25uhnoN
+DESCRIPTION:Concerts\nhttps://partiful.com/e/M0V9JpGIKeelY25uhnoN\n\nSan F
+ rancisco's newest holiday tradition opens under the Pyramid. Nights of Wo
+ nder fills Transamerica Redwood Park with European-style market chalets\,
+  live music\, open-air movies and Santa visits\, all beneath the redwoods
+ . Saturday\, December 12 6:00–9:00 PM Runs Thursday through Sunday\, De
+ cember 10–27\, 2026. Free admission\, no ticket needed. This is a recom
+ mendation\, not hosted by Partiful - hoste
+END:VEVENT
+END:VCALENDAR

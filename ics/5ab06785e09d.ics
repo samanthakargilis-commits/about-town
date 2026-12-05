@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5ab06785e09d@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T120000
+DTEND;TZID=America/Los_Angeles:20261205T150000
+SUMMARY:Holidays at the Ranch
+LOCATION:Six Sigma Ranch\, Lake County\, San Francisco
+URL:https://ma.to/event/holidays-at-the-ranch-2026-12-05
+DESCRIPTION:New in your area\nhttps://ma.to/event/holidays-at-the-ranch-20
+ 26-12-05\n\nHolidays at the Ranch is an afternoon soul food day party at 
+ Six Sigma Ranch in Lake County. Chef Fernay McPherson of Minnie Bell's So
+ ul Movement brings soul food together with Six Sigma wines. Kaj Ahlmann\,
+  Zahrah Farmer and Chef Fernay McPherson host. The event runs Saturday\, 
+ December 5\, 12–3 PM. Limited tickets are available\, and seats can be 
+ reserved through Days With Zahrah.
+END:VEVENT
+END:VCALENDAR

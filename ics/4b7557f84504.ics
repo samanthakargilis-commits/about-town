@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4b7557f84504@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20270106T180000
+DTEND;TZID=America/Los_Angeles:20270106T210000
+SUMMARY:Drink & Draw - SF Doodle Club
+LOCATION:Southern Pacific Brewing\, 620 Treat Ave San Francisco\, San Fran
+ cisco
+URL:https://partiful.com/e/oKDVAzL87alaEknoIc5i
+DESCRIPTION:Art\nhttps://partiful.com/e/oKDVAzL87alaEknoIc5i\n\n🎨 Welco
+ me to the San Francisco Doodle Club! ✏️We meet every other Wednesday 
+ from 6–9 PM at Southern Pacific Brewing for a casual drink and draw mee
+ tup! 🍻 A few things to know: • 21+ only: Southern Pacific Brewing is
+  a 21+ venue\, so please bring your ID! • Drinks & food: SPB offers alc
+ oholic and non-alcoholic drinks\, as well as food. • Bring your art sup
+ plies: Sketchbook\, paper\, pens\, pencils\, an i
+END:VEVENT
+END:VCALENDAR

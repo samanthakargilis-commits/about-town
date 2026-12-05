@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5aec971b0b1f@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T120000
+DTEND;TZID=America/Los_Angeles:20261205T140000
+SUMMARY:Lips & Lashes Drag Brunch
+LOCATION:Lookout SF\, 3600 16th St @ Market\, San Francisco\, San Francisc
+ o
+URL:https://ma.to/event/lips-lashes-drag-brunch-12-pm-05-dec-2026
+DESCRIPTION:Gay / queer + Camp & Halloween\nhttps://ma.to/event/lips-lashe
+ s-drag-brunch-12-pm-05-dec-2026\n\nLips & Lashes Drag Brunch brings drag 
+ performances and brunch to Lookout SF on Saturday\, December 5. Carnie As
+ ada hosts\, with performances by Nicki Jizz\, Adriana Roy and Galilea\, a
+ nd music by DJLU. There are two showtimes: the first show begins at 12 PM
+  and a second show follows at 2 PM. Cover is $8 per person. Tickets are a
+ vailable on Eventbrite\, and the shows may sell out. Brunch cocktails are
+  a
+END:VEVENT
+END:VCALENDAR

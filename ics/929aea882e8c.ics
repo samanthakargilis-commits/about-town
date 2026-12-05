@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:929aea882e8c@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Art Center Studio Holiday Sale
+LOCATION:Palo Alto Art Center\, Palo Alto
+URL:https://ma.to/event/art-center-studio-holiday-sale-05-dec-2026
+DESCRIPTION:Art + Craft · Palo Alto\nhttps://ma.to/event/art-center-studi
+ o-holiday-sale-05-dec-2026\n\nThe Art Center Studio Holiday Sale offers h
+ andmade gifts for the holidays\, including jewelry\, ceramics\, paintings
+ \, prints\, and more crafted by local artists working in the Palo Alto Ar
+ t Center studios. The one-day sale takes place on December 5\, 2026\, fro
+ m 10 a.m. to 4 p.m. at the Palo Alto Art Center.
+END:VEVENT
+END:VCALENDAR

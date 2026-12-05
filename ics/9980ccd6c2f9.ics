@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9980ccd6c2f9@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:Castration Movie Part III
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco\, CA 94121\, San
+  Francisco
+URL:https://ma.to/event/castration-movie-part-iii-05-dec-2026
+DESCRIPTION:Theatre\nhttps://ma.to/event/castration-movie-part-iii-05-dec-
+ 2026\n\nCastration Movie Part III: Year of the Hyaena screens at 4 Star T
+ heater in San Francisco on December 5. Louise Weard and Aoife Josie Cleme
+ nts are the guests for this date. Tickets are available.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ca18a2daac54@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T193000
+DTEND;TZID=America/Los_Angeles:20261205T210000
+SUMMARY:Salsa Lessons with Ava & Rodolfo
+LOCATION:Cigar Bar & Grill / Bochica\, 850 Montgomery St.\, San Francisco\
+ , San Francisco
+URL:https://ma.to/event/salsa-lessons-with-ava-rodolfo-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/salsa-lessons-with-ava-r
+ odolfo-05-dec-2026\n\nSalsa lessons with award-winning instructors Ava Ap
+ ple & Rodolfo Guzman are held every Friday and Saturday. Check-in is at 7
+ :00 PM and the lesson runs from 7:30 PM to 9:00 PM. All levels are welcom
+ e and no partner is needed. Advance registration is $14\; walk-in admissi
+ on is $20. The class takes place downstairs at Cigar Bar & Grill / Bochic
+ a.
+END:VEVENT
+END:VCALENDAR

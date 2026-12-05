@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b59460fe67a4@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T170000
+DTEND;TZID=America/Los_Angeles:20261205T190000
+SUMMARY:Hometown Holiday Celebration
+LOCATION:Downtown Pleasanton\, 123 Main Street\, Pleasanton
+URL:https://ma.to/event/hometown-holiday-celebration-05-dec-2026-1
+DESCRIPTION:Fairs & festivals + Theatre · Pleasanton\nhttps://ma.to/event
+ /hometown-holiday-celebration-05-dec-2026-1\n\nThe Hometown Holiday Celeb
+ ration returns to Downtown Pleasanton. Festivities kick off at 5 p.m. wit
+ h an annual holiday parade featuring floats\, marching bands\, and commun
+ ity organizations. Following the parade\, a tree lighting ceremony takes 
+ place in front of the Museum on Main\, with live entertainment and a visi
+ t from Santa and Mrs. Claus. New this year is an ASL viewing area: a desi
+ gnated standi
+END:VEVENT
+END:VCALENDAR

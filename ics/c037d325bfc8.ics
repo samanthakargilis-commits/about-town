@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c037d325bfc8@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261206T100000
+DTEND;TZID=America/Los_Angeles:20261206T110000
+SUMMARY:Atlas Club Strength @ The Yard
+LOCATION:The Yard Cow Hollow\, 1906 Union St San Francisco\, San Francisco
+URL:https://partiful.com/e/sazTkWJ77qlCvCpW0FCt
+DESCRIPTION:New in your area\nhttps://partiful.com/e/sazTkWJ77qlCvCpW0FCt\
+ n\nExcited to partner with our friends at The Yard at their Union Street 
+ location in Cow Hollow for Week 5 of 8 in our progressive overload progra
+ m. Workout followed by coffee / smoothies at Franko and Friends down the 
+ street on Union. About The Atlas Club The Atlas Club is a strength club i
+ n San Francisco focused on performance. We train together\, recover toget
+ her\, and push each other to perform bet
+END:VEVENT
+END:VCALENDAR

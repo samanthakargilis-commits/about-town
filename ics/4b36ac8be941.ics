@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4b36ac8be941@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T140000
+SUMMARY:Holiday Pop-Up on Central
+LOCATION:Central between Oak & Page\, San Francisco
+URL:https://ma.to/event/holiday-pop-up-on-central-05-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/holiday-pop-up-on-central-05-dec-2026
+ \n\nThe Holiday Pop-Up runs Sat Dec 5\, 11am–2pm on Central between Oak
+  & Page\, featuring eight local vendors. Located in NoPa\, it sits a few 
+ blocks from Madrone Art Bar\, so both Dec 5 markets can be visited.
+END:VEVENT
+END:VCALENDAR

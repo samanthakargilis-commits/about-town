@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a35509cb0ab3@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Makers Market Local Artist Holiday Fair at First Street Napa
+LOCATION:First Street Napa\, 1300 1st St\, Napa\, CA 94559\, Napa
+URL:https://sf.funcheap.com/makers-market-local-artist-holiday-fair-street
+ -napa/
+DESCRIPTION:Craft + Fairs & festivals · Napa\nhttps://sf.funcheap.com/mak
+ ers-market-local-artist-holiday-fair-street-napa/\n\nThe Makers MarketTM 
+ Local Artist Fair is returning to First Street Napa\, uniting beloved loc
+ al artisans\, makers\, and small brands for a festive open-air marketplac
+ e just in time for Christmas and the cozy winter days ahead. Embrace the 
+ joyful spirit of the holidays with creativity\, ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:921cc6b95615@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261205T133000
+DTEND;TZID=America/Los_Angeles:20261205T142000
+SUMMARY:Mark Foehringer's Nutcracker Sweets
+LOCATION:Cowell Theater\, Fort Mason Center\, San Francisco
+URL:https://ma.to/event/mark-foehringers-nutcracker-sweets-05-dec-2026-1
+DESCRIPTION:Theatre\nhttps://ma.to/event/mark-foehringers-nutcracker-sweet
+ s-05-dec-2026-1\n\nThis 1:30pm showing is part of the 18th season of Mark
+  Foehringer's Nutcracker Sweets\, a 50-minute production of the classic h
+ oliday ballet for families with small children and audiences of all ages\
+ , performed at the Cowell Theater\, Fort Mason Center. The season runs 12
+ /5-12/20 with 11am and 1:30pm showings. Tickets are available through for
+ tmason.org.
+END:VEVENT
+END:VCALENDAR

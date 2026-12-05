@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ce589da4c080@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261206T090000
+DTEND;TZID=America/Los_Angeles:20261206T110000
+SUMMARY:Winterfest Wreathmaking: 9 AM
+LOCATION:Salesforce Park\, San Francisco
+URL:https://ma.to/event/winterfest-wreathmaking-9-am-06-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/winterfest-wreathmaking-
+ 9-am-06-dec-2026\n\nWinterfest's holiday wreathmaking workshop runs at 9 
+ AM\, one of three sessions on Sunday\, December 6\, alongside noon and 3 
+ PM. Free reservations are required\, and wreathmaking tickets are release
+ d on Eventbrite at noon on Monday\, November 23. The workshop is part of 
+ Winterfest at Salesforce Park\, December 4–6.
+END:VEVENT
+END:VCALENDAR

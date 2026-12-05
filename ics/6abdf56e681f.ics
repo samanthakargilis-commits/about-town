@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6abdf56e681f@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261218T190000
+DTEND;TZID=America/Los_Angeles:20261218T220000
+SUMMARY:Homemade: Open Mic
+LOCATION:4055 Telegraph Ave\, 4055 Telegraph Ave Oakland\, Oakland
+URL:https://partiful.com/e/hgR0bDcn2PEVCyTsNltJ
+DESCRIPTION:Singing + Art · Oakland\nhttps://partiful.com/e/hgR0bDcn2PEVC
+ yTsNltJ\n\nWe’re back! This time with our open mic ✨ at the friendlie
+ st spot in Oakland. We’d love to find the next featured artist for Home
+ made. Whether you're a seasoned artist or just starting to explore your c
+ reative side\, this is a safe space for you to share your music\, spoken 
+ word\, songs. All genres\, all styles. Sign-Ups: Here when you RSVP or in
+ -person from 7.00pm Performances: 7.30 - 10pm Follow us 
+END:VEVENT
+END:VCALENDAR

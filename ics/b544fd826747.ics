@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b544fd826747@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Find Your Groove: Integrating Music and Clown
+LOCATION:Church of Clown\, 2400 Bayshore Blvd.\, San Francisco\, CA 94134\
+ , San Francisco
+URL:https://sf.funcheap.com/find-groove-integrating-music-clown/
+DESCRIPTION:Weird & unusual + Comedy\nhttps://sf.funcheap.com/find-groove-
+ integrating-music-clown/\n\nAre you a clown who loves to lip sync\, a dra
+ g artist who loves a high-concept number\, or a juggler who loves a good 
+ beat? Yay! This workshop was designed for you. Whether you’re a seasone
+ d performer or new to the stage\, this workshop teaches ...
+END:VEVENT
+END:VCALENDAR

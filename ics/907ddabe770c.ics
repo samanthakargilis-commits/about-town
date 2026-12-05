@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:907ddabe770c@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261210T190000
+DTEND;TZID=America/Los_Angeles:20261210T200000
+SUMMARY:SFCM Trombone Quartet Christmas Concert
+LOCATION:First Baptist Church of San Francisco\, 22 Waller St\, San Franci
+ sco\, San Francisco
+URL:https://sf.funcheap.com/sfcm-trombone-quartet-christmas-concert/
+DESCRIPTION:Concerts · Thursday evening\nhttps://sf.funcheap.com/sfcm-tro
+ mbone-quartet-christmas-concert/\n\nPlease join us on Thursday\, December
+  10th for our Christmas concert! On top of jazzy holiday classics\, we’
+ ll feature works from Bach\, Bozza\, Debussy\, and more!
+END:VEVENT
+END:VCALENDAR

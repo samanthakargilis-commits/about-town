@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e56c0589a1ae@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261205T190000
+DTEND;TZID=America/Los_Angeles:20261205T210000
+SUMMARY:Trinket Trade After Dark
+LOCATION:Beyond the Leaf\, 3343 Castro Valley Blvd\, Castro Valley\, CA 94
+ 546\, Castro Valley
+URL:https://ma.to/event/trinket-trade-after-dark-05-dec-2026
+DESCRIPTION:Museum exhibits + Craft · Castro Valley\nhttps://ma.to/event/
+ trinket-trade-after-dark-05-dec-2026\n\nTrinket Trade After Dark is co-ho
+ sted by Lucky Twist and Beyond the Leaf. Attendees can bring trinkets fro
+ m their personal collections to swap or come empty-handed and receive goo
+ dies to get started. The evening includes goodie bags\, giveaways and raf
+ fles\, DIY activities\, holiday movies playing all night\, discounts arou
+ nd the store for holiday shopping\, and free champagne for guests 21 and 
+ older. 
+END:VEVENT
+END:VCALENDAR

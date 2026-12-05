@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:513421c42c2f@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Winter Wonderland at The Vault Garden
+LOCATION:555 California St\, San Francisco\, CA 94104 Dates: November 27 t
+ o December 24\, 2026 The Vau
+URL:https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars
+ /
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/sf-ba
+ y-areas-festive-christmas-bars/\n\nLocation: 555 California St\, San Fran
+ cisco\, CA 94104 Dates: November 27 to December 24\, 2026 The Vault Garde
+ n’s heated\, tented outdoor patio transforms into a glittering holiday 
+ escape\, with festive decorations\, seasonal cocktails\, and a front-row 
+ view of the towering Christmas tree. This year’s theme is The Island of
+  Misfit Toys \, making it a cozy spot for a little holiday cheer in the F
+ inancial 
+END:VEVENT
+END:VCALENDAR

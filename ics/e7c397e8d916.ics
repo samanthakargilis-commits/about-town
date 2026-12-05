@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e7c397e8d916@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T140000
+SUMMARY:Photos with Santa at Pet Food Express
+LOCATION:Pet Food Express\, San Francisco
+URL:https://presidio.gov/explore/events/photos-with-santa-at-pet-food-expr
+ ess/
+DESCRIPTION:New in your area\nhttps://presidio.gov/explore/events/photos-w
+ ith-santa-at-pet-food-express/\n\nCelebrate the holidays with H.A.L.O. Re
+ scue’s Photos with Santa event at Pet Food Express in the Presidio\, Sa
+ n Francisco.
+END:VEVENT
+END:VCALENDAR

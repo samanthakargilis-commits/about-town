@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fa85431ab3c7@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261213T193000
+DTEND;TZID=America/Los_Angeles:20261213T213000
+SUMMARY:A Festive Tradition Returns: A Merry-Achi Christmas
+LOCATION:Davies Symphony Hall\, 201 Van Ness Ave\, San Francisco\, CA 9410
+ 2\, San Francisco
+URL:https://sf.funcheap.com/a-festive-tradition-returns-a-merry-achi-chris
+ tmas-sf-symphony/
+DESCRIPTION:Musical theatre + Concerts\nhttps://sf.funcheap.com/a-festive-
+ tradition-returns-a-merry-achi-christmas-sf-symphony/\n\nKick off your ho
+ liday season with an annual festive favorite: A Merry-Achi Christmas! Led
+  by the incomparable José Hernández\, Mariachi Sol de México®️ retu
+ rns to Davies Symphony Hall for their annual musical tribute to Mexico’
+ s Christmas traditions. Experience a multicultural celebration as the ens
+ emble sings and ...
+END:VEVENT
+END:VCALENDAR

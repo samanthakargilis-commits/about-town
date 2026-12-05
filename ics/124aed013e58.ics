@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:124aed013e58@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261219T103000
+DTEND;TZID=America/Los_Angeles:20261219T123000
+SUMMARY:The Snowfall Event
+LOCATION:Ursula Meyer Library\, 1461 E Morada Ln Stockton\, Stockton
+URL:https://partiful.com/e/l0hGVTkBb4rEMaeFcSAI
+DESCRIPTION:Reading · Stockton\nhttps://partiful.com/e/l0hGVTkBb4rEMaeFcS
+ AI\n\nWelcome to Meet Us Under the Snowfall!💙 A little winter magic is
+  making its way to The Traveling Journal Club! Join us for a cozy afterno
+ on dedicated to journaling\, creativity\, and community.
+END:VEVENT
+END:VCALENDAR

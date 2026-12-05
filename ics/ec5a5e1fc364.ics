@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ec5a5e1fc364@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:Safe Sends Community Festival
+LOCATION:Movement Sunnyvale\, 815 Stewart Dr\, Sunnyvale\, CA\, Sunnyvale
+URL:https://ma.to/event/safe-sends-community-festival-05-dec-2026
+DESCRIPTION:Fairs & festivals · Sunnyvale\nhttps://ma.to/event/safe-sends
+ -community-festival-05-dec-2026\n\nThe Safe Sends Community Festival at M
+ ovement Sunnyvale is a two-day climbing event on December 5–6\, 2026. T
+ he program features Pro Athlete Clinics including Kai Lightner's 'Beta fo
+ r Your Body' and Melissa Ruiz's 'Finding Your Own Path'. Attendees can jo
+ in Gym-to-Crag clinics led by professional guides from Rise Outside Colle
+ ctive\, a Climb-a-Thon fundraiser supporting local affinity climbing grou
+ p
+END:VEVENT
+END:VCALENDAR

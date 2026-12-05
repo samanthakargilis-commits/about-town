@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ebde9c9d96f3@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261206T180000
+DTEND;TZID=America/Los_Angeles:20261206T200000
+SUMMARY:Try Harder @ Stay Gold
+LOCATION:Stay Gold\, 2635 San Pablo Ave Oakland\, Oakland
+URL:https://partiful.com/e/HXF8Lw2yYthEMOckgVBz
+DESCRIPTION:Oakland\nhttps://partiful.com/e/HXF8Lw2yYthEMOckgVBz\n\nLast m
+ inute addition! We got asked last week to join this line up\, and the foo
+ d is so good at Stay Gold we said\, of course! Come hang\, grab some deli
+ cious grub\, and watch us jam 🤘 We are second in the line up and go on
+  shortly after 7. Sun Dec 6 Stay Gold Deli\, Oakland Dog House\, Nothing 
+ Special\, Driver Coaster\, Try Harder\, Dowse a/a $10 6pm/7pm
+END:VEVENT
+END:VCALENDAR

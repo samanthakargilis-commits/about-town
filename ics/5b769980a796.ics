@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5b769980a796@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Zander Schloss (Circle Jerks) w/ Ronan Mulligan (The Hooks)
+LOCATION:The Lost Church\, 988 Columbus Ave\, SF\, CA\, SF
+URL:https://sf.funcheap.com/zander-schloss-circle-jerks-ronan-mulligan-hoo
+ ks/
+DESCRIPTION:Camp & Halloween\nhttps://sf.funcheap.com/zander-schloss-circl
+ e-jerks-ronan-mulligan-hooks/\n\n$18 General Admission Doors at 7:30pm. S
+ how from 8:15-10:30pm with one intermission ALL AGES Zander Schloss Music
+ ian\,Actor\,Composer • Breakout Role: Made his film debut as “Kevin t
+ he Nerd” in Alex Cox’s 1984 cult classic film Repo Man\, which also f
+ eatured music by the Circle Jerks. • Circle Jerks: Joined the band ...
+END:VEVENT
+END:VCALENDAR

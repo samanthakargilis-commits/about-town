@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d2e31e203829@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261206T140000
+DTEND;TZID=America/Los_Angeles:20261206T160000
+SUMMARY:Popovich Comedy Pet Theater
+LOCATION:Great Star Theater\, San Francisco
+URL:https://ma.to/event/popovich-comedy-pet-theater-06-dec-2026
+DESCRIPTION:Comedy + Theatre\nhttps://ma.to/event/popovich-comedy-pet-thea
+ ter-06-dec-2026\n\nGregory Popovich and his cast of more than 30 rescued 
+ pets come to the Great Star Theater in San Francisco's Chinatown for one 
+ Sunday only\, direct from 20 years on the Las Vegas Strip. The show featu
+ res classic European clowning\, vaudeville stunts\, and precision jugglin
+ g\, alongside talented dogs\, cats\, and birds. Performances are at 2 PM 
+ and 5 PM on December 6. Tickets available.
+END:VEVENT
+END:VCALENDAR

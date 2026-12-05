@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c5b1cf890654@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261211T220000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:irL word 💒 the body night: san francisco
+LOCATION:Jolene's\, 2700 16th St San Francisco\, San Francisco
+URL:https://partiful.com/e/CrlFY49529YirjLWrsrl
+DESCRIPTION:New in your area\nhttps://partiful.com/e/CrlFY49529YirjLWrsrl\
+ n\nyour prayers have been answered! irL word 💗 @thebodynetflix on dece
+ mber 11 at @jolenessf 💒 sounds by @arktoi.wav & @djmamasan 🎧 hosted
+  by @jizellemaia 👼🏼 our first ever irL in san francisco!!!!!! elise
+  & katie lookalike contests at midnight 🏆 winners get lifetime free en
+ try to irL word & $50! more info on how to enter soon ✨ ✝️ 2004 cat
+ holic school dress code 🕯️ confessional booth 🩸 special drinks
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5cab7c5df892@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T130000
+SUMMARY:Cafecito Workshop
+LOCATION:Pacífico\, 201 Franklin St\, San Francisco CA\, San Francisco
+URL:https://ma.to/event/cafecito-workshop-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/cafecito-workshop-05-dec
+ -2026\n\nThe first Cafecito Workshop takes place at Pacífico in collabor
+ ation with The Coldbrew Theory. This interactive introductory session exp
+ lores the world of coffee\, coffee history\, and how to recognize and app
+ reciate a good cup. Admission includes a basket of traditional Colombian 
+ treats: arepitas\, empanaditas\, pandebonos and buñuelitos. No coffee ex
+ pertise is required—just curiosity. Limited spots 
+END:VEVENT
+END:VCALENDAR

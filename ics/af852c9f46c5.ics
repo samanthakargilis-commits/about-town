@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af852c9f46c5@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261206T141500
+DTEND;TZID=America/Los_Angeles:20261206T151500
+SUMMARY:Chinese Brush Painting Workshop
+LOCATION:Jiaren Cafe\, 1171 Homestead Road\, #140b\, Santa Clara\, CA 9505
+ 0 Santa Clara\, Santa Clara
+URL:https://www.eventbrite.com/e/chinese-brush-painting-workshop-tickets-1
+ 997510768480
+DESCRIPTION:Craft + Art · Santa Clara\nhttps://www.eventbrite.com/e/chine
+ se-brush-painting-workshop-tickets-1997510768480\n\nDiscover the beauty o
+ f traditional Chinese brush painting in a relaxing\, hands-on workshop de
+ signed for all experience levels.
+END:VEVENT
+END:VCALENDAR

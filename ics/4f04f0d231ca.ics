@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4f04f0d231ca@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261206T190000
+DTEND;TZID=America/Los_Angeles:20261206T210000
+SUMMARY:Kev Adams: Do You Wanna Hang Out?
+LOCATION:Cobb's Comedy Club\, 915 Columbus Avenue\, San Francisco\, San Fr
+ ancisco
+URL:https://ma.to/event/kev-adams-06-dec-2026
+DESCRIPTION:Comedy · 2-drink minimum\nhttps://ma.to/event/kev-adams-06-de
+ c-2026\n\nFrench comedian Kev Adams brings his show “DO YOU WANNA HANG 
+ OUT?” to Cobb’s Comedy Club in San Francisco on Sunday\, December 6. 
+ Performing in English\, Kev blends French and American culture\, humor\, 
+ and everyday observations. Known from French cinema and America’s Got T
+ alent\, he is taking on the American stand-up scene. Show starts at 7 PM\
+ , with doors opening at 6 PM. Tickets are almost gone\; avai
+END:VEVENT
+END:VCALENDAR

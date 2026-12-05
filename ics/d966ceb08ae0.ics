@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d966ceb08ae0@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Tango Classes & Practica
+LOCATION:Muddy Waters\, 521 Valencia St at 16th\, San Francisco\, CA 94110
+ \, San Francisco
+URL:https://ma.to/event/tango-classes-practica-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/tango-classes-practica-0
+ 5-dec-2026\n\nA weekly tango session at Muddy Waters in the Mission. Clas
+ ses run from 11am to 1pm with Glenn\, beginning with basics before improv
+ isation and musicality. The practica follows from 1pm to 4pm. Beginners a
+ re welcome and no partner is needed. Attendees can join for the class or 
+ stay for the whole afternoon.
+END:VEVENT
+END:VCALENDAR

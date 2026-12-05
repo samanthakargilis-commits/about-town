@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0e4fac5a230c@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T070000
+DTEND;TZID=America/Los_Angeles:20261205T090000
+SUMMARY:EPL Football: Saturday
+LOCATION:Maggie McGarry's\, San Francisco
+URL:https://ma.to/event/epl-football-saturday-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/epl-football-saturday-05
+ -dec-2026\n\nMaggie McGarry's hosts a day of Premier League football view
+ ing in North Beach\, San Francisco. Saturday's schedule starts with Man U
+ nited v Coventry\, Leeds v Ipswich and Aston Villa v Crystal Palace at 7a
+ m\, followed by Nottm' Forest v Brighton at 9:30am and Brentford v Manche
+ ster City at noon. All matches are shown inside\, with select matches als
+ o available outside. The bar opens early for the foo
+END:VEVENT
+END:VCALENDAR

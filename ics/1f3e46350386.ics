@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1f3e46350386@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T090000
+DTEND;TZID=America/Los_Angeles:20261205T130000
+SUMMARY:First Saturday at Veggielution
+LOCATION:Veggielution\, 647 S King Rd\, San Jose\, San Jose
+URL:https://ma.to/event/first-saturday-at-veggielution-05-dec-2026
+DESCRIPTION:Discourse · San Jose\nhttps://ma.to/event/first-saturday-at-v
+ eggielution-05-dec-2026\n\nJoin Veggielution for the last First Saturday 
+ event of the year. The morning program includes a Farm Stand\, Youth Gard
+ en activities\, children's storytime\, a scavenger hunt\, a clean air wor
+ kshop\, and community workshops. Visitors are invited to explore the farm
+  and participate in a Site Master Plan Preview and Community Feedback Ses
+ sion to share ideas about the farm's future. Admission\, parking\, an
+END:VEVENT
+END:VCALENDAR

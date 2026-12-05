@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:85ccdb6461b4@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261206T150000
+DTEND;TZID=America/Los_Angeles:20261206T170000
+SUMMARY:Napa Holiday Mixer\, 40+
+LOCATION:JaM Cellars Wine & Music Center\, 1460 First Street\, Downtown Na
+ pa\, Napa
+URL:https://ma.to/event/napa-holiday-mixer-40-06-dec-2026
+DESCRIPTION:Napa\nhttps://ma.to/event/napa-holiday-mixer-40-06-dec-2026\n\
+ nThe Napa Holiday Mixer brings singles aged 40 and over together for a ho
+ liday social at JaM Cellars Wine & Music Center in Downtown Napa. Join us
+  for an afternoon of mingling.
+END:VEVENT
+END:VCALENDAR

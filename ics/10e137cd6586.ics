@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:10e137cd6586@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Nob Hill Street Sweep
+LOCATION:Le Beau Market\, 1263 Leavenworth St\, San Francisco\, San Franci
+ sco
+URL:https://sf.funcheap.com/nob-hill-street-sweep-2/
+DESCRIPTION:Discourse\nhttps://sf.funcheap.com/nob-hill-street-sweep-2/\n\
+ nOur next cleanup: Saturday\, December 5 Starts at 9:45 AM @ Le Beau Mark
+ et We’ll have all the cleanup supplies ready for you. Just bring yourse
+ lf and a little neighborhood spirit! Afterward\, stick around for coffee\
+ , fresh fruit\, and friendly conversation. While you’re at Le Beau Mark
+ et\, you can even ...
+END:VEVENT
+END:VCALENDAR

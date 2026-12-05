@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bd2eae855b19@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261213T120000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+SUMMARY:Mahjong and Eats: Flavors of Hong Kong and Taiwan
+LOCATION:Volcano Kimchi\, 1074 Illinois St San Francisco\, San Francisco
+URL:https://partiful.com/e/MCD1T2b0YiPZlVnFvKAE
+DESCRIPTION:New in your area\nhttps://partiful.com/e/MCD1T2b0YiPZlVnFvKAE\
+ n\nJoin Mo Pai Mahjong Club for our final event of 2026. Experience an in
+ timate afternoon of mahjong paired with nostalgic Hong Kong and Taiwanese
+  comfort food at Volcano Kimchi's Dogpatch hub. Situated in an industrial
+ -meets-creative waterfront neighborhood\, we're partnering with LauLauMeo
+ w and Oramasama of Péng Yǒu for a curated tableside tasting experience.
+  Details: 🀄️ Admission includes a dedicat
+END:VEVENT
+END:VCALENDAR

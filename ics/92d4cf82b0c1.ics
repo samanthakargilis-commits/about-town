@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:92d4cf82b0c1@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:German Game Night
+LOCATION:Goethe-Institut San Francisco\, 657 Howard Street San Francisco\,
+  CA 94105
+URL:https://sf.funcheap.com/german-game-night-3/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/german-game-night-3/
+ \n\nThis fall\, we will be hosting a monthly board game night for teens a
+ nd adults to practice speaking German. Join us\, even if you’re feeling
+  rusty! We have a variety of games at the Institut to share and can adapt
+  them to various language levels. ...
+END:VEVENT
+END:VCALENDAR

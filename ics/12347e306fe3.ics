@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:12347e306fe3@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261221T193000
+DTEND;TZID=America/Los_Angeles:20261221T213000
+SUMMARY:Little Women (1994)
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+URL:https://ticketing.uswest.veezi.com/purchase/20554?siteToken=d2atbcege5
+ knqsavntt91g1250
+DESCRIPTION:New in your area\nhttps://ticketing.uswest.veezi.com/purchase/
+ 20554?siteToken=d2atbcege5knqsavntt91g1250\n\nRated PG. Little Women\, 19
+ 94 Directed by Gillian Armstrong With their father away as a chaplain in 
+ the Civil War\, Jo\, Meg\, Beth and Amy grow up with their mother in some
+ what reduced circumstances. They are a close family who inevitably have t
+ heir squabbles and tragedies. But the bond holds even when\, later\, male
+  friends start to become a part of the household.
+END:VEVENT
+END:VCALENDAR

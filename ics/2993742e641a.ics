@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2993742e641a@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Holiday Movie Music Night at the Union Holiday Ice Rink
+LOCATION:The Safeway Holiday Ice Rink in Union Square presented by Kaiser 
+ Perma\, 333 Post Street\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/holiday-movie-music-night-union-holiday-ice-ri
+ nk-sf/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/holiday-movie-music-
+ night-union-holiday-ice-rink-sf/\n\nNew this season\, Mid-Week Merriment 
+ brings a different theme to the ice every Wednesday night at 8:30 p.m. Th
+ e series begins November 11 with Onesies Wednesday and continues with The
+  Rhinestone Rink\, a country-glam night on November 18\, Holiday Movie Mu
+ sic Night on December 9\, ...
+END:VEVENT
+END:VCALENDAR

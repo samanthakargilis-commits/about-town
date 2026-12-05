@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3e4ee13b210c@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T174500
+DTEND;TZID=America/Los_Angeles:20261205T194500
+SUMMARY:Eliot Valz & Friends Live Jazz
+LOCATION:Old Skool Cafe\, 1429 Mendell St\, San Francisco\, San Francisco
+URL:https://ma.to/event/eliot-valz-friends-live-jazz-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/eliot-valz-friends-live-
+ jazz-05-dec-2026\n\nEliot Valz & Friends perform live jazz at Old Skool C
+ afe\, a soul food jazz supper club\, during dinner service. Dinner runs 5
+ –9 PM and the music begins at 5:45 PM. The weekly specials for the Wedn
+ esday–Saturday run of December 2–5 include roasted butternut squash s
+ oup\, mixed beet and goat cheese salad\, classic mixed seafood cioppino\,
+  and warm apple cobbler. Reservations are available through the ca
+END:VEVENT
+END:VCALENDAR

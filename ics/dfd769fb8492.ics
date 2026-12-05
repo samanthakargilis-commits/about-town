@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dfd769fb8492@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T150000
+SUMMARY:SALADS + STRIDES
+LOCATION:sweetgreen\, 5959 Shellmound St\, Unit 85 Emeryville\, Emeryville
+URL:https://partiful.com/e/gnCQsvLCxmIPrr9GNBOk
+DESCRIPTION:Emeryville\nhttps://partiful.com/e/gnCQsvLCxmIPrr9GNBOk\n\nJoi
+ n Town Strides and sweetgreen for a morning of movement\, community\, and
+  good food! We'll meet at the new sweetgreen in Emeryville at 11:00 AM be
+ fore heading out for a 30-minute run/walk along the beautiful Emeryville 
+ Marina. All paces and fitness levels are welcome\, so whether you're runn
+ ing\, walking\, or somewhere in between\, there's a place for you! We'll 
+ wrap up back at sweetgreen to enjoy so
+END:VEVENT
+END:VCALENDAR

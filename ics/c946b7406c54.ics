@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c946b7406c54@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T070000
+DTEND;TZID=America/Los_Angeles:20261205T103000
+SUMMARY:Mountain View Cars and Coffee
+LOCATION:2410 Charleston Road\, Charleston Road\, Mountain View
+URL:https://carsandcoffeeevents.com/events/mountain-view-cars-and-coffee
+DESCRIPTION:Mountain View\nhttps://carsandcoffeeevents.com/events/mountain
+ -view-cars-and-coffee\n\nA monthly cars and coffee gathering showcasing a
+ ll types of vehicles\, from classics to modern rides\, with coffee and a 
+ casual community atmosphere.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2eb86cd683a6@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20270130T193000
+DTEND;TZID=America/Los_Angeles:20270130T213000
+SUMMARY:Napoleon Dynamite Live
+LOCATION:Presidio Theatre\, 99 Moraga Ave\, San Francisco
+URL:https://www.presidiotheatre.org/ticket-path?EventInstanceId=80001&Show
+ Name=napoleon-dynamite-live&ShowId=140&performance=1
+DESCRIPTION:A walk from home + Theatre\nhttps://www.presidiotheatre.org/ti
+ cket-path?EventInstanceId=80001&ShowName=napoleon-dynamite-live&ShowId=14
+ 0&performance=1\n\nSince the beloved indie classic Napoleon Dynamite was 
+ released in 2004 much has changed\, but the endearing and enduring charac
+ ters stay in our hearts. This uniq
+END:VEVENT
+END:VCALENDAR

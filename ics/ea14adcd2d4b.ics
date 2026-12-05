@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ea14adcd2d4b@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T140000
+DTEND;TZID=America/Los_Angeles:20261205T153000
+SUMMARY:Snowman on Canvas Workshop
+LOCATION:Weekes Library\, Hayward\, Hayward
+URL:https://ma.to/event/snowman-on-canvas-workshop-05-dec-2026
+DESCRIPTION:Reading + Art · Hayward\nhttps://ma.to/event/snowman-on-canva
+ s-workshop-05-dec-2026\n\nFamily Fun Art hosts a Snowman on Canvas worksh
+ op at Weekes Library in Hayward. Participants paint a snowman on canvas\,
+  and all supplies are provided. Attendance is free\, but registration is 
+ required. Registration is completed once per family\, with the number of 
+ children attending noted in the registration comments. The library parkin
+ g lot is small\, and street parking is available nearby.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c0dc875b0d07@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T140000
+SUMMARY:creative technologist holiday market
+LOCATION:tiat\, tiat\, 151 Powell St\, San Francisco\, CA 94102\, USA\, Sa
+ n Francisco
+URL:https://luma.com/tiatholiday
+DESCRIPTION:Fairs & festivals + Art\nhttps://luma.com/tiatholiday\n\nThe C
+ reative Technologist Holiday Market returns with gifts for creative techn
+ ologists\, alongside a debut of works from the STUDIO WORKS series. Artis
+ t talks and a celebratory launch of the inaugural cohort begin at 11:30 A
+ M. Hot chocolate and cookies are available\, and a holiday live-code musi
+ c set may take place. The market runs 11:00 AM–2:00 PM. Vendor applicat
+ ions are open.
+END:VEVENT
+END:VCALENDAR

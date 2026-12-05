@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:69780a330498@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261218T190000
+DTEND;TZID=America/Los_Angeles:20261218T220000
+SUMMARY:Single Awareness Dinner Monthly: San Jose | Foodies + New Friends
+LOCATION:Restaurant of the Month\, West Santa Clara Street\, San Jose\, CA
+  95113 San Jose\, San Jose
+URL:https://www.eventbrite.com/e/single-awareness-dinner-monthly-san-jose-
+ foodies-new-friends-tickets-1982979051724
+DESCRIPTION:San Jose\nhttps://www.eventbrite.com/e/single-awareness-dinner
+ -monthly-san-jose-foodies-new-friends-tickets-1982979051724\n\nCelebrate 
+ your singleness and make new friends over dinner! Connect with other happ
+ ily single locals and shake your fist at couples.
+END:VEVENT
+END:VCALENDAR

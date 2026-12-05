@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6c85f69623e5@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T140000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Making Worlds: Art\, Food\, Memory
+LOCATION:SFAC Main Gallery\, 401 Van Ness Avenue\, San Francisco\, San Fra
+ ncisco
+URL:https://ma.to/event/making-worlds-art-food-memory-05-dec-2026-1
+DESCRIPTION:Art + Reading\nhttps://ma.to/event/making-worlds-art-food-memo
+ ry-05-dec-2026-1\n\n“Making Worlds: Art\, Food\, Memory\, and the Futur
+ es We Create” is a participatory workshop and multimedia presentation l
+ ed by bryant terry. Drawing on histories of the African diaspora\, it exp
+ lores memory\, time and imagination across art\, food\, publishing and so
+ cial practice through conversation\, reflection and a cooking demonstrati
+ on. The workshop is presented in conversation with the group exhibi
+END:VEVENT
+END:VCALENDAR

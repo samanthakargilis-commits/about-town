@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ebfb5746d4bf@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261211T190000
+DTEND;TZID=America/Los_Angeles:20261211T210000
+SUMMARY:F45 North Beach Holiday Cookie Swap
+LOCATION:F45 Training North Beach\, 350 Bay St San Francisco\, San Francis
+ co
+URL:https://partiful.com/e/g5fsllmXC89Bqme7rqsT
+DESCRIPTION:New in your area\nhttps://partiful.com/e/g5fsllmXC89Bqme7rqsT\
+ n\n‘TIS THE SEASON FOR A COOKIE SWAP!!! Let’s gather round and celebr
+ ate the holiday season with our favorite f45 community and a cookie swap!
+  Everyone bring a batch of your favorite cookies or dessert\, and we’ll
+  all get to share and try each others. Bring your family and friends and 
+ an extra Tupperware to bring some goodies home! Not a big baker? Feel fre
+ e to bring some beverages or other sweet trea
+END:VEVENT
+END:VCALENDAR

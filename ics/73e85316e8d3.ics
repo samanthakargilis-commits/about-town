@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:73e85316e8d3@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261210T180000
+DTEND;TZID=America/Los_Angeles:20261210T200000
+SUMMARY:Artificially Curious
+LOCATION:488 Bryant St\, 488 Bryant St\, San Francisco\, CA 94107\, USA\, 
+ San Francisco
+URL:https://luma.com/stw3suil
+DESCRIPTION:Theatre + Art · Thursday evening\nhttps://luma.com/stw3suil\n
+ \nJoin New Deal Design and Vizcom for an evening about robots\, physical 
+ AI and the connection between human and machine. Walk through a gallery-s
+ tyle look at NDD’s design process\, from early sketches to production-r
+ eady concepts. Alongside it\, see how Vizcom helps designers explore new 
+ directions faster. At 7 PM\, NDD founder Gadi Amit takes the stage to tal
+ k about physical AI\, wearables\, and the gap
+END:VEVENT
+END:VCALENDAR

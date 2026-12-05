@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e4d9acce2dab@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261207T190000
+DTEND;TZID=America/Los_Angeles:20261207T210000
+SUMMARY:SF Chess Club - World Chess Championship Celebration
+LOCATION:Anina\, 482 Hayes St San Francisco\, San Francisco
+URL:https://partiful.com/e/SQgsoVduoYNL49wC0cR5
+DESCRIPTION:Discourse\nhttps://partiful.com/e/SQgsoVduoYNL49wC0cR5\n\nAnin
+ a is 21+ BRING YOUR ID - outside food is allowed! Come talk about the wor
+ ld chess championship! New boards should be here. Will also set up some p
+ uzzles from the WCC! We are currently fundraising for new boards - Venmo 
+ @connorsullivan1998 with "SF Chess Club" in the note - $5 gets us half of
+  a new board! make sure you get a drink - our hosts at Anina are very sup
+ portive! All Levels Welcome - E
+END:VEVENT
+END:VCALENDAR

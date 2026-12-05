@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1ceb83867f31@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261205T150000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:Jesse Hernandez Book Signing
+LOCATION:Kinokuniya San Francisco\, San Francisco
+URL:https://ma.to/event/jesse-hernandez-book-signing-05-dec-2026
+DESCRIPTION:Reading + Art\nhttps://ma.to/event/jesse-hernandez-book-signin
+ g-05-dec-2026\n\nJesse Hernandez signs copies of The Mondo Art of Godzill
+ a at Kinokuniya San Francisco on Saturday\, December 5\, from 3 to 4 PM. 
+ Hernandez is a featured contributor to the Insight Editions book\, which 
+ includes a dedicated Artist Spotlight\, an interview\, and spreads showca
+ sing his artwork. Attendees can meet Hernandez and get their copy signed.
+END:VEVENT
+END:VCALENDAR

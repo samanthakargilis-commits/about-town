@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8b7b849e81bc@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+SUMMARY:MIGAMDO X NULEEP: Experience refined Korean aesthetics | Pop-up & 
+ Workshop
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/a6qg9ooo
+DESCRIPTION:New in your area\nhttps://luma.com/a6qg9ooo\n\nMIGAMDO First E
+ dition · San Francisco Experience the refined Korean aesthetic. : An int
+ eractive pop-up to discover new Korean lifestyle brands and through hands
+ -on workshops. What is MIGAMDO? 미감 (MIGAM) is Korean for "a sense of 
+ aesthetics." It represents two meaning 味 (taste) and 美 (beauty). 도 
+ (DO\, 道) means "standard and path." MIGAMDO is a path to discovering th
+ e refined Korean lifestyle. Open t
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:442bc50d6856@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Chess Lecture at the Bernal Library
+LOCATION:Bernal Heights Branch Library\, 500 Cortland Avenue\, San Francis
+ co\, CA\, San Francisco
+URL:https://sf.funcheap.com/chess-lecture-bernal-library-22/
+DESCRIPTION:Reading + Discourse\nhttps://sf.funcheap.com/chess-lecture-ber
+ nal-library-22/\n\nJoin the Bernal Chess Club for our monthly lecture at 
+ the Bernal Heights Library. At 6pm we’ll learn about a beautiful game f
+ rom chess history\, followed by time for casual combat for those who want
+  to play. All levels and ages are welcome. Bring a ...
+END:VEVENT
+END:VCALENDAR

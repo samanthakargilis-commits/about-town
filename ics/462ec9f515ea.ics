@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:462ec9f515ea@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20270101T060000
+DTEND;TZID=America/Los_Angeles:20270101T080000
+SUMMARY:New Year’s Day: SF’s 1st Sunrise Street Festival 2027 (SoMa)
+LOCATION:BuzzWorks\, 365 11th St.\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/years-day-sfs-1st-sunrise-street-festival-2027
+ -soma/
+DESCRIPTION:Fairs & festivals + Museum exhibits\nhttps://sf.funcheap.com/y
+ ears-day-sfs-1st-sunrise-street-festival-2027-soma/\n\nHistory is being m
+ ade on 11th Street! NEW YEARS DAY SUNRISE STREET FAIR This New Year’s D
+ ay\, San Francisco’s nightlife community comes together to create the f
+ irst-ever block party and music festival on 11th Street. For one day only
+ \, the heart of the city’s entertainment district transforms ...
+END:VEVENT
+END:VCALENDAR

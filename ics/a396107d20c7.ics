@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a396107d20c7@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T173000
+DTEND;TZID=America/Los_Angeles:20261205T183000
+SUMMARY:GIANTS Screening & Q&A
+LOCATION:Harvey Milk Photo Center\, 50 Scott Street\, San Francisco
+URL:https://ma.to/event/giants-ticketed-premiere-05-dec-2026
+DESCRIPTION:Discourse + Art\nhttps://ma.to/event/giants-ticketed-premiere-
+ 05-dec-2026\n\nPart of the closing night of the Heavy Water Collective Ph
+ oto Show. The gallery is open throughout the 5–8 PM event. GIANTS\, a d
+ ocumentary by Devin Moren\, screens in the studio room next to the galler
+ y. There are two sessions: 5:30–6:30 PM (ticketed\, 60-seat limit\, fir
+ st come first served) and a 7–8 PM open screening. Sign up for the tick
+ eted session via the Eventbrite link in the source post. Gal
+END:VEVENT
+END:VCALENDAR

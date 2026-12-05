@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b2eb424cb6d9@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261207T183000
+DTEND;TZID=America/Los_Angeles:20261207T203000
+SUMMARY:Salsa Dance Classes and Salsa and Bachata Dancing - SalsaCrazy Mon
+ days
+LOCATION:SalsaCrazy Mondays\, Neck of the Woods\, 406 Clement Street\, San
+  Francisco\, California 94118 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/salsa-dance-classes-and-salsa-and-bachata
+ -dancing-salsacrazy-mondays-tickets-1981014381342
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/salsa-dance-cla
+ sses-and-salsa-and-bachata-dancing-salsacrazy-mondays-tickets-19810143813
+ 42\n\nJoin us for SalsaCrazy Mondays - where you can learn to Salsa dance
+  AND dance Salsa and Bachata after class at a great salsa bachata club
+END:VEVENT
+END:VCALENDAR

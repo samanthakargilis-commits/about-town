@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cf68e63e55d4@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T230000
+SUMMARY:Dalmatia at Psyched! Studios
+LOCATION:Psyched! Radio Studios\, 988 Market Street\, San Francisco\, Cali
+ fornia 94102\, United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6b0c5e74aa7e290001e53641
+DESCRIPTION:Theatre + Weird & unusual\nhttps://dice.fm/event/6b0c5e74aa7e2
+ 90001e53641\n\nPsyched! Radio SF presents Dalmatia live at Psyched! Studi
+ os on Saturday\, December 12\, alongside Misandrist\, r.image\, and Sloom
+ e for a night of shoegaze\, dream pop\, alternative rock\, and experiment
+ al sounds. Headlining the night is Dalmatia\, one of San Francisco's risi
+ ng shoegaze bands and part of the Psyched! Records family. Formed in late
+  2024\, the band describes its sound as “marine-layer music
+END:VEVENT
+END:VCALENDAR

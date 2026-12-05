@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a4b851d50398@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T090000
+DTEND;TZID=America/Los_Angeles:20261205T110000
+SUMMARY:Championship Saturday Watch Party
+LOCATION:Underdogs Cantina\, 128 King St\, San Francisco\, San Francisco
+URL:https://ma.to/event/championship-saturday-watch-party-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/championship-saturday-wa
+ tch-party-05-dec-2026\n\nUnderdogs Cantina shows three conference champio
+ nship games with sound: Miami vs Wake Forest in the ACC Championship at 9
+ :00 AM\, Georgia vs Texas in the SEC Championship at 1:00 PM\, and Indian
+ a vs UCLA in the Big Ten Championship at 5:00 PM. Food and drinks are ava
+ ilable\, and the bar sits at 128 King St in San Francisco\, across from O
+ racle Park.
+END:VEVENT
+END:VCALENDAR

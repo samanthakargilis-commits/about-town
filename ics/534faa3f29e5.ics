@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:534faa3f29e5@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Chair Yoga
+LOCATION:Sunset Branch Library\, 1305 18th Avenue\, San Francisco\, CA\, S
+ an Francisco
+URL:https://sf.funcheap.com/chair-yoga-4/
+DESCRIPTION:Meditation + Reading\nhttps://sf.funcheap.com/chair-yoga-4/\n\
+ nPractice chair yoga\, a gentle\, seated practice\, perfect for those see
+ king low-impact exercise. Chair yoga improves your well-being. Kayko is a
+  certified yoga therapist and instructor. She has years of experience tea
+ ching older adults the joy of yoga in a chair! Space limited. Seats avail
+ able first come\, ...
+END:VEVENT
+END:VCALENDAR

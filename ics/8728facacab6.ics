@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8728facacab6@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+SUMMARY:Alameda Rock N Roll Flea Market
+LOCATION:Faction Brewing\, Alameda\, CA\, Alameda
+URL:https://ma.to/event/alameda-rock-n-roll-flea-market-05-dec-2026-1
+DESCRIPTION:Estate & sample sales + Concerts · Alameda\nhttps://ma.to/eve
+ nt/alameda-rock-n-roll-flea-market-05-dec-2026-1\n\nThe Alameda Rock N Ro
+ ll Flea Market is an indoor market with 50 vendors at Faction Brewing in 
+ Alameda. Food trucks and beer are available\, along with live music: Surf
+  Monster at 12:30\, Pollo Del Mar at 1:30\, Deke Dickerson at 2:30\, Psyc
+ otic Pineapple at 3:30\, and Knights of Molino at 4:30. The event runs fr
+ om 10am to 5pm. All ages\; $5 entry\, free for 12 and under. Knights of M
+ olino will have signe
+END:VEVENT
+END:VCALENDAR

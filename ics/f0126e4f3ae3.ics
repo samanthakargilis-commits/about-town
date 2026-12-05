@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f0126e4f3ae3@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T150000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+SUMMARY:Beach Watch Orientation: Bodega Bay
+LOCATION:Bodega Bay\, Bodega Bay
+URL:https://ma.to/event/beach-watch-orientation-bodega-bay-05-dec-2026
+DESCRIPTION:Bodega Bay\nhttps://ma.to/event/beach-watch-orientation-bodega
+ -bay-05-dec-2026\n\nAn in-person orientation in Bodega Bay for people int
+ erested in joining Beach Watch\, the long-running community science progr
+ am run by NOAA's Greater Farallones and Cordell Bank National Marine Sanc
+ tuaries and the Greater Farallones Association. Attending one orientation
+  is required in order to apply. Volunteers survey an assigned stretch of 
+ beach in north-central California\, identifying\, counting
+END:VEVENT
+END:VCALENDAR

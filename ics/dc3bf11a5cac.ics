@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dc3bf11a5cac@bay-events
+DTSTAMP:20261205T213525Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:Rudolph & Scrooge Double Feature
+LOCATION:A.C.T.'s Strand Theater\, San Francisco
+URL:https://ma.to/event/rudolph-and-scrooge-double-feature-2026-12-05
+DESCRIPTION:Singing + Theatre\nhttps://ma.to/event/rudolph-and-scrooge-dou
+ ble-feature-2026-12-05\n\nThe YC Fall Actors Ensembles present a holiday 
+ double feature: two one-acts performed together in a single programme. Th
+ e Junior Ensemble (grades 3-6) performs an adaptation of the animated cla
+ ssic Rudolph\, the Red-Nosed Reindeer\, Jr.\, and the Middle School Ensem
+ ble (grades 6-9) performs a one-act version of Charles Dickens' A Christm
+ as Carol. Rudolph\, the Red-Nosed Reindeer\, Jr. cast: Lainey Hump
+END:VEVENT
+END:VCALENDAR

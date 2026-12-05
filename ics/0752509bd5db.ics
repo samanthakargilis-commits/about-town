@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0752509bd5db@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261218T200000
+DTEND;TZID=America/Los_Angeles:20261218T230000
+SUMMARY:Whitney Johnson\, Lia Kohl\, Macie Stewart + Marguerite Brown
+LOCATION:The Lab\, 2948 16th Street\, San Francisco\, California 94103\, U
+ nited States San Francisco\, San Francisco
+URL:https://dice.fm/event/6ab4608d8b15560001f9f84b
+DESCRIPTION:Craft + Musical theatre\nhttps://dice.fm/event/6ab4608d8b15560
+ 001f9f84b\n\nWhitney Johnson\, Lia Kohl\, and Macie Stewart are a trio wh
+ o utilize string instruments\, voices\, and manual tape effect processing
+  to craft compositions from alternately tranquil and disquieting improvis
+ ed music. The three musicians are individually rooted in deep sound explo
+ ration\, multi-disciplinary composition\, and all manner of cross-genre c
+ ollaboration. The musical ground covered by their solo
+END:VEVENT
+END:VCALENDAR

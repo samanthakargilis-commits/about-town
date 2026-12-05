@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f78893059531@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;TZID=America/Los_Angeles:20261205T183000
+DTEND;TZID=America/Los_Angeles:20261205T203000
+SUMMARY:One Night at the Bram & Buzzard
+LOCATION:San Francisco\, San Francisco
+URL:https://ma.to/event/one-night-at-the-bram-buzzard-05-dec-2026
+DESCRIPTION:Comedy + Singing\nhttps://ma.to/event/one-night-at-the-bram-bu
+ zzard-05-dec-2026\n\nA staged reading of One Night at the Bram & Buzzard\
+ , a new Christmas Carol comedy\, presented as a one-night holiday-season 
+ event. Admission is free with an RSVP.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f9632a0d4da0@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T170000
+DTEND;TZID=America/Los_Angeles:20261205T190000
+SUMMARY:Brian Copeland: The Jewelry Box
+LOCATION:The Marsh Berkeley\, 2120 Allston Way\, Berkeley\, Berkeley
+URL:https://ma.to/event/the-jewelry-box-berkeley-05-dec-2026-1
+DESCRIPTION:Berkeley\nhttps://ma.to/event/the-jewelry-box-berkeley-05-dec-
+ 2026-1\n\nBrian Copeland performs The Jewelry Box: A Genuine Christmas St
+ ory at The Marsh Berkeley. This family-friendly holiday show follows six-
+ year-old Brian through 1970s East Oakland as he tries to raise $11.97 to 
+ buy his mother a jewelry box. Written and performed by Brian Copeland\, d
+ eveloped by David Ford and Brian Copeland\, and directed by David Ford. T
+ ickets available through The Marsh\; use code EA
+END:VEVENT
+END:VCALENDAR

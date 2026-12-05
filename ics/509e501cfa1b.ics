@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:509e501cfa1b@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T180000
+DTEND;TZID=America/Los_Angeles:20261205T183000
+SUMMARY:Inner Sunset Holiday Stroll 6:00 PM
+LOCATION:Sip Tea Room\, 721 Lincoln Way\, San Francisco
+URL:https://ma.to/event/inner-sunset-holiday-stroll-600-pm-05-dec-2026
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/inner-sunset-holiday-st
+ roll-600-pm-05-dec-2026\n\nAfter the holiday market on Saturday\, Decembe
+ r 5\, the festivities will continue with the Inner Sunset Holiday Stroll.
+  Attendees can wander through the many local businesses in the area’s m
+ ain commercial corridor\, centered around Irving and 9th Avenue \, just a
+ cross the street from the daytime market. The stroll will include a scave
+ nger hunt and creative displays in store windows\, along with the cha
+END:VEVENT
+END:VCALENDAR

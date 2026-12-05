@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e8420c3c1b49@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20270119T193000
+DTEND;TZID=America/Los_Angeles:20270119T210000
+SUMMARY:Alicia Ostriker – Turn It & Turn It
+LOCATION:JCCSF\, 3200 California Street\, San Francisco
+URL:https://www.jccsf.org/event/alicia-ostriker-turn-it-turn-it/
+DESCRIPTION:Writing\nhttps://www.jccsf.org/event/alicia-ostriker-turn-it-t
+ urn-it/\n\nAmerica’s leading feminist Jewish poet and critic discusses 
+ her new collection on poetry\, midrash\, and the power of tradition.
+END:VEVENT
+END:VCALENDAR

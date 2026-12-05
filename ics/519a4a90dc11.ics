@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:519a4a90dc11@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T150000
+SUMMARY:Friends With Benedicts Brunch
+LOCATION:570 Green St\, North Beach\, SF\, San Francisco
+URL:https://ma.to/event/friends-with-benedicts-brunch-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/friends-with-benedicts-b
+ runch-05-dec-2026\n\nFriends With Benedicts is a themed weekend brunch po
+ p-up at 570 Green St in North Beach\, San Francisco. The pop-up serves eg
+ gs and alcoholic drinks on Saturdays and Sundays from 10am to 3pm. Reserv
+ ations are offered through Yelp.
+END:VEVENT
+END:VCALENDAR

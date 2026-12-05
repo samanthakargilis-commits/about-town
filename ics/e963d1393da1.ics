@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e963d1393da1@bay-events
+DTSTAMP:20261205T213521Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:East Bay Meditation Center Drag Brunch
+LOCATION:East Bay Meditation Center\, 285 17th St\, Oakland\, CA\, Oakland
+URL:https://sf.funcheap.com/east-bay-meditation-center-drag-brunch/
+DESCRIPTION:Gay / queer + Camp & Halloween · Oakland\nhttps://sf.funcheap
+ .com/east-bay-meditation-center-drag-brunch/\n\nJoin the East Bay Meditat
+ ion Center for a fabulous\, family-friendly Drag Brunch\, celebrating joy
+ \, self-expression\, and the magic of being together! Get ready for a mor
+ ning of sparkle\, silliness\, and spectacular drag in true EBMC style. Ki
+ ds\, queens\, kings and everyone in between are welcome! Come ...
+END:VEVENT
+END:VCALENDAR

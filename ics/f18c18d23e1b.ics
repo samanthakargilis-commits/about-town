@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f18c18d23e1b@bay-events
+DTSTAMP:20261205T213522Z
+DTSTART;TZID=America/Los_Angeles:20261205T160000
+DTEND;TZID=America/Los_Angeles:20261205T190000
+SUMMARY:Madrone x Gamescape: Monthly Game Night 🎲
+LOCATION:Madrone Art Bar\, 500 Divisadero St
+URL:https://partiful.com/e/oY7UZ1EDP8eUlXjWkdvL
+DESCRIPTION:Theatre + Art\nhttps://partiful.com/e/oY7UZ1EDP8eUlXjWkdvL\n\n
+ Join us at Madrone on Saturday\, December 5th for our monthly Game Night 
+ with Gamescape! Come solo or bring your friends for an afternoon of games
+ \, drinks & good company. We’ll have a mix of party games\, strategy ga
+ mes\, chess\, puzzles & more\, and the Gamescape crew will be on hand to 
+ help you find a game and get started. Whether you’re a serious strategi
+ st or just here to play something fun over a 
+END:VEVENT
+END:VCALENDAR

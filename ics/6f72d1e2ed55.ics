@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6f72d1e2ed55@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261206T000000
+DTEND;TZID=America/Los_Angeles:20261206T020000
+SUMMARY:Play Date Fridays Kickoff
+LOCATION:Hella Bee's Oakland\, Oakland
+URL:https://ma.to/event/play-date-fridays-kickoff-06-dec-2026
+DESCRIPTION:Theatre · Oakland\nhttps://ma.to/event/play-date-fridays-kick
+ off-06-dec-2026\n\nThe kickoff edition of Play Date Fridays is a low-pres
+ sure singles social for meeting people\, whether looking for romance or f
+ riendship. The evening features chess with the Black Men's Chess League\,
+  games\, and a live Play Date Dating Game that attendees can join. Single
+ s 30+ and 40+ are preferred. Hosted by TheTownExperience with @sociallyfl
+ yy_ and @profhit.thee.emcee at Hella Bee's Oakland. A $5.
+END:VEVENT
+END:VCALENDAR

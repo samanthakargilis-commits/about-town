@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8df1dff49d13@bay-events
+DTSTAMP:20261205T213523Z
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+SUMMARY:Appellation Holiday Market
+LOCATION:Appellation Healdsburg\, Healdsburg
+URL:https://ma.to/event/appellation-holiday-market-05-dec-2026
+DESCRIPTION:Fairs & festivals · Healdsburg\nhttps://ma.to/event/appellati
+ on-holiday-market-05-dec-2026\n\nThe Appellation Holiday Market brings lo
+ cal artisan vendors to Appellation Healdsburg for holiday shopping. The Q
+ uack Quack Pop!up features live duck fat popcorn popping all day Saturday
+ . The market runs 11am–5pm.
+END:VEVENT
+END:VCALENDAR

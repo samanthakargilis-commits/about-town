@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:47e3c04efb72@bay-events
+DTSTAMP:20261205T213524Z
+DTSTART;TZID=America/Los_Angeles:20261205T000000
+DTEND;TZID=America/Los_Angeles:20261205T020000
+SUMMARY:Lacing Workshop
+LOCATION:Dark Garden Unique Corsetry\, San Francisco
+URL:https://ma.to/event/lacing-workshop-05-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/lacing-workshop-05-dec-2
+ 026\n\nDark Garden is hosting a workshop on the mechanics of tightlacing.
+  The session covers the technical side of lacing into a corset safely\, e
+ nsuring the garment is positioned correctly to avoid rib pressure and fac
+ ilitate breathing. Learn how to achieve a proper fit and solve common lac
+ ing issues. Attend in person at the San Francisco boutique or tune in via
+  Instagram Live.
+END:VEVENT
+END:VCALENDAR
