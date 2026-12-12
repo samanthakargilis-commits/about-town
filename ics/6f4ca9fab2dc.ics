@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6f4ca9fab2dc@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20270102T090000
+DTEND;TZID=America/Los_Angeles:20270102T104500
+SUMMARY:Preserved Moss Wall Art Workshop in San Jose
+LOCATION:21 Edwards Ave\, 21 Edwards Avenue\, San Jose\, CA 95110 San Jose
+ \, San Jose
+URL:https://www.eventbrite.com/e/preserved-moss-wall-art-workshop-in-san-j
+ ose-tickets-2004191343259
+DESCRIPTION:Art · San Jose\nhttps://www.eventbrite.com/e/preserved-moss-w
+ all-art-workshop-in-san-jose-tickets-2004191343259\n\nBuild a 9-inch hexa
+ gonal wall piece with preserved moss in San Jose. Materials are included\
+ , and the finished piece needs no watering.
+END:VEVENT
+END:VCALENDAR

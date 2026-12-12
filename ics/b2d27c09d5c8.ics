@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b2d27c09d5c8@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+SUMMARY:Tin embossed ornament making
+LOCATION:Scrap&Sip\, 3292 22nd St San Francisco\, San Francisco
+URL:https://partiful.com/e/SKklX4lN1ZR35uzUpdDG
+DESCRIPTION:Craft\nhttps://partiful.com/e/SKklX4lN1ZR35uzUpdDG\n\nJoin Cra
+ fternoon Club for a drop-in workshop to make your own tin embossed orname
+ nt. To participate: show up\, check in\, and pay to make an ornament. Sea
+ ting 10 participants at a time. This will be during Scrap&Sip’s Scrapiv
+ ersary event so there will be vendors and other fun activities like their
+  annual scrap off at 1pm. Come check it out! Open to all skill levels. Co
+ me for the craft\, leave with so
+END:VEVENT
+END:VCALENDAR

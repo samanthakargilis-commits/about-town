@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e0f6af0f9d3e@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+SUMMARY:Second Saturday Vintage Pop-Up
+LOCATION:Balboa & 19th\, SF\, San Francisco
+URL:https://ma.to/event/second-saturday-vintage-pop-up-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/second-saturday-vintage-
+ pop-up-12-dec-2026\n\nThe Holiday Edition of Love Street Vintage's Second
+  Saturday Vintage Pop-Up brings together local vendors myo_fold\, lulubel
+ le.vintage\, serialchic_vintage and articleslook\, plus a special guest. 
+ The pop-up offers vintage clothing\, trinkets and more for small\, local 
+ holiday gift shopping.
+END:VEVENT
+END:VCALENDAR

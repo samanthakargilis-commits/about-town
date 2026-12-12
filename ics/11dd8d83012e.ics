@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:11dd8d83012e@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261214T180000
+DTEND;TZID=America/Los_Angeles:20261214T200000
+SUMMARY:Sponsor Social – Winter Wingding!
+LOCATION:Manny's\, 3092 16th Street\, San Francisco\, CA 94103 San Francis
+ co\, San Francisco
+URL:https://www.eventbrite.com/e/sponsor-social-winter-wingding-tickets-20
+ 05149294517
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/sponsor-social-
+ winter-wingding-tickets-2005149294517\n\nThis event is for current Sponso
+ rs and those who are curious to find out more. Join us for an evening of 
+ connection and community!
+END:VEVENT
+END:VCALENDAR

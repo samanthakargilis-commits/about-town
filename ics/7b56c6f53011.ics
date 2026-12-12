@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7b56c6f53011@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261220T110000
+DTEND;TZID=America/Los_Angeles:20261220T160000
+SUMMARY:MAUM Market (Holiday Edition)
+LOCATION:Ferry Plaza\, 1 Ferry Building San Francisco\, San Francisco
+URL:https://partiful.com/e/hRqhb13T9mWOfIrPznpU
+DESCRIPTION:Craft + Art\nhttps://partiful.com/e/hRqhb13T9mWOfIrPznpU\n\nMA
+ UM Market returns to the Ferry Building for a holiday edition celebrating
+  Asian-owned brands. Browse ceramics\, stationery\, jewelry\, home goods\
+ , art\, and treats from 100+ Asian-owned brands\, with food and drink pop
+ -ups on the Back Plaza. Sunday\, December 20 11:00 AM–4:00 PM Free entr
+ y. RSVP encouraged. Family- and pet-friendly. This is a recommendation\, 
+ not hosted by Partiful - hosted by Maum Mar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d496e68ad05e@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:East Bay Open Studios – Dec 12
+LOCATION:East Bay\, East Bay
+URL:https://ma.to/event/east-bay-open-studios-dec-12-12-dec-2026
+DESCRIPTION:Big Bay Area traditions + Art · East Bay\nhttps://ma.to/event
+ /east-bay-open-studios-dec-12-12-dec-2026\n\nEast Bay Open Studios runs D
+ ecember 12–13\, 11 AM–5 PM daily\, with free admission and open acces
+ s for all. More than 200 participating artists open working studios\, gal
+ leries and community spaces across the East Bay. Visitors can meet local 
+ artists\, learn the stories behind their work\, explore original artwork 
+ and shop locally made pieces for holiday gifts. Featured artists include 
+ @ariadokhtjahanb
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7278619a38d0@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T143000
+SUMMARY:Poetics of Photography
+LOCATION:Leica Store San Francisco\, San Francisco
+URL:https://ma.to/event/poetics-of-photography-12-dec-2026
+DESCRIPTION:Art + Reading\nhttps://ma.to/event/poetics-of-photography-12-d
+ ec-2026\n\nPoetics of Photography is a day of looking\, walking\, making\
+ , and conversation. The programme opens at 11:00 AM with a presentation o
+ n “The Photograph as a Poem\,” followed by a conversation between Bil
+  Brown and artist Dave Herring. A guided photowalk then goes through Nort
+ h Beach to City Lights\, after which the afternoon photo review and conve
+ rsation consider images made during the afternoon and h
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:26956e7ee201@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T184500
+DTEND;TZID=America/Los_Angeles:20261212T204500
+SUMMARY:Sleepbombs: Frankenstein Live Score
+LOCATION:Balboa Theater\, San Francisco
+URL:https://ma.to/event/sleepbombs-frankenstein-live-score-12-dec-2026
+DESCRIPTION:Fairs & festivals + Theatre\nhttps://ma.to/event/sleepbombs-fr
+ ankenstein-live-score-12-dec-2026\n\nSleepbombs perform a live score for 
+ Frankenstein at the Balboa Theater in San Francisco as part of Another Ho
+ le in the Head San Francisco 2026 Film Festival. The performance starts a
+ t 6:45 PM and is billed as the last show of the year. Advance tickets are
+  recommended\; the previous show sold out.
+END:VEVENT
+END:VCALENDAR

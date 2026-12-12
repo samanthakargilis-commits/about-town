@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c7157a3fb894@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261215T183000
+DTEND;TZID=America/Los_Angeles:20261215T203000
+SUMMARY:Game Night
+LOCATION:Standard Deviant Brewing\, 280 14th St\, San Francisco\, CA 94103
+ \, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/san-francisco-game-meetup-group/events/31550884
+ 0/
+DESCRIPTION:Theatre\nhttps://www.meetup.com/san-francisco-game-meetup-grou
+ p/events/315508840/\n\n**Join us for Game Night at 6:30 pm on Tues\, Dece
+ mber 15 at Standard Deviant in the Mission.** We'll start out with an ice
+  breaker game and then take it from there. Bring any games you want to pl
+ ay (ideally group games that can be setup and completed within 30 minutes
+ ). Everyone is expected to purchase a food and/or drink item to support t
+ he venue. Food options are limited but you can bring in out
+END:VEVENT
+END:VCALENDAR

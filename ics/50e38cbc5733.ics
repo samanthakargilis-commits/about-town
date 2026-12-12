@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:50e38cbc5733@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261211T210000
+DTEND;TZID=America/Los_Angeles:20261211T230000
+SUMMARY:Sabor A Mi Vol.4
+LOCATION:Pop's Bar\, 2800 24th St.\, Frisco\, Califas 94110\, San Francisc
+ o
+URL:https://ma.to/event/sabor-a-mi-vol4-11-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/sabor-a-mi-vol4-11-dec-2
+ 026\n\nSabor A Mi (Vol.4) returns to Pop's Bar in the Mission for an all-
+ vinyl tribute to the late salsa legend Willie Colón. Selectors include D
+ J Sabrosa SF\, DJ Ochenta\, Johnny Ace\, Mr. Bafangool\, Mr. 45RPM\, Malo
+  415 and sikassfooo. Mr. Bafangool also plays congas live\, and percussio
+ n instruments are provided for attendees to jam along during the interact
+ ive Latin night. Music spans souldies\, funk\, sals
+END:VEVENT
+END:VCALENDAR

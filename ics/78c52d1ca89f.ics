@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:78c52d1ca89f@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20270115T160000
+DTEND;TZID=America/Los_Angeles:20270115T210000
+SUMMARY:COZY COLLECTIVE FLEA
+LOCATION:Temescal Brewing\, 4115 Telegraph Ave Oakland\, Oakland
+URL:https://partiful.com/e/e7HwJXYHDpXw0ZAPyscs
+DESCRIPTION:Craft + Art · Oakland\nhttps://partiful.com/e/e7HwJXYHDpXw0ZA
+ Pyscs\n\n☁️ COZY COLLECTIVE FLEA ☁️ A little bit of vintage\, a l
+ ittle bit of handmade + a whole lot of cozy. 🧸 Join us for Cozy Collec
+ tive Flea\, a curated evening market bringing together local small busine
+ sses\, vintage sellers\, independent makers & creatives for a night of sh
+ opping\, community + good vibes. Expect a little something for everyone\,
+  including: ♡ Vintage & Y2K finds ♡ Jewelry & accessories ♡ H
+END:VEVENT
+END:VCALENDAR

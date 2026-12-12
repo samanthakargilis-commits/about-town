@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7ec6da53e2ae@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261211T180000
+DTEND;TZID=America/Los_Angeles:20261211T200000
+SUMMARY:Spanish Meetup & Karaoke
+LOCATION:Muddy Waters Café & Lounge\, 521 Valencia St\, San Francisco\, S
+ an Francisco
+URL:https://ma.to/event/latin-night-with-dj-tuto-11-dec-2026
+DESCRIPTION:Singing + Discourse\nhttps://ma.to/event/latin-night-with-dj-t
+ uto-11-dec-2026\n\nThe Spanish meetup runs every Friday from 6 to 9pm\, f
+ ollowed by karaoke starting at 9pm and running late. A DJ Tuto Latin nigh
+ t follows with salsa\, merengue\, and reggaetón from 10:30pm until closi
+ ng. All-levels Spanish conversation is free with no sign-up required. Hos
+ ted at Muddy Waters\, 521 Valencia St in the Mission.
+END:VEVENT
+END:VCALENDAR

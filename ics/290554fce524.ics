@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:290554fce524@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261211T210000
+DTEND;TZID=America/Los_Angeles:20261211T230000
+SUMMARY:S.DOT at Underground SF
+LOCATION:Underground SF\, 424 Haight St\, San Francisco\, CA 94117\, San F
+ rancisco
+URL:https://ma.to/event/sdot-at-underground-sf-11-dec-2026
+DESCRIPTION:Weird & unusual\nhttps://ma.to/event/sdot-at-underground-sf-11
+ -dec-2026\n\nBaltimore producer and DJ S.DOT headlines at Underground SF\
+ , spearheading a fresh evolution of Baltimore club music. Expect percussi
+ ve\, Afro-influenced rhythms\, atmospheric melodies\, and raw bass textur
+ es drawn from his travels to South Africa and Brazil. Local support by EC
+ TO\, TWOSEVEN and Miles Cobb. Club Music SF runs every second Friday. Doo
+ rs open at 9pm. Entry is 21+ with ID\; PMA. Pre-sale t
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:67aa21056bad@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261228T163000
+DTEND;TZID=America/Los_Angeles:20261228T183000
+SUMMARY:Fargo
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+URL:https://ticketing.uswest.veezi.com/purchase/20582?siteToken=d2atbcege5
+ knqsavntt91g1250
+DESCRIPTION:New in your area\nhttps://ticketing.uswest.veezi.com/purchase/
+ 20582?siteToken=d2atbcege5knqsavntt91g1250\n\nRated R. Fargo\, 1996 Direc
+ ted by Joel Coen A LOT CAN HAPPEN IN THE MIDDLE OF NOWHERE. Jerry\, a sma
+ ll-town Minnesota car salesman is bursting at the seams with debt... but 
+ he’s got a plan. He’s going to hire two thugs to kidnap his wife in a
+  scheme to collect a hefty ransom from his wealthy father-in-law. It’s 
+ going to be a snap and nobody’s going to get hurt... until people start
+  dying. Enter Poli
+END:VEVENT
+END:VCALENDAR

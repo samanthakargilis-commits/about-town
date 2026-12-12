@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ebb1089dcc3f@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Miracle at Pacific Cocktail Haven
+LOCATION:550 Sutter St\, San Francisco\, CA 94102 Dates: November 27 – D
+ ecember 31\, 2026 $10 cover at
+URL:https://www.pacificcocktailsf.com/
+DESCRIPTION:Camp & Halloween · Featured on Funcheap\nhttps://www.pacificc
+ ocktailsf.com/\n\nLocation: 550 Sutter St\, San Francisco\, CA 94102 Date
+ s: November 27 – December 31\, 2026 $10 cover at the door (cash or Venm
+ o) Miracle brings the ultimate Christmas cheer with kitschy holiday déco
+ r \, over-the-top decorations\, and a lineup of creative seasonal cocktai
+ ls. It’s the perfect spot to sip festive drinks in a playful Christmas 
+ wonderland at this award-winning San Francisco cocktail bar. Mi
+END:VEVENT
+END:VCALENDAR

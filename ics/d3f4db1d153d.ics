@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d3f4db1d153d@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T140000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+SUMMARY:GEN BLEND Open Mic
+LOCATION:Bethany Center Multi-Purpose Room\, 500 Capp Street\, San Francis
+ co\, CA 94110\, San Francisco
+URL:https://ma.to/event/gen-blend-open-mic-12-dec-2026
+DESCRIPTION:Singing + Concerts\nhttps://ma.to/event/gen-blend-open-mic-12-
+ dec-2026\n\nGEN BLEND is Ruth's Table's quarterly intergenerational open 
+ mic\, bringing together voices of all ages for an afternoon of storytelli
+ ng\, poetry\, music and connection. Readings are given by MG Thomas\, Cat
+  Clark and Jason Morris\, with live music by Charlie Stellar. The event r
+ uns 2-4pm\; doors open at 2pm and readings begin at 2:30pm. Admission is 
+ free and light refreshments are provided. All are wel
+END:VEVENT
+END:VCALENDAR

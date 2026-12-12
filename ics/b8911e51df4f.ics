@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b8911e51df4f@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T140000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+SUMMARY:Fans on Film Day
+LOCATION:Bottom of the Hill\, San Francisco
+URL:https://ma.to/event/fans-on-film-day-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/fans-on-film-day-12-dec-
+ 2026\n\nFans on Film Day features filming of attendees' stories about Bot
+ tom of the Hill and the music they have seen or played there for the movi
+ e. At 2 PM\, attendees join a Great-Day-In-Harlem Group Photo of Bottom o
+ f the Hill fans on the Back Patio\, with arrival by 1:45 PM requested for
+  the photo. The bar is open from 2 to 4 PM\, with hanging and mingling th
+ roughout. RSVP is requested. The film is frame
+END:VEVENT
+END:VCALENDAR

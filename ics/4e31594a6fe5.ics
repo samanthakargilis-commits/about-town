@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4e31594a6fe5@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T140000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+SUMMARY:Unbound: Coming Home to Ourselves
+LOCATION:The Marsh San Francisco\, San Francisco
+URL:https://ma.to/event/unbound-coming-home-to-ourselves-12-dec-2026
+DESCRIPTION:Theatre\nhttps://ma.to/event/unbound-coming-home-to-ourselves-
+ 12-dec-2026\n\nUNBOUND: COMING HOME TO OURSELVES is a special class perfo
+ rmance in which six women share original solo stories exploring healing\,
+  rebellion\, sensuality\, creativity\, and transformation through humor\,
+  courage\, and vulnerability. The program features Shyama Blaise in DARKE
+ R\, BRIGHTER\; Jo Burrows in FROM RADICAL ACCEPTANCE TO RADICAL BADNESS\;
+  Monica Miller in THE MAGIC SUITCASE\; Alice Moore in WHAT’S
+END:VEVENT
+END:VCALENDAR

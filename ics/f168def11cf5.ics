@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f168def11cf5@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Sunday Reset: A Half-Day of Meditation & Renewal
+LOCATION:Bodhi Meditation San Francisco\, 327 Divisadero St\, San Francisc
+ o\, CA 94117\, San Francisco
+URL:https://sf.funcheap.com/sunday-reset-halfday-meditation-renewal/
+DESCRIPTION:Meditation\nhttps://sf.funcheap.com/sunday-reset-halfday-medit
+ ation-renewal/\n\nTake a break from the busyness of everyday life and giv
+ e yourself a peaceful Sunday morning to slow down\, breathe\, and recharg
+ e. Join us at Bodhi Meditation San Francisco for Sunday Reset: A Half-Day
+  of Meditation & Renewal — a free community meditation experience desig
+ ned for ...
+END:VEVENT
+END:VCALENDAR

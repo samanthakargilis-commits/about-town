@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6556c7f69281@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261218T180000
+DTEND;TZID=America/Los_Angeles:20261218T200000
+SUMMARY:Jólabókaflóðið (Yule Book Flood)
+LOCATION:Fabulosa Books\, 489 Castro St San Francisco\, San Francisco
+URL:https://partiful.com/e/JbQqetzOcZGHjpTROhpJ
+DESCRIPTION:Reading\nhttps://partiful.com/e/JbQqetzOcZGHjpTROhpJ\n\nFriday
+ \, December 18th from 6pm to 9pm will be our last event of the year: Jól
+ abókaflóðið\, or Yule Book Flood\, the Icelandic tradition of gifting
+  books during the holidays and spending all night reading. To celebrate\,
+  we will host a silent reading party with festive snacks and hot drinks. 
+ Wear some cozy clothes\, pick up a new book\, and settle in for a peacefu
+ l evening of reading!
+END:VEVENT
+END:VCALENDAR

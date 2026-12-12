@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eeb36c48b601@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261209T173000
+DTEND;TZID=America/Los_Angeles:20261209T193000
+SUMMARY:Drink for Science Consumer Study
+LOCATION:San Francisco\, San Francisco
+URL:https://partiful.com/e/y64MoFoPKFhEbyYofKyJ
+DESCRIPTION:Gay / queer\nhttps://partiful.com/e/y64MoFoPKFhEbyYofKyJ\n\nHo
+ w fast does your body clear alcohol? The same drink can affect two people
+  differently. We’re getting a small group together in the Castro to see
+  what that looks like in the data\, and to test whether our new Undrunk g
+ el helps the body clear alcohol faster. Come have a drink with us and tak
+ e a few breathalyzer readings along the way. You’ll get to see how your
+  own breath alcohol changes over time\,
+END:VEVENT
+END:VCALENDAR

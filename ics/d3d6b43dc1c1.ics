@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d3d6b43dc1c1@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T180000
+SUMMARY:Winter Wonder by S.J.Made
+LOCATION:South Hall\, 435 S. Market Street\, San Jose 95110\, San Jose
+URL:https://ma.to/event/winter-wonder-by-sjmade-12-dec-2026
+DESCRIPTION:San Jose\nhttps://ma.to/event/winter-wonder-by-sjmade-12-dec-2
+ 026\n\nWinter Wonder by S.J.Made takes place in South Hall at 435 S. Mark
+ et Street in San Jose. The event runs Dec 12-13. Caffeine Depot hosts a d
+ rink pop-up during the 11AM-6PM event\, featuring new winter drinks and e
+ xclusive merch\, with every purchase supporting their 2027 store build.
+END:VEVENT
+END:VCALENDAR

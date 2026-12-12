@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c8f6db1a447b@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261211T210000
+DTEND;TZID=America/Los_Angeles:20261211T230000
+SUMMARY:Public Release: Feeling Don
+LOCATION:Bar Part Time\, San Francisco
+URL:https://ma.to/event/public-release-feeling-don-11-dec-2026
+DESCRIPTION:Weird & unusual + Art\nhttps://ma.to/event/public-release-feel
+ ing-don-11-dec-2026\n\nPublic Release: Feeling Don brings Eug back to Bar
+  Part Time for his residency\, joined by California-based left-field club
+  selector eSIM and underground artist boyprison\, whose work draws on Y2K
+  club nostalgia and video-game-esque ambient breakbeat. The event is 21+.
+  The night starts at 9 PM on Friday\, December 11\, 2026.
+END:VEVENT
+END:VCALENDAR

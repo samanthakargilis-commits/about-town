@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a933135f0100@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261215T110000
+DTEND;TZID=America/Los_Angeles:20261215T130000
+SUMMARY:Compute Stack Forum: Conversation with Mike Davies\, Intel
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/q8ho97qh
+DESCRIPTION:Discourse + Animals · Near work for lunch\nhttps://luma.com/q
+ 8ho97qh\n\n50 Milliwatts: What a bird's brain teaches us about the future
+  of Physical AI Today's AI writes\, reasons and codes at superhuman level
+ s\, yet still struggles with what any animal does effortlessly: perceivin
+ g\, moving through and adapting to the physical world. As AI moves into r
+ obots\, drones\, vehicles and wearables\, power and latency become the ma
+ in constraints\, and simply scaling up models stops w
+END:VEVENT
+END:VCALENDAR

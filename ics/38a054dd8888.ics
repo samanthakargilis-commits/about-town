@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:38a054dd8888@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:THRIVE @ MoAD
+LOCATION:MoAD\, San Francisco
+URL:https://ma.to/event/thrive-moad-12-dec-2026
+DESCRIPTION:Museum exhibits\nhttps://ma.to/event/thrive-moad-12-dec-2026\n
+ \nDec 12 · San Francisco. A free THRIVE @ MoAD event from 11:00 AM to 5:
+ 00 PM. Free entry. When Saturday\, 12 December 11:00–17:00 · America/L
+ os_Angeles Add to Calendar Add to Calendar Price Free About A free THRIVE
+  @ MoAD event from 11:00 AM to 5:00 PM. Organisers and promoters Museum o
+ f the African Diaspora Where MoAD \, San Francisco Open in Google Maps
+END:VEVENT
+END:VCALENDAR

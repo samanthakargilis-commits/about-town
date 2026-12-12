@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7a1ca9c4721a@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261231T203000
+DTEND;TZID=America/Los_Angeles:20270101T020000
+SUMMARY:The Crooked Stuff N.Y.E.
+LOCATION:Papermill Creek Saloon\, 1 Castro Avenue\, Forest Knolls\, Califo
+ rnia 94933\, United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6b0db858c567720001a65ea8
+DESCRIPTION:Thursday evening\nhttps://dice.fm/event/6b0db858c567720001a65e
+ a8\n\nThe Crooked Stuff with special guest DJs are here to move bodies on
+  NYE at the intersection of electro funk\, dance punk and alternative ele
+ ctronic. Come cut loose in the outer realms at the Papermill... it's the 
+ west side's frontier for good times and creative peoples.
+END:VEVENT
+END:VCALENDAR

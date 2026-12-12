@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b3e5dc6e3092@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261213T100000
+DTEND;TZID=America/Los_Angeles:20261213T113000
+SUMMARY:12/13 Christmas Walk and Q Coffee - Sips and Steps SF
+LOCATION:Blue Bottle Coffee\, 2453 Fillmore St San Francisco\, San Francis
+ co
+URL:https://partiful.com/e/KK70J2sWE9IjiOy7KLQZ
+DESCRIPTION:New in your area\nhttps://partiful.com/e/KK70J2sWE9IjiOy7KLQZ\
+ n\n🎄Christmas walk in pac heights! 🎄 Join for a walk around the bes
+ t houses decorated for Christmas in Pac Heights and Presidio Heights endi
+ ng with coffee/matcha at Q Coffee. Bring friends or come solo and meet ne
+ w people! 📍 Blue Bottle Coffee on Fillmore St Sunday\, 12/13 at 10am W
+ e will leave around 10:15am from Blue Bottle to start our walk! Follow @s
+ ipsandsteps_sf on insta for more events and @pac
+END:VEVENT
+END:VCALENDAR

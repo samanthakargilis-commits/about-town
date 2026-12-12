@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ed80bad0900c@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261211T193000
+DTEND;TZID=America/Los_Angeles:20261211T223000
+SUMMARY:Cocktails by Candlelight
+LOCATION:Lemon Drop Alameda\, Alameda
+URL:https://ma.to/event/cocktails-by-candlelight-11-dec-2026
+DESCRIPTION:Alameda\nhttps://ma.to/event/cocktails-by-candlelight-11-dec-2
+ 026\n\nCocktails by Candlelight brings a night of R&B to Lemon Drop in Al
+ ameda on Friday\, December 11\, from 7:30 to 10:30 PM. Adrian Marcel perf
+ orms live\, and a DJ spins R&B hits through the evening alongside handcra
+ fted cocktails and bites. Each ticket includes a complimentary lemon drop
+  shot courtesy of @leonysoltequila. The night is not a singles event: sin
+ gles\, couples and everyone in between are wel
+END:VEVENT
+END:VCALENDAR

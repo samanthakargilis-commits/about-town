@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ac90ca9c20ce@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261224T110000
+DTEND;TZID=America/Los_Angeles:20261224T170000
+SUMMARY:Union Square’s “Winter Walk” 2026: European-Style Xmas Eve M
+ arket
+LOCATION:Maiden Lane\, Union Square\, Maiden Lane\, San Francisco\, CA\, S
+ an Francisco
+URL:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-
+ xmas-eve-market/
+DESCRIPTION:Fairs & festivals · A yearly tradition\nhttps://sf.funcheap.c
+ om/union-squares-winter-walk-2026-european-style-xmas-eve-market/\n\nWint
+ er Walk returns for the 2026 holiday season\, reimagined as a European-St
+ yle Holiday Market on Maiden Lane in the heart of Union Square. Set again
+ st the backdrop of all San Francisco’s iconic holiday experiences\, inc
+ luding the Great Tree\, Ice Skating\, historic restaurants\, luxury shopp
+ ing and ...
+END:VEVENT
+END:VCALENDAR

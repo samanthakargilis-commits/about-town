@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5268af5d8faf@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+SUMMARY:Weather Balloon Launch 🎈
+LOCATION:1600 Bridge Pkwy\, 1600 Bridge Pkwy\, Redwood City\, CA 94065\, U
+ SA\, Redwood City
+URL:https://luma.com/vwqjta4p
+DESCRIPTION:Redwood City\nhttps://luma.com/vwqjta4p\n\nDid you see us on S
+ marter Every Day? Come see it all live. Help us build a planetary nervous
+  system / schlep over to our HQ for an exclusive behind-the-scenes launch
+  of one of our weather balloons. Witness the release of a WindBorne Globa
+ l Sounding Balloon (GSB) which weighs ~2.5 lbs yet remains aloft for an a
+ verage of 21 days\, collects 30-50x more data than a traditional radioson
+ de\, and can circl
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e921db4b3c5f@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:Root Division’s Artist Fair 2026
+LOCATION:Root Division\, Root Division\, 1131 Mission St\, San Francisco\,
+  CA 94103\, USA\, San Francisco
+URL:https://luma.com/bawjq5d1
+DESCRIPTION:Fairs & festivals + Art\nhttps://luma.com/bawjq5d1\n\nJoin us 
+ for an all-ages\, artist-led marketplace packed with original art\, print
+ s\, jewelry\, and more — sold directly by the artists\, with 100% of sa
+ les going straight to them. Root Division presents Artist Fair 2026\, our
+  2nd iteration of this open call Artist Fair. Come discover fresh work\, 
+ meet amazing local artists\, and enjoy an afternoon full of art\, music\,
+  and good times. Featured Vendors: AMPS
+END:VEVENT
+END:VCALENDAR

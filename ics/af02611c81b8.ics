@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af02611c81b8@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:Creativity Explored Holiday Pop Up
+LOCATION:Happy House\, 1412 Grant Ave\, San Francisco\, CA\, San Francisco
+URL:https://ma.to/event/creativity-explored-holiday-pop-up-12-dec-2026
+DESCRIPTION:Craft + Art\nhttps://ma.to/event/creativity-explored-holiday-p
+ op-up-12-dec-2026\n\nCreativity Explored's holiday pop-up fills the Parkl
+ et and Gallery at Happy House with original drawings\, paintings\, textil
+ es and ceramics by local artists. Tamales in the Parklet are provided by 
+ @otherwisebrewing. The pop-up runs from 11 am to 5 pm on Saturday\, Decem
+ ber 12.
+END:VEVENT
+END:VCALENDAR

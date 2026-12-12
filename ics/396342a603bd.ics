@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:396342a603bd@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:PYTeen Cabaret Fundraiser
+LOCATION:PYT Studios\, 2510-A Old Middlefield Way\, Mountain View\, CA 940
+ 43 Mountain View\, Mountain View
+URL:https://www.eventbrite.com/e/pyteen-cabaret-fundraiser-tickets-2004833
+ 516015
+DESCRIPTION:Musical theatre · Mountain View\nhttps://www.eventbrite.com/e
+ /pyteen-cabaret-fundraiser-tickets-2004833516015\n\nJoin us for an evenin
+ g of music and seasonal fun\, created and performed entirely by PYT’s h
+ igh school students!
+END:VEVENT
+END:VCALENDAR

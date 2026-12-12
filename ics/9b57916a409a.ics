@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9b57916a409a@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T090000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:Cafe Suspiro Holiday Event
+LOCATION:Café Suspiro\, 1246 Folsom\, San Francisco\, San Francisco
+URL:https://ma.to/event/cafe-suspiro-holiday-event-12-dec-2026-1
+DESCRIPTION:New in your area\nhttps://ma.to/event/cafe-suspiro-holiday-eve
+ nt-12-dec-2026-1\n\nCafe Suspiro hosts a holiday event on Saturday\, Dece
+ mber 12\, 2026. The event features a toy and coat drive benefiting One Wa
+ rm Coat and the San Francisco Firefighters Toy Program\, running alongsid
+ e a 20% off storewide sale on items including records\, books\, and merch
+ . DJ Raul and friends will provide music. The toy and coat drive continue
+ s through December 19.
+END:VEVENT
+END:VCALENDAR

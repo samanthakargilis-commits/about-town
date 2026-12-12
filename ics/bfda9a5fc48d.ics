@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bfda9a5fc48d@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261213T130000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+SUMMARY:DVD Swap
+LOCATION:Dolores Park\, 566 Dolores St San Francisco\, San Francisco
+URL:https://partiful.com/e/gaLlZHrEVLKYbHBcc5hn
+DESCRIPTION:Reading + Estate & sample sales\nhttps://partiful.com/e/gaLlZH
+ rEVLKYbHBcc5hn\n\n'Tis the season for gifting! Come with DVDs you'd like 
+ to share with others and leave with new movies to watch at home. We will 
+ also have some cocoa for the chillier weather! Bring DVDs you may have la
+ ying around that you think others would enjoy. Don't really have DVDs? St
+ op by your neighborhood used book store or thrift store and pick up a mov
+ ie you recommend. After the event\, I will donate left
+END:VEVENT
+END:VCALENDAR

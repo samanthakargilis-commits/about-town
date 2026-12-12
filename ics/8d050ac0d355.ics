@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8d050ac0d355@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T090000
+DTEND;TZID=America/Los_Angeles:20261212T140000
+SUMMARY:Black-owned Businesses Holiday Market
+LOCATION:Ferry Building\, 1 Ferry Building San Francisco\, San Francisco
+URL:https://partiful.com/e/51WJ7bsanSlUZ8nFJ4Ds
+DESCRIPTION:Fairs & festivals + Art\nhttps://partiful.com/e/51WJ7bsanSlUZ8
+ nFJ4Ds\n\nThe 4th annual Pop-Ups on the Plaza: Black Holiday Market fills
+  the south arcade of the Ferry Building with over 20 local Black vendors\
+ , from desserts and handmade accessories to self-care staples\, gifts and
+  stocking stuffers. Featured activities include: - Live screenprinting wi
+ th local artist sergegayjr in partnership with haightstreetart (free comm
+ emorative print while supplies last). - Photos 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:742bcf7b60b7@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20270107T180000
+DTEND;TZID=America/Los_Angeles:20270107T193000
+SUMMARY:Mini Book Club
+LOCATION:La Promenade Cafe\, 3643 Balboa St San Francisco\, San Francisco
+URL:https://partiful.com/e/jSfzL8uYGsOTGb8ko5Ln
+DESCRIPTION:Reading + Writing · Thursday evening\nhttps://partiful.com/e/
+ jSfzL8uYGsOTGb8ko5Ln\n\nJoin Westsider SF for Mini Book Club at La Promen
+ ade Cafe! Once a month\, we’ll get together to discuss a short story\, 
+ essay\, or article —something you can read in 30 minutes or less\, we s
+ wear! It’s a tiny little reading and a whole lot of good conversation. 
+ The discussion runs from 6:00–7:30 p.m.\, or come at 5:30 p.m. to read 
+ together beforehand. Free and open to everyone in the community. A big t
+END:VEVENT
+END:VCALENDAR

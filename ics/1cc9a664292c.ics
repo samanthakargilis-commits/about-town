@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1cc9a664292c@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261213T130000
+DTEND;TZID=America/Los_Angeles:20261213T170000
+SUMMARY:Open Studios: DEC Women & Femme Clothing Swap (Holiday Edition)
+LOCATION:Brave New Spaces\, Brave New Spaces\, 447 Minna St\, San Francisc
+ o\, CA 94103\, USA\, San Francisco
+URL:https://luma.com/5hh3z4j5
+DESCRIPTION:Big Bay Area traditions + Art\nhttps://luma.com/5hh3z4j5\n\n
+ 💝 Open Studios: December Women & Femme Clothing Swap (Holiday Edition)
+ 🎄 Fast fashion wants you consuming alone. We’re doing the opposite. 
+ 💕 👗Join us at the Women & Femme Clothing Swap at Brave New Spaces f
+ or an afternoon of swapping\, sipping\, and connecting — Holiday Editio
+ n! 🎄✨ Bring up to 5 -10 gently loved pieces from your closet\, jewel
+ ry\, or accessories that deserve a new home. Leave with some
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9136593f3202@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261215T183000
+DTEND;TZID=America/Los_Angeles:20261215T213000
+SUMMARY:A Very Modal Holiday Party
+LOCATION:The Detour\, The Detour\, 2200A Market St\, San Francisco\, CA 94
+ 114\, USA\, San Francisco
+URL:https://luma.com/modal-holiday-party
+DESCRIPTION:New in your area\nhttps://luma.com/modal-holiday-party\n\nWe
+ ’re having a holiday party at The Detour\, and we’d love to see you t
+ here! We’ll have the arcade to ourselves for the evening\, with Mario K
+ art\, Super Smash Bros.\, old-school games\, and plenty of food and drink
+ s. Quarters will be provided. Tuesday\, December 15 · 6:30–9:30 p.m. F
+ ood will be served until 8:45 p.m. Doors close at 9:30. Please bring a ph
+ ysical\, government-issued ID. The venue checks e
+END:VEVENT
+END:VCALENDAR

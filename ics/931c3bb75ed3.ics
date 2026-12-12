@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:931c3bb75ed3@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20270102T090000
+DTEND;TZID=America/Los_Angeles:20270102T103000
+SUMMARY:Botanical Candle Making Workshop in San Jose
+LOCATION:21 Edwards Ave\, 21 Edwards Avenue\, San Jose\, CA 95110 San Jose
+ \, San Jose
+URL:https://www.eventbrite.com/e/botanical-candle-making-workshop-in-san-j
+ ose-tickets-2004191692303
+DESCRIPTION:Craft · San Jose\nhttps://www.eventbrite.com/e/botanical-cand
+ le-making-workshop-in-san-jose-tickets-2004191692303\n\nMake a botanical 
+ candle in San Jose with dried flowers and your choice of fragrance. Mater
+ ials and guidance are included.
+END:VEVENT
+END:VCALENDAR

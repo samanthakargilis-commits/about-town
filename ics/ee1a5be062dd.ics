@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ee1a5be062dd@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T150000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:Book Lovers
+LOCATION:Cafe Réveille\, Cafe Réveille\, 201 Steiner St\, San Francisco\
+ , CA 94117\, USA\, San Francisco
+URL:https://luma.com/fapblkts
+DESCRIPTION:Reading + Discourse\nhttps://luma.com/fapblkts\n\nJoin your fe
+ llow readers for 60 minutes of page-turning bliss at Cafe Réveille. BYOB
+  - Bring Your Own Book\, support your neighbourhood cafe and come with a 
+ question to ask the group inspired by your reading. Stay after if you wan
+ t to swap book recs\, discuss ideas\, or just enjoy the beautiful view of
+  dogs frolicking in San Francisco. Agenda: Welcome & intros 3-3:30pm Sile
+ nt reading time 3:30-4:30pm
+END:VEVENT
+END:VCALENDAR

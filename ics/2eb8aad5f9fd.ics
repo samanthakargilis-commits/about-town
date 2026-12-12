@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2eb8aad5f9fd@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Block Printing and Stamp Carving
+LOCATION:San Francisco\, San Francisco
+URL:https://ma.to/event/block-printing-and-stamp-carving-12-dec-2026
+DESCRIPTION:Craft + Art\nhttps://ma.to/event/block-printing-and-stamp-carv
+ ing-12-dec-2026\n\nAn in-person workshop with Erin McCluskey Wheeler expl
+ oring low relief printmaking. Participants learn to carve a printing bloc
+ k from soft\, easy-to-carve materials and turn a line drawing into a prin
+ t that can be reused on holiday cards\, gift tags\, stationery\, art piec
+ es\, sketchbooks\, and other projects. Each participant can complete one 
+ 3x4 printing block\, with the option to carve a second print 
+END:VEVENT
+END:VCALENDAR

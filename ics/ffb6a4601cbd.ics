@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ffb6a4601cbd@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20270113T123000
+DTEND;TZID=America/Los_Angeles:20270113T143000
+SUMMARY:Needle Arts Drop-in Group: Express Yourself
+LOCATION:JCCSF\, 3200 California Street\, San Francisco
+URL:https://www.jccsf.org/event/needle-arts-drop-in-group-express-yourself
+ /2027-01-13/
+DESCRIPTION:New in your area\nhttps://www.jccsf.org/event/needle-arts-drop
+ -in-group-express-yourself/2027-01-13/\n\nWant to get back to those needl
+ e arts projects you started or begin something new? Enjoy being with othe
+ rs while creating? Here’s the opportunity!
+END:VEVENT
+END:VCALENDAR

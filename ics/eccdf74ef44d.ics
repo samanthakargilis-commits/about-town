@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eccdf74ef44d@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T133000
+SUMMARY:Chinatown Family Summit
+LOCATION:Betty Ann Ong Rec Center\, 1199 Mason St\, SF\, CA 94108\, San Fr
+ ancisco
+URL:https://ma.to/event/district-3-chinatown-family-summit-12-dec-2026
+DESCRIPTION:Discourse\nhttps://ma.to/event/district-3-chinatown-family-sum
+ mit-12-dec-2026\n\nThe Chinatown edition of the This Is Your City Family 
+ Listening Series\, a family summit for sharing experiences\, ideas and ho
+ pes for making San Francisco a better place for families. Children\, youn
+ g people\, parents\, caregivers\, grandparents and families from every ne
+ ighborhood are welcome. Free food\, free child care and interpretation ar
+ e provided. This is the District 3 summit\, held at Betty Ann 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:46e8d4ae5fd3@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T170000
+DTEND;TZID=America/Los_Angeles:20261212T203000
+SUMMARY:circuit bending picnic ˎˊ˗ come learn circuit bending and play 
+ with old hardware
+LOCATION:Museum of Art and Digital Entertainment - (MADE)\, Museum of Art 
+ and Digital Entertainment - (MADE)\, 921 Washington St\, Oakland\, CA 946
+ 07\, USA\, Oakland
+URL:https://luma.com/themade-yrwb
+DESCRIPTION:Theatre + Museum exhibits · Oakland\nhttps://luma.com/themade
+ -yrwb\n\nEver wanted to Circuit Bend something? Whether you’ve never ac
+ tually bent anything before or you’re a pro and just need a kick in the
+  pants to get that project off the shelf and going\, this night is for yo
+ u! And if you’re intrigued by circuit bending but have no idea where to
+  start\, you’re in the right place! We’ll have some already bent piec
+ es you can play with for fun and inspiration! Circuit Be
+END:VEVENT
+END:VCALENDAR

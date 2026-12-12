@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1174d10e1dfa@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T120000
+SUMMARY:Turkish Mosaic Lamp Workshop in San Francisco
+LOCATION:575 Sutter Street\, Suite 202\, 575 Sutter Street\, Suite 202\, S
+ an Francisco\, CA 94102 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/turkish-mosaic-lamp-workshop-in-san-franc
+ isco-tickets-2004188022326
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/turkish-mosaic-
+ lamp-workshop-in-san-francisco-tickets-2004188022326\n\nDesign a Turkish 
+ mosaic lamp in San Francisco with colorful glass tiles and beads. Materia
+ ls and beginner-friendly instruction are included.
+END:VEVENT
+END:VCALENDAR

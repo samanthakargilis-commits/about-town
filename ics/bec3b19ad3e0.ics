@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bec3b19ad3e0@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T180000
+SUMMARY:MMclay Ceramics Pop-Up
+LOCATION:Goodthings at 1 Hotel San Francisco\, 8 Mission Street\, San Fran
+ cisco\, San Francisco
+URL:https://ma.to/event/mmclay-ceramics-pop-up-12-dec-2026
+DESCRIPTION:Craft + Art\nhttps://ma.to/event/mmclay-ceramics-pop-up-12-dec
+ -2026\n\nMMclay\, MaryMar Keenan’s Hayes Valley ceramics studio\, bring
+ s a holiday pop-up to Goodthings in the lobby of 1 Hotel San Francisco. H
+ andmade ceramic tableware and homeware are available to shop on December 
+ 12 from 11 am to 6 pm. Keenan is an artist and designer\, and the pieces 
+ are made for everyday rituals. The pop-up offers handmade pottery as holi
+ day gifts.
+END:VEVENT
+END:VCALENDAR

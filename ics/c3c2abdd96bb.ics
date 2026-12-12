@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c3c2abdd96bb@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261219T120000
+DTEND;TZID=America/Los_Angeles:20261219T170000
+SUMMARY:Made + Found Artist & Makers Holiday Market
+LOCATION:KOHO Creative Hub\, 1675 Post St\, FL 2 San Francisco\, San Franc
+ isco
+URL:https://partiful.com/e/VOYy58ypY6QwqSorE8hI
+DESCRIPTION:Craft + Fairs & festivals · A yearly tradition\nhttps://parti
+ ful.com/e/VOYy58ypY6QwqSorE8hI\n\nMade + Found is KOHO Creative Hub's hol
+ iday market in Japantown\, gathering more than 30 Japanese\, Japanese Ame
+ rican\, and AANHPI makers\, artists\, and small businesses. Come by on Sa
+ turday\, December 19\, from 12:00 to 5:00 PM at KOHO Creative Hub in the 
+ Japan Center East Mall. Expect handmade gifts\, live painting and music\,
+  hands-on craft sessions\, and a free passport to collect stamps at shops
+  aroun
+END:VEVENT
+END:VCALENDAR

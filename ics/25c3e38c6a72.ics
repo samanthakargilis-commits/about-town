@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:25c3e38c6a72@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261216T180000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:Metal Meetup 🏭
+LOCATION:Studio 45 - informal spaces SF\, Studio 45 - informal spaces SF\,
+  45 29th St\, San Francisco\, CA 94110\, USA\, San Francisco
+URL:https://luma.com/0nj8h6c0
+DESCRIPTION:New in your area\nhttps://luma.com/0nj8h6c0\n\nCome hang out w
+ ith other metal (the material) and reindustrialization nerds for a night 
+ of cold beer\, good food\, and screening of Made Right Here with Zach Gla
+ bman. — What are we making in America? How do we train the next generat
+ ion of America's workforce? I spent three days inside METAL for America\,
+  a metalcasting bootcamp run through Penn State Behrend\, alongside a fou
+ rth-generation manufacture
+END:VEVENT
+END:VCALENDAR

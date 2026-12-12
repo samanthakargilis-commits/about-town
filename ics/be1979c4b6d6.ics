@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:be1979c4b6d6@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T160000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Fantasy of Lights
+LOCATION:Vasona Lake County Park\, 333 Blossom Hill Rd\, Los Gatos\, Los G
+ atos
+URL:https://ma.to/event/fantasy-of-lights-12-dec-2026-1
+DESCRIPTION:Animals · Los Gatos\nhttps://ma.to/event/fantasy-of-lights-12
+ -dec-2026-1\n\nFantasy of Lights is a walk-through holiday light experien
+ ce at Vasona Lake County Park with large animated displays. The route run
+ s about one mile one way\, and visitors can cover part or all of it. Alon
+ g the way are food trucks and hot cocoa\, a drone show\, live entertainme
+ nt\, and photos with Santa and Mrs. Claus. Strollers are welcome. The pav
+ ed walkways are ADA accessible\, and a low-sensory zone
+END:VEVENT
+END:VCALENDAR

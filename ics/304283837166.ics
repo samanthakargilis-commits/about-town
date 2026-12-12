@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:304283837166@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Rivals On Ice: Hockey-Themed Ice Skate Night (Union Square)
+LOCATION:The Safeway Holiday Ice Rink in Union Square presented by Kaiser 
+ Perma\, 333 Post Street\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/rivals-ice-hockeythemed-ice-skate-night-union-
+ square/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/rivals-ice-hockeythe
+ med-ice-skate-night-union-square/\n\nNew this season\, Mid-Week Merriment
+  brings a different theme to the ice every Wednesday night at 8:30 p.m. T
+ he series begins November 11 with Onesies Wednesday and continues with Th
+ e Rhinestone Rink\, a country-glam night on November 18\, Holiday Movie M
+ usic Night on December 9\, ...
+END:VEVENT
+END:VCALENDAR

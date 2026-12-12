@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:41be7911780e@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+SUMMARY:Kissa Popup: Coffee & Mochi
+LOCATION:Abacus Row\, San Francisco
+URL:https://ma.to/event/kissa-popup-coffee-mochi-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/kissa-popup-coffee-mochi
+ -12-dec-2026\n\nKissa Popup brings coffee and Ohana mochi together at Aba
+ cus Row on Mason St in San Francisco for a holiday popup. Ohana's special
+  for the month is guava and Earl Grey chocolate. Coffee service includes 
+ fun processed coffees from @kotarocoffee and @nox_coffee_roasters\, plus 
+ cleaner coffees from @oasis_coffee_roasters_anhe and @tokeinonaikissaten.
+  Retail bags are available for purchase.
+END:VEVENT
+END:VCALENDAR

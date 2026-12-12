@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0069d48780e0@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261211T110000
+DTEND;TZID=America/Los_Angeles:20261211T120000
+SUMMARY:Introduction to Stanford Sites
+LOCATION:Stanford University\, 450 Serra Mall\, Stanford
+URL:https://events.stanford.edu/event/introduction-to-stanford-sites
+DESCRIPTION:Stanford\nhttps://events.stanford.edu/event/introduction-to-st
+ anford-sites\n\nA free one-hour onboarding session covering Stanford Site
+ s terminology\, common site-building tasks\, and resources for next steps
+ . Not hands-on\, but easy to follow along on your own site.
+END:VEVENT
+END:VCALENDAR

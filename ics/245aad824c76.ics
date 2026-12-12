@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:245aad824c76@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261230T130000
+DTEND;TZID=America/Los_Angeles:20261230T190000
+SUMMARY:A Very Merry Yap N Craft
+LOCATION:Stonestown Sports Basement\, 3251 20th Ave San Francisco\, San Fr
+ ancisco
+URL:https://partiful.com/e/0xib8DqKhVyjtPE9b9pa
+DESCRIPTION:Craft\nhttps://partiful.com/e/0xib8DqKhVyjtPE9b9pa\n\n’Tis t
+ he season to yap\, craft\, and be merry! Join the San Francisco Junk Jour
+ nal Club for a cozy holiday edition of our Yap n’ Craft! Take a little 
+ break from the holiday hustle and bustle\, make new friends\, and embrace
+  some festive whimsy with our creative community. Unlike our larger month
+ ly themed events\, our Yap n’ Crafts are more casual\, intimate\, and l
+ aid-back gatherings with less structured
+END:VEVENT
+END:VCALENDAR

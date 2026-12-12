@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b223d644822e@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T130000
+SUMMARY:Local Holiday Pop-Up Market (Oakland)
+LOCATION:Air Temple Art Space\, 236 2nd St Oakland\, Oakland
+URL:https://partiful.com/e/ysmFIw0EQO2WdvczzRS0
+DESCRIPTION:Art · Oakland\nhttps://partiful.com/e/ysmFIw0EQO2WdvczzRS0\n\
+ nAiR Temple Local Holiday Pop-Up Market Life is short. Support local. Joi
+ n us on Saturday\, December 19th\, at AiR Temple Art Space in Oakland’s
+  Jack London District for a special holiday pop-up market celebrating ind
+ ependent businesses\, local creatives\, music\, style\, and community. Sh
+ op a curated selection of local vendors offering vintage and secondhand c
+ lothing\, sneakers\, toys\, vinyl records\, inde
+END:VEVENT
+END:VCALENDAR

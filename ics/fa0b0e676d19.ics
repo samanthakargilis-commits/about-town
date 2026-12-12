@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fa0b0e676d19@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Spill the Tea on the T-Line
+LOCATION:Gumbo Social\, San Francisco
+URL:https://ma.to/event/spill-the-tea-on-the-t-line-12-dec-2026
+DESCRIPTION:Singing + Theatre\nhttps://ma.to/event/spill-the-tea-on-the-t-
+ line-12-dec-2026\n\nSecond night of Spill the Tea on the T-Line\, a free 
+ three-night open mic series hosted by Janeé Lucas at venues along the Mu
+ ni T-Line in Bayview. Attendees can take the mic to share a dating disast
+ er\, an embarrassing confession or a hot take\, or drop a story anonymous
+ ly in the Tea Tip Jar for Janeé to read aloud. Admission is free with a 
+ one-drink minimum. RSVP and stage sign-ups go through the li
+END:VEVENT
+END:VCALENDAR

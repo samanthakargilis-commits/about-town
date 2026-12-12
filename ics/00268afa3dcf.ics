@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00268afa3dcf@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261218T080000
+DTEND;TZID=America/Los_Angeles:20261218T100000
+SUMMARY:How to Volunteer: Salvation Army San Francisco Angel Tree Christma
+ s Family Shopping Event 2026
+LOCATION:
+URL:https://volunteer.usawest.org/OpportunityDetail.aspx?ID=9540
+DESCRIPTION:Featured on Funcheap\nhttps://volunteer.usawest.org/Opportunit
+ yDetail.aspx?ID=9540\n\nWant to be Santa’s Helper this year? Volunteer 
+ with the Salvation Army San Francisco to help parents and guardians choos
+ e Christmas gifts for their children . At the Angel Tree pop-up toy shop\
+ , volunteers will help families select gifts based on their children’s 
+ interests\, giving parents the opportunity to choose something special fo
+ r each child. Onsite instructions and training will be provided f
+END:VEVENT
+END:VCALENDAR

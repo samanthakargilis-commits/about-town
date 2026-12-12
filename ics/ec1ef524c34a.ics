@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ec1ef524c34a@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20270131T133000
+DTEND;TZID=America/Los_Angeles:20270131T153000
+SUMMARY:👑 THE PRINCESS DIARIES: SF EDITION 📸🎀
+LOCATION:Location To Be Announced\, Bromley Pl San Francisco\, San Francis
+ co
+URL:https://partiful.com/e/fEIkJuPCyICNC3SJJlDL
+DESCRIPTION:New in your area\nhttps://partiful.com/e/fEIkJuPCyICNC3SJJlDL\
+ n\n🚨 ALMOST FULL! CLAIM YOUR ROYAL SPOT! 👑 👑 DEAR DIARY... SF IS
+  OUR GENOVIA. 📸 What if we spent a day exploring San Francisco like it
+ ’s 2001? ✨ Inspired by The Princess Diaries\, we’re bringing retro 
+ cameras\, Y2K nostalgia\, and main-character energy to the streets of SF.
+  📸 THE ADVENTURE 🏰 Explore iconic movie filming locations. 📷 Tak
+ e retro photos with vintage cameras (bring yours and we’re bringing 
+END:VEVENT
+END:VCALENDAR

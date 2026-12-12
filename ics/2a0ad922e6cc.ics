@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2a0ad922e6cc@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T140000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:Jensen Huang Look-alike Contest
+LOCATION:Dolores Park\, San Francisco
+URL:https://ma.to/event/jensen-huang-look-alike-contest-12-dec-2026
+DESCRIPTION:Weird & unusual\nhttps://ma.to/event/jensen-huang-look-alike-c
+ ontest-12-dec-2026\n\nA look-alike contest for Nvidia CEO Jensen Huang ta
+ kes place near the tennis courts at Dolores Park on December 12 at 2 PM. 
+ Emceed by Broke-Ass Stuart\, the contest offers a $100 cash prize. The dr
+ ess code is a leather jacket or congressional testimony formal. Attendees
+  are encouraged to bring their favorite spy.
+END:VEVENT
+END:VCALENDAR

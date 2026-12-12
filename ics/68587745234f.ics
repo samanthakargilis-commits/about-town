@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:68587745234f@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261219T170000
+DTEND;TZID=America/Los_Angeles:20261219T210000
+SUMMARY:🎄 Now Place Christmas Party - RISO Mini Mart & Community night 
+ 此间圣诞派对
+LOCATION:Now Place 此间\, Now Place 此间\, 679 Clay St\, San Francisco
+ \, CA 94111\, USA\, San Francisco
+URL:https://luma.com/nowplace-iwwh
+DESCRIPTION:Craft + Fairs & festivals\nhttps://luma.com/nowplace-iwwh\n\n
+ 🎄 Christmas Party - RISO Mini Mart & Community night 此间圣诞派
+ 对 - 印刷小集 December 19\, 2026 · Saturday · 5–9 PM Now Place 
+ 此间 · 679 Clay Street\, San Francisco A little holiday market\, a com
+ munal art table\, and an evening of making things together\, with live mu
+ sic along the way. Join us at Now Place for a cozy December gathering fil
+ led with RISO prints\, zines\, holiday drinks\, crafts\, and good company
+ . Brow
+END:VEVENT
+END:VCALENDAR

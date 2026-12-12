@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:29a9d84930f0@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20270128T193000
+DTEND;TZID=America/Los_Angeles:20270128T213000
+SUMMARY:Jazz at Lincoln Center: Swinging Songs of Broadway
+LOCATION:Presidio Theatre\, 99 Moraga Ave\, San Francisco
+URL:https://www.presidiotheatre.org/ticket-path?EventInstanceId=79802&Show
+ Name=jazz-at-lincoln-swinging-songs-of-broadway&ShowId=139&performance=1
+DESCRIPTION:Musical theatre + A walk from home · Thursday evening\nhttps:
+ //www.presidiotheatre.org/ticket-path?EventInstanceId=79802&ShowName=jazz
+ -at-lincoln-swinging-songs-of-broadway&ShowId=139&performance=1\n\nJazz a
+ t Lincoln Center presents
+END:VEVENT
+END:VCALENDAR

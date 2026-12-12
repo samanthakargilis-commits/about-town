@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a310aceb19a1@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261216T210000
+DTEND;TZID=America/Los_Angeles:20261217T000000
+SUMMARY:Kim Petras | Live @ The Midway\, San Francisco
+LOCATION:The Midway\, San Francisco\, San Francisco
+URL:https://partiful.com/e/WLniWOGLLg6W0WetJdpx
+DESCRIPTION:New in your area\nhttps://partiful.com/e/WLniWOGLLg6W0WetJdpx\
+ n\nKim Petras live at The Midway in San Francisco on Wednesday\, December
+  16. 🎟️ Tickets required: RSVPing here doesn't get you in. Buy ticke
+ ts from Tixr to go. 🎶 Indie · Pop 🏟️ 1\,700-capacity venue
+END:VEVENT
+END:VCALENDAR

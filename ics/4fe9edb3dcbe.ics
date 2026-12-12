@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4fe9edb3dcbe@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T210000
+DTEND;TZID=America/Los_Angeles:20261213T000000
+SUMMARY:SVDDEN DEATH | Live @ The Midway\, San Francisco
+LOCATION:The Midway\, San Francisco\, San Francisco
+URL:https://partiful.com/e/ugTtH8x3qKv9yv7FnvPU
+DESCRIPTION:New in your area\nhttps://partiful.com/e/ugTtH8x3qKv9yv7FnvPU\
+ n\nSVDDEN DEATH live at The Midway in San Francisco on Saturday\, Decembe
+ r 12. 🎶 Electronic 🏟️ 1\,700-capacity venue 🎟️ You need a ti
+ cket from Tixr to get in. RSVP here to get a reminder before the show and
+  see who's going.
+END:VEVENT
+END:VCALENDAR

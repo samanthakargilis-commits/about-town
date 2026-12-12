@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3de56e5e1e37@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20270130T190000
+DTEND;TZID=America/Los_Angeles:20270130T210000
+SUMMARY:COMEDY: Erik Martini
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+URL:https://ticketing.uswest.veezi.com/purchase/20661?siteToken=d2atbcege5
+ knqsavntt91g1250
+DESCRIPTION:Comedy + Gay / queer · Your kind of movie\nhttps://ticketing.
+ uswest.veezi.com/purchase/20661?siteToken=d2atbcege5knqsavntt91g1250\n\nF
+ resh off a broken ankle\, Erik Martini has decided to manifest his destin
+ y and go west. You may know him as Miss Piggy or the guy who screams “G
+ irls Get Her” or the gay guy who asks straight guys in crowds to say 
+ “F*ggot” but do you know the real him? The Diva behind the mask? Why 
+ not find out? An hour of standup\, therapy\, crowd work and laughter with
+  Erik Martini. Erik Martini is the gay guy of B
+END:VEVENT
+END:VCALENDAR

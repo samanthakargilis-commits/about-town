@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:64881b6d07b7@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Mike E. Winfield Live Comedy
+LOCATION:Cobb's Comedy Club\, San Francisco
+URL:https://ma.to/event/mike-e-winfield-live-comedy-12-dec-2026
+DESCRIPTION:Comedy · 2-drink minimum\nhttps://ma.to/event/mike-e-winfield
+ -live-comedy-12-dec-2026\n\nMike E. Winfield performs live stand-up at Co
+ bb's Comedy Club in San Francisco. He is the winner of StandUp NBC and ha
+ s appeared on America’s Got Talent\, AGT: All-Stars\, The Office\, The 
+ Late Show with David Letterman\, The Arsenio Hall Show\, Comedy Central
+ ’s Live at Gotham and Netflix’s Brad Paisley’s Comedy Rodeo. His sp
+ ecials include Stepman and Mike Drop. Tickets are available through Cobb'
+ s Com
+END:VEVENT
+END:VCALENDAR

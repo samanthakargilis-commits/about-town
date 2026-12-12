@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bcbac566ba2d@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261211T133000
+DTEND;TZID=America/Los_Angeles:20261211T153000
+SUMMARY:Plant Bingo: Mystery Plant Edition
+LOCATION:SummerWinds Nursery\, 725 San Antonio Road\, Palo Alto
+URL:https://www.eventbrite.com/e/plant-bingo-mystery-plant-edition-palo-al
+ to-tickets-2003997596758
+DESCRIPTION:Palo Alto\nhttps://www.eventbrite.com/e/plant-bingo-mystery-pl
+ ant-edition-palo-alto-tickets-2003997596758\n\nBingo with a twist - myste
+ ry plant prizes with surprise reveals. A playful way for plant lovers to 
+ test their luck and meet fellow enthusiasts.
+END:VEVENT
+END:VCALENDAR

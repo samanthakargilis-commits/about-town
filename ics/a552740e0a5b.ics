@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a552740e0a5b@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261213T110000
+DTEND;TZID=America/Los_Angeles:20261213T114500
+SUMMARY:Winter Japanese Tea Ceremony at KansoAn (Hokka Nichi Bei Kai) 12/1
+ 3/2026
+LOCATION:Nichi Bei Kai Cultural Center\, 1759 Sutter Street\, San Francisc
+ o\, CA 94115 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/winter-japanese-tea-ceremony-at-kansoan-h
+ okka-nichi-bei-kai-12132026-tickets-2003185062446
+DESCRIPTION:Spirituality + Art\nhttps://www.eventbrite.com/e/winter-japane
+ se-tea-ceremony-at-kansoan-hokka-nichi-bei-kai-12132026-tickets-200318506
+ 2446\n\nExperience serenity with traditional Japanese art of Tea Ceremony
+ . Join for a bowl of authentic Matcha and a bowl of Soba noodles.
+END:VEVENT
+END:VCALENDAR

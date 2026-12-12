@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8a98e4d40c54@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:Quivira Holiday Market
+LOCATION:Quivira Vineyards\, Healdsburg\, Healdsburg
+URL:https://ma.to/event/quivira-holiday-market-12-dec-2026
+DESCRIPTION:Fairs & festivals · Healdsburg\nhttps://ma.to/event/quivira-h
+ oliday-market-12-dec-2026\n\nQuivira Vineyards hosts the Holiday Market w
+ ith local handcrafted gifts from Sonoma County artisans\, along with wine
+  and arts and crafts. Quack Quack Pop! brings its duck fat popcorn pop-up
+ . The market runs 11 AM - 3 PM.
+END:VEVENT
+END:VCALENDAR

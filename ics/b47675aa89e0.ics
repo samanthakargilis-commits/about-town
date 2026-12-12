@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b47675aa89e0@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T220000
+SUMMARY:SantaCon at 620 Jones
+LOCATION:620 Jones\, 620 Jones St\, San Francisco\, San Francisco
+URL:https://ma.to/event/santacon-at-620-jones-12-dec-2026
+DESCRIPTION:Weird & unusual\nhttps://ma.to/event/santacon-at-620-jones-12-
+ dec-2026\n\n620 Jones hosts SantaCon SF on Saturday\, December 12\, 2026.
+  The venue is an official SantaCon SF costume contest stop\, featuring a 
+ holiday-decorated bar with a sleigh. Schedule: 2:30 PM Solo Santas Meetup
+ \, 3 PM Santa Claus Costume Contest\, 3:30 PM Naughty Santa Costume Conte
+ st\, and 4 PM Santa's Helpers Costume Contest. Holiday cocktails availabl
+ e all day at the SLEIIIGH! Bar. Free cider available 
+END:VEVENT
+END:VCALENDAR

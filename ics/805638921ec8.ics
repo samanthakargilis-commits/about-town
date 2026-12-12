@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:805638921ec8@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T090000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:The Guardsmen Christmas Tree Lot
+LOCATION:Festival Pavilion\, Fort Mason\, 2 Marina Blvd.\, SF\, San Franci
+ sco
+URL:https://ma.to/event/christmas-tree-lot-12-dec-2026
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/christmas-tree-lot-12-d
+ ec-2026\n\nThe Guardsmen Christmas Tree Lot at Fort Mason Center’s Fest
+ ival Pavilion offers a wide selection of Christmas trees\, hot cider\, mu
+ lled wine\, hot chocolate and food from local creators. A holiday traditi
+ on benefiting Bay Area youth\, the lot welcomes families\, neighbors\, an
+ d visiting dogs. The lot is open daily 9am–9pm through December 15.
+END:VEVENT
+END:VCALENDAR

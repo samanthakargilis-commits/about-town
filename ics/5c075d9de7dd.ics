@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5c075d9de7dd@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20270107T190000
+DTEND;TZID=America/Los_Angeles:20270107T223000
+SUMMARY:new year\, new [free] hobby 🌟 swing dancing (wk 1)
+LOCATION:Upcider\, 1160 Polk St San Francisco\, San Francisco
+URL:https://partiful.com/e/uwlD8dlktECjWHQI3CKx
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/uwlD8dlktECjWHQI3CKx\
+ n\nNEW YEAR\, NEW HOBBY! FREE Beginner Drop-In Lesson from 7:00 to 8:00 p
+ .m - especially for those who have never danced before. Join us for a nig
+ ht of dancin’ at Upcider ✨ Where we do a throwback swing dance style 
+ (Lindy Hop) to a mix of contemporary and vintage music. From Count Basie 
+ to Rihanna to Fleetwood Mac\, we Lindy Hop to it all 💃 Social dancing 
+ from 8:00 till 10:30 p.m. 🪩✨ Come alone! Come w
+END:VEVENT
+END:VCALENDAR

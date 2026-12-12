@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d6235d57dd40@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T143000
+SUMMARY:Matcha Social Hour
+LOCATION:Corgi Cafe\, Corgi Cafe\, 9 Claude Ln\, San Francisco\, CA 94108\
+ , USA\, San Francisco
+URL:https://luma.com/usecorgi-d0q9
+DESCRIPTION:Animals\nhttps://luma.com/usecorgi-d0q9\n\nSomething new is br
+ ewing! We've revamped our matcha. It has a brand-new recipe and a brand-n
+ ew powder\, and it's the greenest\, most umami matcha we've ever made. Co
+ me be one of the first to taste it. Whether you're a matcha connoisseur o
+ r just matcha-curious\, this is your first sip of the new era. What's hap
+ pening: First taste: try the new matcha before anyone else and tell us wh
+ at you think 30-min
+END:VEVENT
+END:VCALENDAR

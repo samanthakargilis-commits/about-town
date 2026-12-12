@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dfe9f87c01b0@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Creative Growth Holiday Show
+LOCATION:Creative Growth\, 355 24th St\, Oakland\, CA\, Oakland
+URL:https://ma.to/event/creative-growth-holiday-show-12-dec-2026
+DESCRIPTION:Art · Oakland\nhttps://ma.to/event/creative-growth-holiday-sh
+ ow-12-dec-2026\n\nCreative Growth’s annual Holiday Show presents more t
+ han 160 works by every artist in the studio. The two-day opening weekend 
+ includes a studio-wide Holiday Sale of original artworks and handcrafts a
+ t every price point\, with the studios open to explore. Opening weekend s
+ chedule: Friday\, Dec 11 from 6-8pm and Saturday\, Dec 12 from 10am - 4pm
+ . RSVP is available through Eventbrite.
+END:VEVENT
+END:VCALENDAR

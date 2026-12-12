@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:40a51db4dcf0@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Unknown Art Show
+LOCATION:Wave Collective\, San Francisco
+URL:https://ma.to/event/unknown-art-show-2026-12-12
+DESCRIPTION:Art + Museum exhibits\nhttps://ma.to/event/unknown-art-show-20
+ 26-12-12\n\nUnknown is a charity benefit exhibition at Wave Collective in
+  Lower Haight\, San Francisco\, running December 11 – January 23. The e
+ xhibition was originally conceived by Krisi\, who has mitochondrial myopa
+ thy\, and is organised with @krisihasideas and @roddoesart. It gathers wo
+ rk about how people relate to the parts of their lives they cannot contro
+ l\, including mortality\, chronic illness\, grief\, memor
+END:VEVENT
+END:VCALENDAR

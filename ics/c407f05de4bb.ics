@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c407f05de4bb@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261211T180000
+DTEND;TZID=America/Los_Angeles:20261211T200000
+SUMMARY:Sunset Holiday Art Show
+LOCATION:1385 46th Ave\, 1385 46th Ave San Francisco\, San Francisco
+URL:https://partiful.com/e/0X0bWUeRZQvLAmUWclOI
+DESCRIPTION:Art\nhttps://partiful.com/e/0X0bWUeRZQvLAmUWclOI\n\nJoin us th
+ is Friday and Saturday for the inaugural holiday art show opening at the 
+ Drugstore\, a space curated by Sam Fickinger and Luke Mobley\, located at
+  the Sunset Village! The holiday show is curated from local artists\, exh
+ ibiting their work and selling their crafts. Expect a gallery-style show 
+ with paintings\, prints\, and framed photographs\, along with tables show
+ casing ceramic artwork\, self-pu
+END:VEVENT
+END:VCALENDAR

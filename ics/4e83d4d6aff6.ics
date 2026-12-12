@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4e83d4d6aff6@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T170000
+SUMMARY:PBC MINI HOLIDAY MARKET
+LOCATION:Pickleball City\, 39161 Farwell Dr Fremont\, Fremont
+URL:https://partiful.com/e/tatuFAfLIi4eAVz4LrvG
+DESCRIPTION:Fairs & festivals + Theatre · Fremont\nhttps://partiful.com/e
+ /tatuFAfLIi4eAVz4LrvG\n\n🎄Mini Holiday Market is coming to Pickleball 
+ City! Join us Saturday\, December 19th\, 11am-5pm for local vendors\, hol
+ iday finds\, and good vibes. Entry is FREE! Make sure to check in at the 
+ front desk to get a stamp card. Complete stamp card to get a prize! Prize
+ s would be vendor giveaway items\, stickers\, day passes\, free drinks\, 
+ pickleball paddles and more! Want to play while you shop? Grab a day pa
+END:VEVENT
+END:VCALENDAR

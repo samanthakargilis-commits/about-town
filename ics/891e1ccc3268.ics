@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:891e1ccc3268@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261217T200000
+DTEND;TZID=America/Los_Angeles:20261217T230000
+SUMMARY:Pokey LaFarge | Live @ Felton Music Hall\, Felton
+LOCATION:Felton Music Hall\, 6275 Highway 9 Felton\, Felton
+URL:https://partiful.com/e/UUFQvN30DgxvdTLXnYBG
+DESCRIPTION:Thursday evening · Felton\nhttps://partiful.com/e/UUFQvN30Dgx
+ vdTLXnYBG\n\nPokey LaFarge live at Felton Music Hall in Felton on Thursda
+ y\, December 17. With special guests Cicada Rhythm. 🎶 Americana · Cou
+ ntry · Folk 🎤 400-capacity room 🎟️ You need a ticket from Prekin
+ dle to get in. RSVP here to get a reminder before the show and see who's 
+ going.
+END:VEVENT
+END:VCALENDAR

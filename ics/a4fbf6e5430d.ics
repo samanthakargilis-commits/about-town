@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a4fbf6e5430d@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261211T213000
+DTEND;TZID=America/Los_Angeles:20261211T233000
+SUMMARY:Dark and Darker Comedy Show
+LOCATION:Cobb's Comedy Club\, 915 Columbus Avenue\, San Francisco\, CA 941
+ 31\, San Francisco
+URL:https://ma.to/event/dark-and-darker-comedy-show-11-dec-2026
+DESCRIPTION:Comedy · 2-drink minimum\nhttps://ma.to/event/dark-and-darker
+ -comedy-show-11-dec-2026\n\nDark and Darker: A Dark Comedy Show is headli
+ ned by Bay Area comedian Mean Dave. The bill also features Loren Kraut\, 
+ Spencer Devine\, David Dominguez\, Khaya Osbourne\, Keefer Forsythe and M
+ arc Maple. The show is for mature audiences only\, and attendees must be 
+ 18 or older with valid photo ID\; there is a two-drink minimum per person
+ . Tickets are sold through Cobb's Comedy Club.
+END:VEVENT
+END:VCALENDAR

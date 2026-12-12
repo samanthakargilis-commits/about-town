@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0c65adba60ac@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261213T150000
+DTEND;TZID=America/Los_Angeles:20261213T170000
+SUMMARY:Tazhib Workshop
+LOCATION:Moka & Co\, 40667 Fremont Blvd Fremont\, Fremont
+URL:https://partiful.com/e/AskNKFYokdYfChsA2MBe
+DESCRIPTION:Art · Fremont\nhttps://partiful.com/e/AskNKFYokdYfChsA2MBe\n\
+ nGirls only event. You loved our last workshop with Ravza\, and we’re s
+ o excited to bring her back for another creative afternoon! 🌷 Join us 
+ for a hands-on Tazhib workshop and explore the timeless beauty of traditi
+ onal Islamic illumination\, guided by our talented local artist\, Ravza. 
+ This time\, we’ll be working on wood\, learning traditional decorative 
+ painting techniques and creating beautiful piece
+END:VEVENT
+END:VCALENDAR

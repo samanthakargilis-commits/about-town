@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ceaa11e0f53e@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Live Drawing with George McCalman
+LOCATION:Todd Snyder Marin Country Mart\, Marin
+URL:https://ma.to/event/live-drawing-with-george-mccalman-12-dec-2026
+DESCRIPTION:Art · Marin\nhttps://ma.to/event/live-drawing-with-george-mcc
+ alman-12-dec-2026\n\nGeorge McCalman appears at the Todd Snyder Marin Cou
+ ntry Mart location for a live drawing session. He draws strangers and fri
+ ends\; drawing is for guests purchasing $500 or more. McCalman is dressed
+  head to toe in Todd Snyder clothing. The session is on Saturday\, Decemb
+ er 12.
+END:VEVENT
+END:VCALENDAR

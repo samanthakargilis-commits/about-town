@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:228a9db2f8ca@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261211T190000
+DTEND;TZID=America/Los_Angeles:20261211T210000
+SUMMARY:The Dread Crew of Oddwood
+LOCATION:DNA Lounge\, 375 11th St\, San Francisco\, San Francisco
+URL:https://ma.to/event/the-dread-crew-of-oddwood-11-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/the-dread-crew-of-oddwoo
+ d-11-dec-2026\n\nThe Dread Crew of Oddwood brings their 10 Year Anniversa
+ ry Tour for 'Lawful Evil' to San Francisco. Formed in 2008\, the Southern
+  California act blends heavy metal energy with Celtic and European folk\,
+  using exclusively acoustic instruments. Expect tales of bloody sieges an
+ d drunken debauchery from one of the world's leading independent folk met
+ al bands. Special guests to be announced. All ages eve
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7fa99432da0d@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T190000
+SUMMARY:Paul Donald: Glancing
+LOCATION:ATA Window Gallery\, 21st & Valencia\, San Francisco\, San Franci
+ sco
+URL:https://ma.to/event/paul-donald-glancing-12-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/paul-donald-glancing-12-dec-2026\n\nP
+ aul Donald presents Glancing as a live installed performance in the ATA W
+ indow Gallery\, part of the 11th Almost-Public/Semi-Exposed programme at 
+ 21st and Valencia in San Francisco\, which runs December 6–30\, 2026. T
+ he performance takes place from 10AM to 7PM.
+END:VEVENT
+END:VCALENDAR

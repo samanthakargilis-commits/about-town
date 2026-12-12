@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ae30c78bddd5@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261215T200000
+DTEND;TZID=America/Los_Angeles:20261215T230000
+SUMMARY:Willi Carlisle | Live @ Felton Music Hall\, Felton
+LOCATION:Felton Music Hall\, 6275 Highway 9 Felton\, Felton
+URL:https://partiful.com/e/WBkEV808VRNV8Yt7vyW3
+DESCRIPTION:Felton\nhttps://partiful.com/e/WBkEV808VRNV8Yt7vyW3\n\nWilli C
+ arlisle live at Felton Music Hall in Felton on Tuesday\, December 15. 
+ 🎶 Americana · Country · Folk 🎤 400-capacity room 🎟️ You need
+  a ticket from Prekindle to get in. RSVP here to get a reminder before th
+ e show and see who's going.
+END:VEVENT
+END:VCALENDAR

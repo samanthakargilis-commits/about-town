@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:22eeb9a35176@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261226T220000
+DTEND;TZID=America/Los_Angeles:20261227T020000
+SUMMARY:Holiday Soirée 3
+LOCATION:The Bank at Amador\, 550 Montgomery St San Francisco\, San Franci
+ sco
+URL:https://partiful.com/e/WstwQMS1Ed4zbaePbGOq
+DESCRIPTION:New in your area\nhttps://partiful.com/e/WstwQMS1Ed4zbaePbGOq\
+ n\nThe third annual Holiday Soiree is taking place 12/26/26 at The Bank A
+ t Amador\, San Francisco\, 10pm-2am. We’ll be celebrating the holidays 
+ with new music\, at an amazing venue\, TOP vibes\, extraordinary ambiance
+ \, and incredible sound design. ✧ Dress to impress and arrive early. En
+ try is limited\, and the guest list may close once we reach capacity. ✧
+  Approved RSVPs only. Guest names will be checked a
+END:VEVENT
+END:VCALENDAR

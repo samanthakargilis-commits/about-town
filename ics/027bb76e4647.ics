@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:027bb76e4647@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T090000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+SUMMARY:Fish with a First Responder
+LOCATION:Howarth Park\, 630 Summerfield Rd\, Santa Rosa\, CA 95405\, Santa
+  Rosa
+URL:https://ma.to/event/fish-with-a-first-responder-12-dec-2026
+DESCRIPTION:Animals · Santa Rosa\nhttps://ma.to/event/fish-with-a-first-r
+ esponder-12-dec-2026\n\nFish with a First Responder brings kids and local
+  first responders together at Howarth Park in Santa Rosa for a morning of
+  fishing\, with Sonoma County Animal Services and community organizations
+  partnering on the day. The first 150 registered youth ages 15 and under 
+ receive a free fishing rod and reel\, and bait and tackle are provided fo
+ r registered youth. A free picnic lunch is available for all 
+END:VEVENT
+END:VCALENDAR

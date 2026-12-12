@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:541ce4e2fae5@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261231T160000
+DTEND;TZID=America/Los_Angeles:20261231T180000
+SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight
+LOCATION:Embarcadero\, San Francisco
+URL:https://sf.funcheap.com/city-guide/december-street-fairs-festivals/
+DESCRIPTION:Fairs & festivals · A yearly tradition\nhttps://sf.funcheap.c
+ om/city-guide/december-street-fairs-festivals/\n\nDecember 31\, 2026 – 
+ SF (Embarcadero) – FREE – Ring in 2026 with San Francisco’s free wa
+ terfront fireworks show\, a midnight burst of color over the Bay that dra
+ ws thousands to the Embarcadero for the city’s biggest New Year’s Eve
+  tradition . David Yu Friday\, December 11 Free “Holidays on Taraval”
+  Block Party: Tree Lighting + Holiday Market (SF) Friday\, December 11 
+ – 4:00 pm - Ends at 9:00 pm | Cost
+END:VEVENT
+END:VCALENDAR

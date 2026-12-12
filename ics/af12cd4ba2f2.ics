@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af12cd4ba2f2@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Fillmore After Dark Night Market
+LOCATION:Fillmore District\, 1400 Fillmore St\, San Francisco\, CA\, San F
+ rancisco
+URL:https://ma.to/event/fillmore-after-dark-12-dec-2026
+DESCRIPTION:Fairs & festivals + Museum exhibits\nhttps://ma.to/event/fillm
+ ore-after-dark-12-dec-2026\n\nThe final installment of the year for the F
+ illmore After Dark series. This community night market features local ven
+ dors\, shops\, and eateries along Fillmore Street\, encouraging the neigh
+ borhood to shop local for the holidays. Ideal for picking up gifts from B
+ lack-led businesses and local makers while catching live music and neighb
+ orhood eats.
+END:VEVENT
+END:VCALENDAR

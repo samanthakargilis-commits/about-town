@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d500b9cc5671@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261220T140000
+DTEND;TZID=America/Los_Angeles:20261220T160000
+SUMMARY:Bay Area Frenchie Meet Up
+LOCATION:Metro Dog\, 3117 Pierce St Richmond\, Richmond
+URL:https://partiful.com/e/E8sDXeKXaYeFK3E168XF
+DESCRIPTION:Richmond\nhttps://partiful.com/e/E8sDXeKXaYeFK3E168XF\n\nJoin 
+ us for a fun-filled afternoon with our Frenchie family! ❤️ 📅 Sunda
+ y\, December 20th ⏰ 2-4 PM 📍 Metro Dog 🌟 RSVP REQUIRED 🌟 Cost 
+ is $10 per person 🌟 Venmo @arodegard **All dogs must be vaccinated aga
+ inst rabies\, DHPP and Bordetella. Please bring a copy of your most recen
+ t vaccines to show at the front door What’s in store: 🎁 Gift swap: P
+ lease bring a dog related gift ($10-$20) for our White Fre
+END:VEVENT
+END:VCALENDAR

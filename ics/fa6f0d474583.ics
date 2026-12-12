@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fa6f0d474583@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261217T193000
+DTEND;TZID=America/Los_Angeles:20261217T213000
+SUMMARY:2026 Holiday Gaiety: Drag Queens + Symphony (Davies Symphony Hall)
+LOCATION:Davies Symphony Hall\, 201 Van Ness Ave\, San Francisco\, CA 9410
+ 2\, San Francisco
+URL:https://sf.funcheap.com/holiday-gaiety-sf-symphony-2/
+DESCRIPTION:Gay / queer + Camp & Halloween · Thursday evening\nhttps://sf
+ .funcheap.com/holiday-gaiety-sf-symphony-2/\n\n’Tis the season to be me
+ rry and gay as country star Orville Peck headlines the San Francisco Symp
+ hony’s Holiday Gaiety concert. Celebrated for his deep and rich voice\,
+  theatrical performances\, and signature fringed mask\, Peck joins conduc
+ tor Edwin Outwater and drag sensation Peaches Christ along with ...
+END:VEVENT
+END:VCALENDAR

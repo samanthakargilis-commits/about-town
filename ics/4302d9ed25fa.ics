@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4302d9ed25fa@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20270101T100000
+DTEND;TZID=America/Los_Angeles:20270101T120000
+SUMMARY:14th Annual First Day Hikes at Jack London State Historic Park
+LOCATION:Jack London State Historic Park\, 2400 London Ranch Rd\, Glen Ell
+ en\, CA\, Glen Ellen
+URL:https://sf.funcheap.com/14th-annual-day-hikes-jack-london-state-histor
+ ic-park/
+DESCRIPTION:A yearly tradition · Glen Ellen\nhttps://sf.funcheap.com/14th
+ -annual-day-hikes-jack-london-state-historic-park/\n\nJack London State H
+ istoric Park will kick off the new year with their 14th Annual First Day 
+ Hike and a “Gentler Version” of the First Day Hike\, both on January 
+ 1\, 2027. The regular First Day hike to the top of Sonoma Mountain begins
+  at 10 ...
+END:VEVENT
+END:VCALENDAR

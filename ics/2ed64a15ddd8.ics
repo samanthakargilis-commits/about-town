@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2ed64a15ddd8@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261220T113000
+DTEND;TZID=America/Los_Angeles:20261220T133000
+SUMMARY:Vinyl Record Pop Up Shop
+LOCATION:Victory Hall & Parlor\, 360 Ritch St San Francisco\, San Francisc
+ o
+URL:https://partiful.com/e/1rW2iuWdvkWocojksuP4
+DESCRIPTION:New in your area\nhttps://partiful.com/e/1rW2iuWdvkWocojksuP4\
+ n\nThe Victory Hall Vinyl Club's record pop-up takes over the Parlor Bar 
+ in SoMa\, with resident DJs digging through crates of soul\, funk\, jazz\
+ , and hip-hop. Join them on Sunday\, December 20\, from 11:30 AM to 4:00 
+ PM at Victory Hall\, 360 Ritch Street. Expect rare finds and classics to 
+ buy\, sell\, or trade\, plus live vinyl sets and Southern-inspired brunch
+  from Soul Kitchen\, including fried chicken and 
+END:VEVENT
+END:VCALENDAR

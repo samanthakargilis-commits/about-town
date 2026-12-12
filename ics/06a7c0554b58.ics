@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:06a7c0554b58@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261226T220000
+DTEND;TZID=America/Los_Angeles:20261227T040000
+SUMMARY:SILVER PANDA
+LOCATION:Halcyon SF\, 314 11th St\, San Francisco\, CA 94103\, USA San Fra
+ ncisco\, San Francisco
+URL:https://dice.fm/event/6b11b310a12b630001b32568
+DESCRIPTION:New in your area\nhttps://dice.fm/event/6b11b310a12b630001b325
+ 68\n\nSILVER PANDA the melodic techno and house stars return slinging uni
+ que melodies\, acid vibes\, and groovy sounds! The prolific producers con
+ tinue to release hit after hit garnering the respect of the biggest playe
+ rs in the game! ALMAS + ANDERSON BOURNE and the POLARIS CREW support the 
+ Panda Lab Records boss on deck!
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:76a4fef4f7db@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261211T200000
+DTEND;TZID=America/Los_Angeles:20261211T220000
+SUMMARY:Thee Original Funk\, Oldies y Mas
+LOCATION:St. Marys Pub\, 3845 Mission St\, San Francisco\, CA\, San Franci
+ sco
+URL:https://ma.to/event/thee-original-funk-oldies-y-mas-11-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/thee-original-funk-oldie
+ s-y-mas-11-dec-2026\n\nThee Original Funk\, Oldies\, Jams y Mas Show feat
+ ures vinyl sets from Dion Garcia (7 Inch Soul) and HealingSista415. Dion 
+ spins soul\, funk\, and oldies\, while HealingSista415 spins rare vinyl g
+ rooves. Mr.45rpm hosts\, with bartending by Pistachios666. Music runs at 
+ 45 and 33 revolutions per minute.
+END:VEVENT
+END:VCALENDAR

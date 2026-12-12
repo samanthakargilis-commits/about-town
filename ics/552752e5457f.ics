@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:552752e5457f@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261213T090000
+DTEND;TZID=America/Los_Angeles:20261213T130000
+SUMMARY:Christmas Choir Sunday
+LOCATION:VIVE Church Oakland\, 255 2nd St Oakland\, Oakland
+URL:https://partiful.com/e/kfZsG1LuDYhz5mRrZYzO
+DESCRIPTION:Singing + Concerts · Oakland\nhttps://partiful.com/e/kfZsG1Lu
+ DYhz5mRrZYzO\n\nCelebrate Christmas at VIVE with a special Sunday featuri
+ ng the VIVE OAK Choir! 🎄 Join us for a morning of powerful worship\, C
+ hristmas favorites\, and an encouraging message of hope as we celebrate t
+ he birth of Jesus. Bring the whole family and join us for a special Chris
+ tmas experience you won't want to miss! Service Times 🎁: Sunday\, Dece
+ mber 13 9am & 11am 255 2nd St\, Oakland\, CA Learn more: https
+END:VEVENT
+END:VCALENDAR

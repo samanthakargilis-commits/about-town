@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:791752b2ed91@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T180000
+SUMMARY:14th Annual Winter Wonderland
+LOCATION:Ruth Williams Bayview Opera House\, 4705 3rd St\, San Francisco\,
+  CA 94124\, San Francisco
+URL:https://ma.to/event/14th-annual-winter-wonderland-12-dec-2026
+DESCRIPTION:Concerts\nhttps://ma.to/event/14th-annual-winter-wonderland-12
+ -dec-2026\n\nThe 14th Annual Winter Wonderland returns to the Ruth Willia
+ ms Bayview Opera House. This community celebration features live performa
+ nces from Christopher Street & Vijana Chorale\, Urban Prodigy Entertainme
+ nt\, Feline Finesse Dance Company\, and Giulio Xavier Cetto (The Jazz Thu
+ g). Activities include free food in collaboration with Smoke Soul Kitchen
+ \, grocery distribution for 1\,000 families with the 
+END:VEVENT
+END:VCALENDAR

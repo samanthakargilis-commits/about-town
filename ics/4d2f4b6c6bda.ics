@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4d2f4b6c6bda@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:Sewing at Imaginate Saturdays
+LOCATION:Creativity Explored\, San Francisco
+URL:https://ma.to/event/sewing-at-imaginate-saturdays-12-dec-2026
+DESCRIPTION:Craft + Art\nhttps://ma.to/event/sewing-at-imaginate-saturdays
+ -12-dec-2026\n\nAn artist will be sewing during Imaginate Saturdays\, 12
+ –3 pm\, every Saturday in December at Creativity Explored. Visitors can
+  bring clothing or other pieces that need embellishing and have them work
+ ed on by neurodiverse artists. Ornaments made with CE artists' work are a
+ lso available. The sessions run alongside the Holiday Art Shop\, which ca
+ rries hundreds of new artworks and gifts designed by CE a
+END:VEVENT
+END:VCALENDAR

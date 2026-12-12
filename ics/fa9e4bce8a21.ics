@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fa9e4bce8a21@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261220T100000
+DTEND;TZID=America/Los_Angeles:20261220T120000
+SUMMARY:Sunday - December 20th
+LOCATION:Haus Coffee\, 3086 24th St\, San Francisco\, CA 94110\, USA\, San
+  Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/write-with-friends-discover-and-connect-through
+ -writing/events/317777867/
+DESCRIPTION:Comedy\nhttps://www.meetup.com/write-with-friends-discover-and
+ -connect-through-writing/events/317777867/\n\nWrite With Friends is a fun
+  new way to connect and meet people from around the Bay\, through writing
+ ! ​There will be a writing activity for the first portion of the event.
+  A fun prompt will be prepared ahead of time and revealed at the event. T
+ hen everyone writes for 30 minutes and afterwards\, we will break into sm
+ all groups of 2-3 and share what we wrote. ​Everyone is free to connect
+  and socialize
+END:VEVENT
+END:VCALENDAR

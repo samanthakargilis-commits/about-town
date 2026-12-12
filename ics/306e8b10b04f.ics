@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:306e8b10b04f@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T160000
+DTEND;TZID=America/Los_Angeles:20261212T173000
+SUMMARY:Writing Container: Self-guided\, quiet writing @ The Faight
+LOCATION:The Faight Collective\, 475 Haight St San Francisco\, San Francis
+ co
+URL:https://partiful.com/e/FKT59W5Pbwm3ibQEWsaO
+DESCRIPTION:Reading + Art\nhttps://partiful.com/e/FKT59W5Pbwm3ibQEWsaO\n\n
+ Join me for an hour or so of silent\, self-guided writing! Journal\, work
+  on your short story that you should submit\, novel with only an outline 
+ (until you come to feed the cat)! 🗓️ December 12th @ 4-5:30PM 💸 $
+ 10 (Pay at door\, cash or venmo)* 📍 The Faight Gallery · 475 Haight S
+ t ✨4-4:15PM check in and settle in ✨4:15-4:25PM I will be leading a q
+ uiet moment to transition into a ~writing space~ and sh
+END:VEVENT
+END:VCALENDAR

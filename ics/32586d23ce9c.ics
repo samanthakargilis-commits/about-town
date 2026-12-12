@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:32586d23ce9c@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T173000
+DTEND;TZID=America/Los_Angeles:20261212T193000
+SUMMARY:SERIES 707: EP. 1 Listening Session
+LOCATION:Everyday People\, San Francisco
+URL:https://ma.to/event/series-707-ep-1-listening-session-12-dec-2026
+DESCRIPTION:Theatre + Discourse\nhttps://ma.to/event/series-707-ep-1-liste
+ ning-session-12-dec-2026\n\nSERIES 707 is a listening session hosted by E
+ veryday People in which DJs and music aficionados play and discuss favori
+ te songs the 707 has produced through the decades. EP. 1 features J Espin
+ osa sharing selections from his crates\, with a Q&A hosted by @adjnamedfl
+ ow. The shop is open during the event for record shopping. Advance RSVP i
+ s required to join the list.
+END:VEVENT
+END:VCALENDAR

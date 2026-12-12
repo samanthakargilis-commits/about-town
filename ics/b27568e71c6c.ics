@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b27568e71c6c@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T133000
+DTEND;TZID=America/Los_Angeles:20261212T153000
+SUMMARY:The R&B Brunch: Sat 1:30 PM
+LOCATION:Crush’d Wine Bar + Kitchen\, Danville\, CA\, Danville
+URL:https://ma.to/event/the-rb-brunch-sat-130-pm-12-dec-2026
+DESCRIPTION:Danville\nhttps://ma.to/event/the-rb-brunch-sat-130-pm-12-dec-
+ 2026\n\nThe 1:30 PM seating of The R&B Brunch's final 2026 weekend at Cru
+ sh’d Wine Bar + Kitchen in Danville. The newly added Saturday date feat
+ ures DJ Heartbreak and Charlie. A $30 brunch buffet is required separatel
+ y upon arrival. Tickets are available.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f7b3c72318a6@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261217T183000
+DTEND;TZID=America/Los_Angeles:20261217T203000
+SUMMARY:Sketchies - Comic Drawing Nite
+LOCATION:Sin Miedo Gallery\, 2831 Mission St San Francisco\, San Francisco
+URL:https://partiful.com/e/cQ3MdsRUz1BVz2fElw2A
+DESCRIPTION:Comedy + Art · Thursday evening\nhttps://partiful.com/e/cQ3Md
+ sRUz1BVz2fElw2A\n\nCommunity comic drawing nite! Every third Thursday of 
+ the month! Come draw a one-page comic\, and we will scan and print them a
+ ll into a limited edition zine for each of the attendees to take home the
+  next time they return. Chill supportive environment for all skill levels
+  - whether you are a pro or you have never drawn a comic before - stop on
+  by and make some new friends! Please bring your own dr
+END:VEVENT
+END:VCALENDAR

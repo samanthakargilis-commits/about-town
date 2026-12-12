@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:95e37ae3ceea@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T140000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+SUMMARY:Mini Mill Class @ Ace
+LOCATION:Ace Makerspace\, 6050 Lowell St #214\, Oakland\, CA Oakland\, Oak
+ land
+URL:https://www.meetup.com/ace-makerspace/events/317274349/
+DESCRIPTION:Oakland\nhttps://www.meetup.com/ace-makerspace/events/31727434
+ 9/\n\nYOU MUST RSVP/PURCHASE TICKETS THROUGH THE ACE MAKERSPACE WEBSITE: 
+ [www.acemakerspace.org/calendar](https://www.acemakerspace.org/calendar/)
+  This class will cover the basics of using the small CNC milling machine 
+ at Ace. Each student will be given a part to fabricate\, and will learn m
+ ounting\, locating edges\, using a fly cutter\, drilling\, pocketing and 
+ chamfering. Participants can take their piece 
+END:VEVENT
+END:VCALENDAR

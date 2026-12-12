@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dd1bd15625be@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T193000
+DTEND;TZID=America/Los_Angeles:20261212T213000
+SUMMARY:A Very Scrumpy Holiday Carol
+LOCATION:The Marsh Berkeley\, Berkeley
+URL:https://ma.to/event/a-very-scrumpy-holiday-carol-12-dec-2026
+DESCRIPTION:⭐ Dolly Parton · Singing + Musical theatre · Berkeley\nhtt
+ ps://ma.to/event/a-very-scrumpy-holiday-carol-12-dec-2026\n\nA Very Scrum
+ py Holiday Carol is a wild\, musical Christmas Carol parody. It features 
+ King Scrump and his ghostly guests—ghosts of politicians past\, present
+ \, and future—and figures such as Dolly Parton\, James Brown\, and more
+ . A rotating cast of clowns\, entertainers\, and Marsh performers join th
+ e cabaret\, with live music from Randy Craig & Friends Band. Created by W
+ ayne Harris\, Joyful Raven\, and Step
+END:VEVENT
+END:VCALENDAR

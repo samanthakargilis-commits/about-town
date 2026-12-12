@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ca90b1687291@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:AICD Winter Festival & Market
+LOCATION:16th Street BART Plazas\, 2000 Mission Street\, San Francisco\, S
+ an Francisco
+URL:https://ma.to/event/aicd-winter-festival-craft-market-12-dec-2026-1
+DESCRIPTION:Fairs & festivals + Craft\nhttps://ma.to/event/aicd-winter-fes
+ tival-craft-market-12-dec-2026-1\n\nThe American Indian Cultural District
+  hosts its Winter Festival & Holiday Craft Market at the 16th Street BART
+  Plazas. The afternoon includes crafting\, tree decorating\, community re
+ sources\, local craft vendors\, Mr. & Mrs. Claus\, live music\, and famil
+ y-friendly\, culturally rooted programming. The program opens at 11:00 AM
+  with cultural sharing by American Indian Cultural Center Powwow Dancers.
+  Gues
+END:VEVENT
+END:VCALENDAR

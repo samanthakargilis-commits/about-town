@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ae11e998e889@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T180000
+SUMMARY:Melissa Scoppa Trunk Show
+LOCATION:No.3 Fine Jewelry\, 2354 Polk Street\, San Francisco\, California
+  94109\, San Francisco
+URL:https://ma.to/event/melissa-scoppa-trunk-show-12-dec-2026-1
+DESCRIPTION:New in your area\nhttps://ma.to/event/melissa-scoppa-trunk-sho
+ w-12-dec-2026-1\n\nJoin No.3 Fine Jewelry for a one-day-only trunk show f
+ eaturing designer Melissa Scoppa. Her jewelry is rooted in symbolism and 
+ handcrafted in the Bay Area. Meet the designer\, explore the collection\,
+  and try on new pieces. Advance appointments can be booked via the link i
+ n bio\; walk-ins are welcome as availability allows. Come add to your wis
+ hlist or pick up a gift for someone special.
+END:VEVENT
+END:VCALENDAR

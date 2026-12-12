@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6fe57da6c243@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20270101T010000
+SUMMARY:2027 SF New Year's Eve Party Under the Fireworks Cruise
+LOCATION:San Francisco Spirit\, Pier 3\, San Francisco\, CA 94111 San Fran
+ cisco\, San Francisco
+URL:https://www.eventbrite.com/e/2027-sf-new-years-eve-party-under-the-fir
+ eworks-cruise-tickets-1985351659257
+DESCRIPTION:Thursday evening\nhttps://www.eventbrite.com/e/2027-sf-new-yea
+ rs-eve-party-under-the-fireworks-cruise-tickets-1985351659257\n\nFind Low
+ er Prices & VIP Options to this Event on the eventbrite link below: https
+ ://nye-2027-sf.eventbrite.com
+END:VEVENT
+END:VCALENDAR

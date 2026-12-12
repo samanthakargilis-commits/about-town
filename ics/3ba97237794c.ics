@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3ba97237794c@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261211T193000
+DTEND;TZID=America/Los_Angeles:20261211T213000
+SUMMARY:American Bach: Handel's Messiah
+LOCATION:Grace Cathedral\, San Francisco
+URL:https://ma.to/event/handels-messiah-11-dec-2026
+DESCRIPTION:Singing + Concerts\nhttps://ma.to/event/handels-messiah-11-dec
+ -2026\n\nAmerican Bach presents Handel's Messiah at Grace Cathedral on Fr
+ iday\, December 11 at 7:30 PM. Jeffrey Thomas conducts the American Bach 
+ Soloists and American Bach Choir\, featuring soprano Hélène Brunet\, co
+ untertenor Aryeh Nussbaum Cohen\, tenor Steven Soph\, and bass-baritone C
+ hristian Pursell. Steven Soph will sing the opening arias\, “Comfort ye
+ ” and “Every valley.” Tickets can be reserved through 
+END:VEVENT
+END:VCALENDAR

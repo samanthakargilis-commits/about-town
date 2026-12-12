@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af2ee83943ca@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261218T180000
+DTEND;TZID=America/Los_Angeles:20261218T203000
+SUMMARY:SF Chai Hour
+LOCATION:Elaichi Co.\, 360 3rd St\, Ste 101 San Francisco\, San Francisco
+URL:https://partiful.com/e/LV276fkq7plpx6iWPbP1
+DESCRIPTION:Discourse\nhttps://partiful.com/e/LV276fkq7plpx6iWPbP1\n\nwe r
+ ealize starting a unicorn company (or lasting friendships) happens not ov
+ er one but many (many) cha(i) meet up’s\; so\, we are back! with anothe
+ r chai hour for founders\, tinkerers\, tech workers\, and investors. why 
+ chai? it is by far the most supreme form of caffeine one would argue. and
+  it’s loved by folks across the south asian diaspora. now is it cha or 
+ chai? please come and settle this debate
+END:VEVENT
+END:VCALENDAR

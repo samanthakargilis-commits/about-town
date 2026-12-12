@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d059799141de@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261211T000000
+DTEND;TZID=America/Los_Angeles:20261211T020000
+SUMMARY:The Beat Syndicate & Gvbe at LOFT
+LOCATION:LOFT BAR & BISTRO\, 90 S 2nd St\, Downtown SJ\, Palo Alto
+URL:https://ma.to/event/the-beat-syndicate-gvbe-at-loft-11-dec-2026
+DESCRIPTION:Palo Alto\nhttps://ma.to/event/the-beat-syndicate-gvbe-at-loft
+ -11-dec-2026\n\nThe Beat Syndicate and Gvbe share the Friday bill across 
+ two floors of music at LOFT BAR & BISTRO in Downtown San Jose\, part of t
+ he venue's A Journey Into Sound Under One Roof run. Early arrival is sugg
+ ested. The venue is 21+.
+END:VEVENT
+END:VCALENDAR

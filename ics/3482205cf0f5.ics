@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3482205cf0f5@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20270123T193000
+DTEND;TZID=America/Los_Angeles:20270123T233000
+SUMMARY:Winter Jazz Soirée & Fundraiser
+LOCATION:Verdi Club\, 2424 Mariposa St San Francisco\, San Francisco
+URL:https://partiful.com/e/jxhuAalJDYEL9QWC1MX1
+DESCRIPTION:New in your area\nhttps://partiful.com/e/jxhuAalJDYEL9QWC1MX1\
+ n\n**NEW DATE IS SAT\, JAN 23\, 2027. IF YOU ALREADY BOUGHT A TICKET\, YO
+ U WILL BE AUTO-REFUNDED AND WILL NEED TO REPURCHASE A TICKET HERE.** In c
+ ommunity\, for community. Kick off the new year with a spectacular evenin
+ g of live jazz\, dancing\, dessert\, drinks\, and friendship. 100% of net
+  proceeds from the event will go to St. Anthony’s Foundation\, a nonpro
+ fit based in the Tenderloin providing essential s
+END:VEVENT
+END:VCALENDAR

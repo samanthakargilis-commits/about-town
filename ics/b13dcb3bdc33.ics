@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b13dcb3bdc33@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261217T180000
+DTEND;TZID=America/Los_Angeles:20261217T200000
+SUMMARY:Youth Film & Media Showcase
+LOCATION:Roxie Theater\, 3117 16th St San Francisco\, San Francisco
+URL:https://partiful.com/e/g8zCaWim4Tyo771IKBCf
+DESCRIPTION:Theatre · Thursday evening\nhttps://partiful.com/e/g8zCaWim4T
+ yo771IKBCf\n\nBAYCAT presents its Fall 2026 Film & Media Showcase on Thur
+ sday\, December 17\, from 6:00 to 7:30 PM at the Roxie Theater in the Mis
+ sion. Young filmmakers ages 11 to 18 will premiere the short films they m
+ ade this summer and fall. Expect youth film premieres and a look at the c
+ reative process behind them\, including work from the Black (Space) Resid
+ ency. Admission is free with an RSVP through the lin
+END:VEVENT
+END:VCALENDAR

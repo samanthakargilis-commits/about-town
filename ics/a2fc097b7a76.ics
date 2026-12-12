@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a2fc097b7a76@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261220T100000
+DTEND;TZID=America/Los_Angeles:20261220T120000
+SUMMARY:Sunday Coffee & Crafting
+LOCATION:Sana'a Cafe\, 4770 Telegraph Ave\,\, Oakland\, CA Oakland\, Oakla
+ nd
+URL:https://www.meetup.com/east-bay-fiber-arts/events/317552579/
+DESCRIPTION:Craft + Gay / queer · Oakland\nhttps://www.meetup.com/east-ba
+ y-fiber-arts/events/317552579/\n\nCome join us for our bi-weekly Coffee &
+  Crafting for some cafe fare and social crafting time! As always\, all fi
+ ber crafters are welcome to join. \\*\\*About the Location\\*\\* Sana'a C
+ afe is a spacious coffee shop located in Temescal in Oakland\, and offers
+  Yemeni style coffees and pastries. \\*\\*How to Get There\\*\\* BART: 11
+  minute walk (0.5 mile) from MacArthur station Bus: 1 block from stops fo
+ r 6 an
+END:VEVENT
+END:VCALENDAR

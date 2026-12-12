@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d51db0bf51e3@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T090000
+DTEND;TZID=America/Los_Angeles:20261212T120000
+SUMMARY:Tree Planting & Meditation
+LOCATION:Divisadero Street\, San Francisco
+URL:https://ma.to/event/tree-planting-meditation-12-dec-2026
+DESCRIPTION:Meditation + Art\nhttps://ma.to/event/tree-planting-meditation
+ -12-dec-2026\n\nOn Saturday\, December 12\, a volunteer tree planting on 
+ Divisadero Street runs from 9:00 AM to 12:00 PM\, with a short 7–10 min
+ ute iteration of the Etymology of a Crack meditation during the event. Th
+ e planting is the last of 2026 and is part of the artist's civic residenc
+ y with SFAC Galleries and SF Environment. Those interested in volunteerin
+ g or joining the shortened meditation can request the si
+END:VEVENT
+END:VCALENDAR

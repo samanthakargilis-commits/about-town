@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d4257bd19a9c@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:Brunch with Santa at Pinstripes
+LOCATION:Pinstripes\, 36 Hillsdale Mall\, San Mateo\, San Mateo
+URL:https://ma.to/event/brunch-with-santa-at-pinstripes-12-dec-2026
+DESCRIPTION:San Mateo\nhttps://ma.to/event/brunch-with-santa-at-pinstripes
+ -12-dec-2026\n\nBrunch with Santa at Pinstripes in San Mateo runs 10am to
+  3pm\, with Santa visiting from 10am to 2pm. The bottomless buffet includ
+ es waffles\, omelets\, pin-hole donuts\, a carving station and a chocolat
+ e fountain for dipping. Santa sits by the couch and also roams the tables
+  for quick chats and photos\, and photos are free with your own phone or 
+ camera. A table booked well before 2pm leaves time with 
+END:VEVENT
+END:VCALENDAR

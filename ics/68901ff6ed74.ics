@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:68901ff6ed74@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261219T180000
+DTEND;TZID=America/Los_Angeles:20261219T200000
+SUMMARY:San Francisco Lesbian\, Bi\, Trans & Queer+ Speed Dating
+LOCATION:Jolene’s Bar and Restaurant\, 2700 16th Street\, San Francisco\
+ , CA 94103 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/san-francisco-lesbian-bi-trans-queer-spee
+ d-dating-tickets-2004726731620
+DESCRIPTION:Gay / queer + Discourse\nhttps://www.eventbrite.com/e/san-fran
+ cisco-lesbian-bi-trans-queer-speed-dating-tickets-2004726731620\n\n**Meet
+  Intentional BIPOC LBTQ+ Singles. Create Real Connections.** Swiping can 
+ feel endless. Bars can be hit or miss. Little Gay Book creates a curated 
+ space designed specifically for LBTQ+ singles\, where every conversation 
+ has the potential to lead to a new connection. Whether you are newly sing
+ le\, newly out\, returning to dating\, or simply ready to try something n
+ ew\, this event offers a fun\, low-
+END:VEVENT
+END:VCALENDAR

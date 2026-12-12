@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c846115853a3@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20270126T190000
+DTEND;TZID=America/Los_Angeles:20270126T200000
+SUMMARY:This Is Now With Angie Coiro: Gil Durán and Paulina Borsook
+LOCATION:Kepler's Books\, 1010 El Camino Real Menlo Park\, CA\, 94025\, Me
+ nlo Park
+URL:https://www.keplers.org/upcoming-events-internal/duran-borsook
+DESCRIPTION:Reading + Theatre · Menlo Park\nhttps://www.keplers.org/upcom
+ ing-events-internal/duran-borsook\n\nKepler’s is bringing Paulina Borso
+ ok to our stage along with Nerd Reich author and podcaster Gil Durán—a
+  long-time champion of her work—in conversation with moderator Angie Co
+ iro. Take a step back with these two battle-worn Silicon Valley veterans.
+END:VEVENT
+END:VCALENDAR

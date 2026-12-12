@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a9fb7bc8553b@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261213T200000
+DTEND;TZID=America/Los_Angeles:20261213T230000
+SUMMARY:Matt Hansen | Live @ Great American Music Hall\, San Francisco
+LOCATION:Great American Music Hall\, San Francisco\, San Francisco
+URL:https://partiful.com/e/xdiKEoufV5J5qcPWP1LV
+DESCRIPTION:New in your area\nhttps://partiful.com/e/xdiKEoufV5J5qcPWP1LV\
+ n\nMatt Hansen live at Great American Music Hall in San Francisco on Sund
+ ay\, December 13. 🎟️ Tickets required: RSVPing here doesn't get you 
+ in. Buy tickets from See Tickets to go. 🎶 Folk · Pop 🎤 470-capacit
+ y room
+END:VEVENT
+END:VCALENDAR

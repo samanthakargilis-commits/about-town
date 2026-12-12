@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0bc136cfeb0f@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261211T210000
+DTEND;TZID=America/Los_Angeles:20261211T230000
+SUMMARY:Snakepit Live: Viperactive
+LOCATION:1015 Folsom\, San Francisco
+URL:https://ma.to/event/snakepit-live-with-viperactive-2026-12-11-1
+DESCRIPTION:Gay / queer\nhttps://ma.to/event/snakepit-live-with-viperactiv
+ e-2026-12-11-1\n\nMACH8 INDUSTRIES and DJ DIALS present Snakepit Live wit
+ h Viperactive at 1015 Folsom on December 11\, 2026. This headline show fe
+ atures a 360-degree set with support sets by APAKI\, DVAN\, and SUANNI. A
+  Klub Room takeover will feature VICEVERSA b2b 3THANN\, POHINYO b2b XHURR
+ O\, and PALMTREEPAT b2b DEDNOTE. Viperactive is a Los Angeles-based produ
+ cer known for new-age trap and modern bass. Tickets are av
+END:VEVENT
+END:VCALENDAR

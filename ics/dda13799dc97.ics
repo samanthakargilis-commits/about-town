@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dda13799dc97@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261226T123000
+DTEND;TZID=America/Los_Angeles:20261226T143000
+SUMMARY:The Thing
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+URL:https://ticketing.uswest.veezi.com/purchase/20518?siteToken=d2atbcege5
+ knqsavntt91g1250
+DESCRIPTION:New in your area\nhttps://ticketing.uswest.veezi.com/purchase/
+ 20518?siteToken=d2atbcege5knqsavntt91g1250\n\nAlso at 7:30 PM. Rated R. T
+ he Thing 1982 Directed by John Carpenter MAN IS THE WARMEST PLACE TO HIDE
+ . In remote Antarctica\, a group of American research scientists are dist
+ urbed at their base camp by a helicopter shooting at a sled dog. When the
+ y take in the dog\, it brutally attacks both human beings and canines in 
+ the camp and they discover that the beast can assume the shape of its vic
+ tims. A re
+END:VEVENT
+END:VCALENDAR

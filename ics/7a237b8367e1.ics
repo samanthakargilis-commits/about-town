@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7a237b8367e1@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20270101T090000
+DTEND;TZID=America/Los_Angeles:20270101T110000
+SUMMARY:Turkish Mosaic Lamp Workshop in San Jose
+LOCATION:21 Edwards Ave\, 21 Edwards Avenue\, San Jose\, CA 95110 San Jose
+ \, San Jose
+URL:https://www.eventbrite.com/e/turkish-mosaic-lamp-workshop-in-san-jose-
+ tickets-2004188754516
+DESCRIPTION:San Jose\nhttps://www.eventbrite.com/e/turkish-mosaic-lamp-wor
+ kshop-in-san-jose-tickets-2004188754516\n\nMake a Turkish mosaic lamp in 
+ San Jose using colorful glass tiles and beads. Materials and step-by-step
+  instruction are included.
+END:VEVENT
+END:VCALENDAR

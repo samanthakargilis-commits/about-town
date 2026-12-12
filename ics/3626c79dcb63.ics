@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3626c79dcb63@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261213T120000
+DTEND;TZID=America/Los_Angeles:20261213T180000
+SUMMARY:Holiday Market & Fundraiser for Bay Resistance
+LOCATION:Spats\, 1974 Shattuck Ave Berkeley\, Berkeley
+URL:https://partiful.com/e/YnyWV0H4BS6Ny8SOGVOQ
+DESCRIPTION:Fairs & festivals + Craft · Berkeley\nhttps://partiful.com/e/
+ YnyWV0H4BS6Ny8SOGVOQ\n\nJoin us for a very special holiday market and fun
+ draiser at Spats in Berkeley! We’re raising money for Bay Resistance 
+ – a powerful network of community organizations\, unions and neighborho
+ od groups organizing to defend our communities and defeat fascism in the 
+ Bay Area. Our vendor lineup is full of talented local makers and vintage 
+ collectors & each and every one of the raffle prizes are totally s
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:230039080154@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+SUMMARY:Plock x Club2k Popup Event
+LOCATION:Plock\, 3101 Fillmore St San Francisco\, San Francisco
+URL:https://partiful.com/e/QxEfPEnVjFZTOdaYbKlB
+DESCRIPTION:New in your area\nhttps://partiful.com/e/QxEfPEnVjFZTOdaYbKlB\
+ n\nClub2k Vintage is popping up at Plock for a day of vintage shopping\, 
+ sweet treats & good vibes! Come shop a curated collection of vintage and 
+ early 2000s pieces\, including silk dresses\, fairy tops\, leather jacket
+ s\, designer finds & more. 🎀 GIVEAWAY: We’re giving away a vintage J
+ uicy Couture bag AND a $50 PLOCK gift card to one lucky winner! Stay tune
+ d for entry details. 📅 Saturday\, December 12 ⏰ 1
+END:VEVENT
+END:VCALENDAR

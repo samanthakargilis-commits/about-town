@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9ed3211818bc@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261211T000000
+DTEND;TZID=America/Los_Angeles:20261211T020000
+SUMMARY:Rent at San Francisco Playhouse
+LOCATION:San Francisco Playhouse\, San Francisco
+URL:https://ma.to/event/rent-san-francisco-playhouse-2026-12-11
+DESCRIPTION:Theatre + Musical theatre\nhttps://ma.to/event/rent-san-franci
+ sco-playhouse-2026-12-11\n\nJonathan Larson's musical Rent features book\
+ , music\, and lyrics by Jonathan Larson. The production runs at San Franc
+ isco Playhouse from December 11\, 2026\, through February 6\, 2027. The p
+ roduction features scenic design by Heather Kenyon. Announced understudie
+ s include Johan Raymundo Casal\, Audrey Degon\, Nico Jaochico\, Benjamin 
+ Ladell\, Rhea Lin\, Vanessa Mendy\, Jepoy Ramos\, and Evelyn Rumsby. Tick
+ et
+END:VEVENT
+END:VCALENDAR

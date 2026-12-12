@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00f4e05523cc@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261211T200000
+DTEND;TZID=America/Los_Angeles:20261211T220000
+SUMMARY:San Francisco Playhouse’s “Rent”
+LOCATION:San Francisco Playhouse\, 450 Post St.\, San Francisco\, CA\, San
+  Francisco
+URL:https://sf.funcheap.com/5-tix-san-francisco-playhouses-rent-dec-11feb-
+ 6/
+DESCRIPTION:Musical theatre + Theatre\nhttps://sf.funcheap.com/5-tix-san-f
+ rancisco-playhouses-rent-dec-11feb-6/\n\n“Seasons of Love\,” “La Vi
+ e Bohème\,” and the rest of the score that changed Broadway\, live on 
+ stage just off Union Square. San Francisco Playhouse presents RENT\, Jona
+ than Larson’s landmark musical. It follows a group of young artists in 
+ New York’s East Village as they ...
+END:VEVENT
+END:VCALENDAR

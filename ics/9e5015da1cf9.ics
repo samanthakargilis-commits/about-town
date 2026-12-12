@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9e5015da1cf9@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261219T210000
+DTEND;TZID=America/Los_Angeles:20261220T020000
+SUMMARY:WTTD.001
+LOCATION:Club Waziema\, 543 Divisadero St San Francisco\, San Francisco
+URL:https://partiful.com/e/ypdVp0nprwL5rVPUbMaY
+DESCRIPTION:New in your area\nhttps://partiful.com/e/ypdVp0nprwL5rVPUbMaY\
+ n\nWTTD Radio Presents: WTTD #001 Saturday\, December 19\, 2026 9 PM–2 
+ AM 21+ Club Waziema 543 Divisadero St San Francisco\, CA A night of dance
+  music spanning house\, Miami bass\, jungle\, UKG\, and techno. Yumo b2b 
+ Halo 9–10 Cube Clutch 10–11 Lemontek 11–12 Slwspeed 12–1 Leftpock
+ et 1–2 Poster by @yerrrmy IG: @wttdradio
+END:VEVENT
+END:VCALENDAR

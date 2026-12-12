@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e6ac32ea842c@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261218T180000
+DTEND;TZID=America/Los_Angeles:20261218T230000
+SUMMARY:Country Winter Formal w/ Line Dancing Lisa & DJ Shivers
+LOCATION:Peninsula Italian American Social Club\, 100 North B Street\, San
+  Mateo\, CA 94401 San Mateo\, San Mateo
+URL:https://www.eventbrite.com/e/country-winter-formal-w-line-dancing-lisa
+ -dj-shivers-tickets-2003723912160
+DESCRIPTION:San Mateo\nhttps://www.eventbrite.com/e/country-winter-formal-
+ w-line-dancing-lisa-dj-shivers-tickets-2003723912160\n\nGrab your boots &
+  join us for this Special Winter Formal w/ fun beginner friendly line dan
+ cing in a Magical Holiday Atmosphere.
+END:VEVENT
+END:VCALENDAR

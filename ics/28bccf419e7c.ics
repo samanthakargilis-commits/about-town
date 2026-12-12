@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:28bccf419e7c@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Haunted Mansion Holiday® Talk
+LOCATION:The Walt Disney Family Museum\, San Francisco
+URL:https://ma.to/event/haunted-mansion-holidayr-talk-12-dec-2026
+DESCRIPTION:Weird & unusual + Discourse\nhttps://ma.to/event/haunted-mansi
+ on-holidayr-talk-12-dec-2026\n\nDisney Live Entertainment’s Lindsey Bry
+ ant and Tim Wollweber share how the Haunted Mansion Holiday® overlay at 
+ Disneyland® Park came to be and what has kept its magic alive for more t
+ han 25 years. The program takes place at The Walt Disney Family Museum in
+  the Presidio of San Francisco.
+END:VEVENT
+END:VCALENDAR

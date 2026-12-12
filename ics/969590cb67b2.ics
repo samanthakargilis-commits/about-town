@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:969590cb67b2@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Speed Dating @ Spark Social San Jose
+LOCATION:SPARK Social San José\, 140 South Montgomery Street\, San Jose\,
+  CA 95110 San Jose\, San Jose
+URL:https://www.eventbrite.com/e/speed-dating-spark-social-san-jose-ticket
+ s-2005497412748
+DESCRIPTION:San Jose\nhttps://www.eventbrite.com/e/speed-dating-spark-soci
+ al-san-jose-tickets-2005497412748\n\nTired of swiping? Meet local singles
+  IRL at Love on Tap. Flirty convos\, good vibes\, real sparks. Let’s ma
+ ke dating fun again!
+END:VEVENT
+END:VCALENDAR

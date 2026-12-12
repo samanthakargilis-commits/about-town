@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:02accf441d76@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261215T180000
+DTEND;TZID=America/Los_Angeles:20261215T200000
+SUMMARY:Mahjong Salon at St. Joseph's Art Society
+LOCATION:St. Joseph's Arts Society\, 1401 Howard Street\,\, San Francisco\
+ , CA San Francisco\, San Francisco
+URL:https://www.meetup.com/bamahjong/events/317758846/
+DESCRIPTION:Art + Discourse\nhttps://www.meetup.com/bamahjong/events/31775
+ 8846/\n\nCome and play at the most fabulous venue in SF. Our montly Mahjo
+ ng Salon is this Tuesday\, December 15. We will have open play for Chines
+ e and American style for all levels. Also\, beginning instruction in Chin
+ ese play. Cocktails and mocktails available for purchase as well as brisk
+ et baos and grass jelly for the hungry players\, plus some other holiday 
+ surprises. Bring your friends or make new ones.
+END:VEVENT
+END:VCALENDAR

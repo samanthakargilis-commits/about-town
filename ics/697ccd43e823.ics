@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:697ccd43e823@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261224T151500
+DTEND;TZID=America/Los_Angeles:20261224T171500
+SUMMARY:Winter's Song – Finale\, SF: Christmas Eve Lessons & Carols at G
+ race Cathedral
+LOCATION:Grace Cathedral\, 1100 California St\, San Francisco\, CA 94108\,
+  USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/townflame/events/317494238/
+DESCRIPTION:Singing + Concerts\nhttps://www.meetup.com/townflame/events/31
+ 7494238/\n\n**Winter's Song – Finale\, SF: Christmas Eve Lessons & Caro
+ ls at Grace Cathedral** Thu\, Dec 24 · Meet 3:15pm at the World Tree of 
+ Hope · Service 4:00pm · Free **All November**\, TownFlame volunteers sa
+ t together in Grace Cathedral folding paper cranes and stars for the Worl
+ d Tree of Hope. Fold by fold\, many hands\, many conversations. This Chri
+ stmas Eve we go back to see it\, glowing as the cathedral'
+END:VEVENT
+END:VCALENDAR

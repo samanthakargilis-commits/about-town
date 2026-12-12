@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5c2127ab0ed0@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261213T113000
+DTEND;TZID=America/Los_Angeles:20261213T133000
+SUMMARY:lunch x mahjong\, dragonmahjongclub + DIME MSG
+LOCATION:2000 Milvia St\, 2000 Milvia St Berkeley\, Berkeley
+URL:https://partiful.com/e/0gO1CfsjHLtQ75FfyDjv
+DESCRIPTION:Theatre + Discourse · Berkeley\nhttps://partiful.com/e/0gO1Cf
+ sjHLtQ75FfyDjv\n\nRoom 198 Mahjong Lunch 004 We’re back for our fourth 
+ Mahjong Lunch at Sobo Ramen Berkeley. This time\, our special guest is Je
+ nn Ko\, founder of DIME\, who recently brought her MSG seasoning to Shark
+  Tank. We’re teaming up with Jenn on our wings for lunch. Try them in D
+ IME OG\, Korean Chili\, or Scallion Ranch. After lunch\, come next door t
+ o Room 198 and play a hand with Jenn or Ken\, co-owner of Sobo. 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:466ebe9e6ef8@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T170000
+DTEND;TZID=America/Los_Angeles:20261212T190000
+SUMMARY:2nd Annual Winter Wealth Gala
+LOCATION:Private Luxury Rooftop\, Oakland\, CA\, Oakland
+URL:https://ma.to/event/2nd-annual-winter-wealth-gala-2026-12-12
+DESCRIPTION:Discourse · Oakland\nhttps://ma.to/event/2nd-annual-winter-we
+ alth-gala-2026-12-12\n\nThe 2nd Annual Winter Wealth Gala is an All Black
+  Affair held on a private luxury rooftop in Oakland. The evening brings t
+ ogether 75+ entrepreneurs\, visionaries and professionals for connection 
+ and inspiration. The experience includes a panel with speakers: @dmi_ente
+ rprises (Wealth Strategist)\, @brianacarlice (VP Social Strategy\, EMPIRE
+ )\, @aspenjanaee (CEO Revitalyfe Wellness)\, @patpaul.egs (Celeb
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d624fac2d40d@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T203000
+DTEND;TZID=America/Los_Angeles:20261212T223000
+SUMMARY:🎅 Santa by the Shore 🌊
+LOCATION:781 Beach St\, 781 Beach St San Francisco\, San Francisco
+URL:https://partiful.com/e/6fMgxj1H3fN9DtzDWePI
+DESCRIPTION:New in your area\nhttps://partiful.com/e/6fMgxj1H3fN9DtzDWePI\
+ n\n🎅 Santa by the Shore 🌊 Grab a brew\, catch the view. We're takin
+ g over the top floor of Krea on the waterfront for a night of DJ sets\, a
+  bar\, and Bay lights glittering below. Ugly sweaters encouraged\, Santa 
+ hats strongly encouraged\, good vibes mandatory. What's on tap: 🍸 Chri
+ stmas-themed open bar 🎅 Santa on site for photos 🍦 Mr. Nova's ice c
+ ream cart with Mitchell's\, 10pm to midnight (mint chip\, co
+END:VEVENT
+END:VCALENDAR

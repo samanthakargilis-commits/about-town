@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5a3de936f468@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T200000
+DTEND;TZID=America/Los_Angeles:20261212T230000
+SUMMARY:JD McPherson | Live @ Felton Music Hall\, Felton
+LOCATION:Felton Music Hall\, Felton\, Felton
+URL:https://partiful.com/e/HxSDmxWBn0LWHKgZ2NDh
+DESCRIPTION:Felton\nhttps://partiful.com/e/HxSDmxWBn0LWHKgZ2NDh\n\nJD McPh
+ erson live at Felton Music Hall in Felton on Saturday\, December 12. With
+  special guests Melissa Carper. 🎟️ Tickets required: RSVPing here do
+ esn't get you in. Buy tickets from Prekindle to go. 🎶 Blues · Blues-r
+ ock · Funk 🎤 400-capacity room
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:88f907d40530@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20270106T093000
+DTEND;TZID=America/Los_Angeles:20270106T163000
+SUMMARY:SF Zoo Free Admission Day
+LOCATION:San Francisco Zoo\, Sloat Blvd. and The Great Highway\, San Franc
+ isco\, CA 94132\, San Francisco
+URL:https://sf.funcheap.com/sf-zoo-free-admission-day-january-2027/
+DESCRIPTION:Animals\nhttps://sf.funcheap.com/sf-zoo-free-admission-day-jan
+ uary-2027/\n\nThe San Francisco Zoo\, Northern California’s largest zoo
+ logical park and conservation center\, periodically offers free admission
+  for San Francisco residents. When is the next free zoo day for SF reside
+ nts? Next verified free days: January 6\, 2027 February 3\, 2027 March 3\
+ , 2o27 The free days ...
+END:VEVENT
+END:VCALENDAR

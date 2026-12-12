@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c60140201ca2@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T150000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:Hindsight is 20/20 Reception
+LOCATION:Manna Gallery\, 473 25th St\, Oakland\, Oakland
+URL:https://ma.to/event/hindsight-is-2020-reception-12-dec-2026
+DESCRIPTION:Art · Oakland\nhttps://ma.to/event/hindsight-is-2020-receptio
+ n-12-dec-2026\n\nThe closing reception for Hindsight is 20/20\, Manna Gal
+ lery's end-of-the-year group show\, runs Dec 12\, 3–5 pm. Pam Jue and f
+ ellow artists @sandrawongorloff\, @ginagaiser\, @artpacker1 and @alexande
+ r.yoshikawa are present. Other galleries on 25th Street are nearby.
+END:VEVENT
+END:VCALENDAR

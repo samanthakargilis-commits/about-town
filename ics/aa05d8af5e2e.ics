@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aa05d8af5e2e@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261219T170000
+DTEND;TZID=America/Los_Angeles:20261219T190000
+SUMMARY:TLTAxBEBES: viet bbq pop-up
+LOCATION:Ordinaire\, 3354 Grand Ave Oakland\, Oakland
+URL:https://partiful.com/e/0MoZLS4ATIndVC53r23t
+DESCRIPTION:Oakland\nhttps://partiful.com/e/0MoZLS4ATIndVC53r23t\n\nIt's a
+ lmost the end of the year and it's time to celebrate! @bebesoakland and @
+ tum.lum.tum.la are coming together to create a night of Vietnamese BBQ an
+ d snacks at Ordinaire\, where there will be plenty of delicious wine to p
+ air with. First come first serve 5pm - sold out
+END:VEVENT
+END:VCALENDAR

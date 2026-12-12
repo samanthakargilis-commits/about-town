@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2b73c5792ef7@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T170000
+SUMMARY:Help Decorate SF’s “Summer of Love” 2027 Rose Parade Float w
+ / 100\,000 Flowers
+LOCATION:Winter Walk\, Maiden Lane at Grant Street\, San Francisco\, San F
+ rancisco
+URL:https://sf.funcheap.com/help-decorate-sfs-summer-of-love-2027-rose-par
+ ade-float-w-100000-flowers-dec-18-19/
+DESCRIPTION:Fairs & festivals + Weird & unusual · A yearly tradition\nhtt
+ ps://sf.funcheap.com/help-decorate-sfs-summer-of-love-2027-rose-parade-fl
+ oat-w-100000-flowers-dec-18-19/\n\nGet into the spirit of the Summer of L
+ ove and help decorate San Francisco’s 2027 Rose Parade® float! San Fra
+ ncisco is kicking off the 60th anniversary of the Summer of Love with a s
+ pectacular floral tribute celebrating the cultural movement that helped s
+ hape the city’s ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:67e8e6ce7c92@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T203000
+SUMMARY:Été Book Launch: Claire Guarry
+LOCATION:Black Bird Bookstore + Cafe\, San Francisco
+URL:https://ma.to/event/ete-book-launch-claire-guarry-12-dec-2026
+DESCRIPTION:Reading\nhttps://ma.to/event/ete-book-launch-claire-guarry-12-
+ dec-2026\n\nLocal photographer Claire Guarry (@claireguarry) launches and
+  signs her first photo book\, Été\, which turns the everyday into a lum
+ inous and carefully composed visual experience. The launch and signing ru
+ n 7-8:30pm at Black Bird Bookstore + Cafe\, following the afternoon jazz 
+ set.
+END:VEVENT
+END:VCALENDAR

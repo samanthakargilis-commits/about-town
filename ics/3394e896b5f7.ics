@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3394e896b5f7@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T170000
+SUMMARY:“Tulipland” Holiday Market: Vintage & Handmade Items from 50+ 
+ Vendors (Berkeley)
+LOCATION:Tulipland\, 2362 Bancroft Way\, Berkeley\, CA 94704\, Berkeley
+URL:https://sf.funcheap.com/tulipland-holiday-market-vintage-handmade-item
+ s-50-vendors-berkeley/
+DESCRIPTION:Fairs & festivals · Berkeley\nhttps://sf.funcheap.com/tulipla
+ nd-holiday-market-vintage-handmade-items-50-vendors-berkeley/\n\nTuliplan
+ d hosts a free holiday market in Berkeley with more than 50 vendors offer
+ ing curated vintage clothing\, handmade trinkets\, jewelry\, and other gi
+ ft items. Original Event Description: happy holidays from tulipland ✩ +
+  ̊🦌 do some gift shopping at our next market from over 50 unique vend
+ ors 💝 🗓️ ...
+END:VEVENT
+END:VCALENDAR

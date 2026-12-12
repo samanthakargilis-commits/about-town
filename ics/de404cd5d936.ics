@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:de404cd5d936@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T083000
+DTEND;TZID=America/Los_Angeles:20261212T110000
+SUMMARY:SantaCon: Run Before You Crawl
+LOCATION:Sports Basement - Presidio\, 610 Old Mason St San Francisco\, San
+  Francisco
+URL:https://partiful.com/e/yAxg1NctdxYo9cGsEoqJ
+DESCRIPTION:New in your area\nhttps://partiful.com/e/yAxg1NctdxYo9cGsEoqJ\
+ n\nHaven't you always dreamed your favorite store would be a stop on the 
+ SantaCon Crawl list? Well\, now it is. Join us at Sports Basement Presidi
+ o for a group run (or walk!) with Cooldown run club\, followed by bagels\
+ , coffee\, music\, drinks\, shoe demos\, and giveaways provided by Altra-
+ -all before the SantaCon festivities even begin! Best part? Everyone who 
+ attends will get a 20% off coupon! And don't 
+END:VEVENT
+END:VCALENDAR

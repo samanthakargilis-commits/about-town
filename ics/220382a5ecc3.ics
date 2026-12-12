@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:220382a5ecc3@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261215T200000
+DTEND;TZID=America/Los_Angeles:20261215T230000
+SUMMARY:Syd | Live @ Castro Theatre\, San Francisco
+LOCATION:Castro Theatre\, San Francisco\, San Francisco
+URL:https://partiful.com/e/9lHtB7xLNtBrMFYuvJU6
+DESCRIPTION:Gay / queer + Theatre\nhttps://partiful.com/e/9lHtB7xLNtBrMFYu
+ vJU6\n\nSyd live at Castro Theatre in San Francisco on Tuesday\, December
+  15. With special guests Jaymin. 🎟️ Tickets required: RSVPing here d
+ oesn't get you in. Buy tickets from Ticketmaster to go. 🎶 R&B 🏟️ 
+ 1\,400-capacity venue
+END:VEVENT
+END:VCALENDAR

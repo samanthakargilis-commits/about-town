@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b331a06d9b4f@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T133000
+DTEND;TZID=America/Los_Angeles:20261212T153000
+SUMMARY:Lost in the Golden City
+LOCATION:Strand Theater\, 1127 Market Street\, San Francisco\, San Francis
+ co
+URL:https://ma.to/event/lost-in-the-golden-city-12-dec-2026
+DESCRIPTION:Theatre\nhttps://ma.to/event/lost-in-the-golden-city-12-dec-20
+ 26\n\nAn original piece of theater written and performed by students of D
+ owntown High School's Acting for Critical Transformations Project\, prese
+ nted by the American Conservatory Theater (A.C.T.) and Downtown High Scho
+ ol. This performance starts at 1:30 pm on Saturday\, December 12 at the S
+ trand Theater\, 1127 Market Street in San Francisco. Performances on Frid
+ ay\, December 11 are at 10:30 am and 1:30 pm.
+END:VEVENT
+END:VCALENDAR

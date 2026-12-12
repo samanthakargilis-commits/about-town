@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4feb2d62fdcc@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261214T170000
+DTEND;TZID=America/Los_Angeles:20261214T180000
+SUMMARY:Qigong in the EESystem - Led By: Lorrie Berg
+LOCATION:The Mind Heart Center\, San Francisco\, 1690 Union Street\, San F
+ rancisco\, CA 94123 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/qigong-in-the-eesystem-led-by-lorrie-berg
+ -tickets-1995010381756
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/qigong-in-the-e
+ esystem-led-by-lorrie-berg-tickets-1995010381756\n\nOne of the most effec
+ tive ways to strengthen your body\, calm your mind and soften your heart 
+ is through qigong practice.
+END:VEVENT
+END:VCALENDAR

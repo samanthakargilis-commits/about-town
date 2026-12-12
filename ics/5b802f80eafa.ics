@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5b802f80eafa@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+SUMMARY:open studio sale at the dojo
+LOCATION:the dojo pottery studio\, 988 Oak St San Francisco\, San Francisc
+ o
+URL:https://partiful.com/e/GlBCBxOVe53Y5J9nPdO8
+DESCRIPTION:Craft\nhttps://partiful.com/e/GlBCBxOVe53Y5J9nPdO8\n\n@frankce
+ ramics\, @mudmouthceramics\, and @gloweeing is hosting their very first o
+ pen studio sale! admission is free\, and hot cocoa will be provided 🍅 
+ sale menu: ceramics (including snack plates\, cups\, fauna sculptures and
+  exclusive ornaments) riso prints\, photocards\, and a mini riso activity
+ !
+END:VEVENT
+END:VCALENDAR

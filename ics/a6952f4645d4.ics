@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a6952f4645d4@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261211T220000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:DEC 11 | FRI | HABIBI HOLIDAYS | SEASON KICKOFF PARTY | BAY AREA
+LOCATION:Opal nightlcub\, 251 castro st.\, Mountain View\, CA 94105 Mounta
+ in View\, Mountain View
+URL:https://www.eventbrite.com/e/dec-11-fri-habibi-holidays-season-kickoff
+ -party-bay-area-tickets-2004550143440
+DESCRIPTION:Theatre + Weird & unusual · Mountain View\nhttps://www.eventb
+ rite.com/e/dec-11-fri-habibi-holidays-season-kickoff-party-bay-area-ticke
+ ts-2004550143440\n\nArabic and Edm global music\, belly dance\, cocktails
+  and immersive club production.
+END:VEVENT
+END:VCALENDAR

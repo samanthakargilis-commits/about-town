@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:66c511a53d77@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261220T130000
+DTEND;TZID=America/Los_Angeles:20261220T163000
+SUMMARY:Human Battery & Seasonal Living Salon: How to Live Well in Winter
+LOCATION:550 Laguna St\, 550 Laguna St\, San Francisco\, CA 94102\, USA\, 
+ San Francisco
+URL:https://luma.com/the-wr0f
+DESCRIPTION:Discourse\nhttps://luma.com/the-wr0f\n\nAncient Chinese believ
+ e that how we nourish ourselves during winter lays the foundation for our
+  health in the year ahead. As we approach the longest night of the year\,
+  let’s explore longevity through the lens of Yin and Yang. Part I 🌿 
+ 1:00–2:30 PM | Recharge Your Battery at 冬季养生 Winter Yang Sheng 
+ Salon Winter Solstice (冬至) marks a turning point in nature: Yin reach
+ es its peak\, and Yang begins to r
+END:VEVENT
+END:VCALENDAR

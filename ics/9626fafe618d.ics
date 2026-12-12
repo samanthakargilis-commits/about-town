@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9626fafe618d@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T200000
+SUMMARY:SF’s SantaCon-Style 2026 Pub Crawl: 10-Hours\, 14 Bars (The Miss
+ ion)
+LOCATION:Soundtrack\, 3192 16th Street San Francisco\, CA 94103
+URL:https://sf.funcheap.com/sfs-santacon-style-pub-crawl-mission/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/sfs-santacon-style-p
+ ub-crawl-mission/\n\nSan Francisco’s SantaCon is always a blast\, but t
+ he classic version can also feel like one big\, unstructured holiday free
+ -for-all. If you’d prefer something a little more coordinated – with 
+ guaranteed bar access\, wristband entry\, and a clear crawl route –this
+  ticketed SantaCon-style pub crawl is ...
+END:VEVENT
+END:VCALENDAR

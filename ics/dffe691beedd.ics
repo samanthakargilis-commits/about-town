@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dffe691beedd@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:The Oriental Archive
+LOCATION:Showgirl Magic Museum\, 2 Waverly Pl\, B1\, San Francisco\, CA 94
+ 108\, San Francisco
+URL:https://ma.to/event/the-oriental-archive-dong-fang-dian-cang-12-dec-20
+ 26
+DESCRIPTION:Museum exhibits + Art\nhttps://ma.to/event/the-oriental-archiv
+ e-dong-fang-dian-cang-12-dec-2026\n\nThe Oriental Archive — 東方典
+ 藏 is a three-day vintage and antique fashion pop-up presented by KINU T
+ EXTILES and MANLI VINTAGE at the Showgirl Magic Museum. The collection in
+ cludes antique cheongsam from the 1900s–1960s\, vintage Japanese kimono
+ \, and jewelry\, with personalized styling and fitting consultations. Fea
+ tures traditional tea by TEA WANDERER and photography by DEAR TALIA. Rese
+ rvations are req
+END:VEVENT
+END:VCALENDAR

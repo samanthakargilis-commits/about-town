@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:92e9d81104ee@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20270110T090000
+DTEND;TZID=America/Los_Angeles:20270110T123000
+SUMMARY:Bay Area Life Science Hikers- January 2027 Edition
+LOCATION:Presidio Visitor Center\, Presidio Visitor Center\, 210 Lincoln B
+ lvd\, San Francisco\, CA 94129\, USA\, San Francisco
+URL:https://luma.com/8918wluo
+DESCRIPTION:Discourse\nhttps://luma.com/8918wluo\n\n...and just like that\
+ , it's almost JPM week again. Before the chaos of the J.P. Morgan Healthc
+ are Conference begins\, come clear your head\, get some steps in\, and co
+ nnect with the community. For the third year running we're kicking things
+  off in the Presidio\, heading back to the Presidio Promenade\, Coastal T
+ rail and Park Loop we did last January. Expect iconic Golden Gate views\,
+  fresh ocean air\, an
+END:VEVENT
+END:VCALENDAR

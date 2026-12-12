@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bfb5708f800b@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+SUMMARY:National Jacky Liang Day SF Rally
+LOCATION:San Francisco City Hall\, San Francisco
+URL:https://ma.to/event/national-jacky-liang-day-sf-rally-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/national-jacky-liang-day
+ -sf-rally-12-dec-2026\n\nA community rally honoring the life of Jie Cai 
+ ‘Jacky’ Liang begins at 11 a.m. at the City Hall Polk Street Steps. A
+ t 11:30 a.m.\, a march departs from the same steps\, following a route vi
+ a Grove Street and Market Street to Embarcadero Plaza. The gathering is p
+ art of National Jacky Liang Day San Francisco.
+END:VEVENT
+END:VCALENDAR

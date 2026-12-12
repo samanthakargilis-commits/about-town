@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:88108c5b516c@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261211T210000
+DTEND;TZID=America/Los_Angeles:20261212T010000
+SUMMARY:Naughty or Nice Ugly Sweater Party
+LOCATION:620 Jones\, 620 Jones St\, San Francisco\, San Francisco
+URL:https://ma.to/event/naughty-or-nice-ugly-sweater-party-11-dec-2026
+DESCRIPTION:Dance nights\nhttps://ma.to/event/naughty-or-nice-ugly-sweater
+ -party-11-dec-2026\n\nThe Cookout SF presents the Naughty or Nice holiday
+  dance party at 620 Jones. The event features music by DJ Mook Wav\, MC i
+ nHERgy\, Lamarrathon\, and Endophresh. Entry is free before 10:30 PM with
+  RSVP recommended. The venue features a real sleigh for photos and holida
+ y cocktails are available all evening. Ugly sweaters are encouraged but n
+ ot required.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b41e18439a2d@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261213T140000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+SUMMARY:Awake in the Floating City Talk
+LOCATION:San Francisco Public Library Main Library\, Koret Auditorium\, Sa
+ n Francisco
+URL:https://ma.to/event/awake-in-the-floating-city-talk-13-dec-2026
+DESCRIPTION:Discourse + Reading\nhttps://ma.to/event/awake-in-the-floating
+ -city-talk-13-dec-2026\n\nA conversation about Awake in the Floating City
+  by Susanna Kwan\, San Francisco Public Library’s 2027 One City One Boo
+ k selection. The speculative novel imagines a future transformed by clima
+ te change\, with memory\, displacement\, and belonging taking on new mean
+ ing in San Francisco. The discussion takes place in Koret Auditorium at t
+ he Main Library.
+END:VEVENT
+END:VCALENDAR

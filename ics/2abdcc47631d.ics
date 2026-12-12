@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2abdcc47631d@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T200000
+SUMMARY:Beyond the Mat - Chant. Meditate. Connect
+LOCATION:Nandi Yoga\, 309 8th Ave\, San Mateo\, CA 94401\, USA\, San Mateo
+ \, CA San Mateo\, San Mateo
+URL:https://www.meetup.com/bhaktilounge/events/317721144/
+DESCRIPTION:Meditation + Spirituality · San Mateo\nhttps://www.meetup.com
+ /bhaktilounge/events/317721144/\n\n**Chant. Meditate. Connect.** Discover
+  the Yoga of Sound — an evening of sacred music\, meditation\, and soul
+ ful connection. Yoga is a journey that extends far beyond the mat. While 
+ the physical practice of yoga helps us connect with our body and breath\,
+  the Yoga of Sound invites us to journey inward\, quiet the mind\, and co
+ nnect with the heart. Join Bhakti Lounge Bay Area at Nandi Yoga for a bea
+ utif
+END:VEVENT
+END:VCALENDAR

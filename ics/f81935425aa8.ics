@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f81935425aa8@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261220T120000
+DTEND;TZID=America/Los_Angeles:20261220T140000
+SUMMARY:The Twelfth Annual Holiday Caroling and Kazoo Giveaway
+LOCATION:Pier 7\, The Embarcadero\, San Francisco\, CA San Francisco\, San
+  Francisco
+URL:https://www.meetup.com/san-francisco-ukulele-meetup/events/317438459/
+DESCRIPTION:Singing + Theatre\nhttps://www.meetup.com/san-francisco-ukulel
+ e-meetup/events/317438459/\n\nPlease join us for our Twelfth Annual Holid
+ ay Caroling and Kazoo Giveaway Meetup on the Embarcadero! For several yea
+ rs before the COVID-19 pandemic\, we had a tradition of gathering at the 
+ Embarcadero each December to sing holiday songs\, spread holiday cheer\, 
+ and give away kazoos so that passersby can play along with us. After two 
+ missed years caused by the pandemic\, we resumed that tradition in 20
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5acdb14a1ed2@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+SUMMARY:SF’s “Jingle On the Way” 2026: Caroling & Free Train Rides a
+ t Sunset Dunes
+LOCATION:Sunset Dunes and Judah
+URL:https://sf.funcheap.com/sfs-jingle-2026-caroling-free-train-rides-suns
+ et-dunes/
+DESCRIPTION:Singing\nhttps://sf.funcheap.com/sfs-jingle-2026-caroling-free
+ -train-rides-sunset-dunes/\n\nJingle on the Way is an annual holiday cele
+ bration at Sunset Dunes and Judah featuring free miniature train rides\, 
+ free photos with Cargo Bike Santa\, a holiday carol sing-along\, and holi
+ day card-making. The event is presented by Friends of Sunset Dunes in par
+ tnership with San ...
+END:VEVENT
+END:VCALENDAR

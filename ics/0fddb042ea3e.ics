@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0fddb042ea3e@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261213T090000
+DTEND;TZID=America/Los_Angeles:20261213T110000
+SUMMARY:Lighten the Year: Medicine Master Buddha Repentance\, San Francisc
+ o
+LOCATION:Dharma Treasury Temple\, 3201 Ulloa St\, San Francisco\, CA 94116
+ \, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/bay-area-meditation-group/events/317695971/
+DESCRIPTION:Meditation + Spirituality\nhttps://www.meetup.com/bay-area-med
+ itation-group/events/317695971/\n\nThe year is almost over\, and many of 
+ us are carrying more than we realize. Medicine Master Buddha is dedicated
+  to easing everyday suffering\, from physical illness to daily stress. At
+  our Medicine Master Buddha Repentance ceremony\, we chant together and c
+ lear the mind\, so we can finish the year feeling lighter. No experience 
+ is needed. Follow along with the chanting\, or simply sit quietly and unw
+ in
+END:VEVENT
+END:VCALENDAR

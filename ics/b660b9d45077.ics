@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b660b9d45077@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T120000
+SUMMARY:Bayarea Group Sk8 Class
+LOCATION:Brooklyn Basin\, 288 9th Ave\, Oakland\, CA\, Oakland
+URL:https://ma.to/event/bayarea-group-sk8-class-12-dec-2026
+DESCRIPTION:Oakland\nhttps://ma.to/event/bayarea-group-sk8-class-12-dec-20
+ 26\n\nBayarea Group Sk8 Class with BowTie is a Saturday group skate class
+  at Brooklyn Basin\, 10 AM–12 PM. It is open to all levels and costs $2
+ 5 per person. The class is held outdoors\, and availability is checked we
+ ekly on Wednesdays after a weather check. Water\, towels and chairs are s
+ uggested.
+END:VEVENT
+END:VCALENDAR

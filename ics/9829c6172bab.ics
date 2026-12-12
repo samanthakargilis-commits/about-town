@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9829c6172bab@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261213T000000
+DTEND;TZID=America/Los_Angeles:20261213T020000
+SUMMARY:John Proctor Is the Villain
+LOCATION:American Conservatory Theater\, San Francisco
+URL:https://ma.to/event/john-proctor-is-the-villain-13-dec-2026-1
+DESCRIPTION:Theatre\nhttps://ma.to/event/john-proctor-is-the-villain-13-de
+ c-2026-1\n\nAmerican Conservatory Theater presents John Proctor Is the Vi
+ llain. The production closes with its final performance on Sunday\, Decem
+ ber 13\, 2026. Stanford Daily called it “Clever\, beautiful...absolutel
+ y worth a watch” and praised how it initiates and shapes important conv
+ ersations. Tickets are available while they last at act-sf.org/villain.
+END:VEVENT
+END:VCALENDAR

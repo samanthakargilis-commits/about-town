@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eab8089383cb@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261213T130000
+DTEND;TZID=America/Los_Angeles:20261213T150000
+SUMMARY:Open Mic at Up The Creek Records
+LOCATION:Up The Creek Records\, 2042 Mt Diablo Blvd\, San Francisco
+URL:https://ma.to/event/open-mic-at-up-the-creek-records-13-dec-2026-1
+DESCRIPTION:Singing + Comedy\nhttps://ma.to/event/open-mic-at-up-the-creek
+ -records-13-dec-2026-1\n\nOpen mic at Up The Creek Records\, hosted by Vi
+ nce Lay. All music\, stand-up comedy and spoken word are welcome. All age
+ s and skill levels can take part. Performers get two songs each\; no back
+ ing tracks or drums allowed\, and a guitar and amp are provided. Sign-ups
+  at 12:30 PM.
+END:VEVENT
+END:VCALENDAR

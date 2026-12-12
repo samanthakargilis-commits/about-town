@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:51978c749729@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261219T120000
+DTEND;TZID=America/Los_Angeles:20261219T150000
+SUMMARY:Holiday Cookie Picnic
+LOCATION:Sunset Village Music Hall\, 4114 Judah St San Francisco\, San Fra
+ ncisco
+URL:https://partiful.com/e/sbadIQvVnAlqSrTG1zab
+DESCRIPTION:New in your area\nhttps://partiful.com/e/sbadIQvVnAlqSrTG1zab\
+ n\nJoin us for a free holiday cookie exchange! Bring a tray of cookies to
+  share\, meet your neighbors\, and sample as many different bakers’ cre
+ ations as you’d like. We’ll provide drinks and takeout trays so you c
+ an bring some favorites home. Everyone is welcome — the only entry requ
+ irement is a tray of cookies! 🍪👀 A big thank you to Sunset Village 
+ Music Hall for generously hosting us.
+END:VEVENT
+END:VCALENDAR

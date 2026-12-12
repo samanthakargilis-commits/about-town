@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:38f474a34526@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261213T120000
+DTEND;TZID=America/Los_Angeles:20261213T140000
+SUMMARY:Puzzles & Pinot
+LOCATION:Best Friends\, 901 San Pablo Ave.\, Albany\, CA Albany\, Albany
+URL:https://www.meetup.com/eastbaypuzzling/events/317370405/
+DESCRIPTION:Albany\nhttps://www.meetup.com/eastbaypuzzling/events/31737040
+ 5/\n\nJoin us for Assemble Puzzlery’s event at Best Friends in Albany f
+ or Puzzles and Pinot on December 13\, 12-4 If you want to compete be sure
+  to register at Assemble Puzzlery's [website](https://assemblepuzzlery.co
+ m/pages/events). Don't forget\, Best Friends is a 21+ venue
+END:VEVENT
+END:VCALENDAR

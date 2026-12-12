@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f8d646066d1b@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261211T000000
+DTEND;TZID=America/Los_Angeles:20261211T020000
+SUMMARY:Certified Freak: Jiggle All the Way
+LOCATION:Public Works\, San Francisco
+URL:https://ma.to/event/certified-freak-jiggle-all-the-way-2026-12-11
+DESCRIPTION:Museum exhibits + Art\nhttps://ma.to/event/certified-freak-jig
+ gle-all-the-way-2026-12-11\n\nCertified Freak: Jiggle All the Way is a Ch
+ ristmas-themed club night at Public Works. Kevin Aviance\, a House of Avi
+ ance icon\, NYC nightlife royalty and Billboard #1 dance artist\, headlin
+ es the night\, performing live and DJing. San Francisco's LBXX and Portla
+ nd's Renaissance join the bill. Limited free RSVP tickets provide free en
+ try before 10:30pm while tickets last. Limited discounted tickets ava
+END:VEVENT
+END:VCALENDAR

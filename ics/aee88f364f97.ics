@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aee88f364f97@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:LOADED Kettle Chip Pop-Up
+LOCATION:Capo’s\, San Francisco
+URL:https://ma.to/event/loaded-pop-up-by-the-snack-sensei-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/loaded-pop-up-by-the-sna
+ ck-sensei-12-dec-2026\n\nLOADED By The Snack Sensei is the first kettle c
+ hip pop-up featuring a menu of Carnitas Loaded\, Poké Loaded\, Chopped C
+ heese Loaded\, and Elote Loaded chips. Attendance is by RSVP or preorder 
+ only\; spots are limited. The first 100 people in line with a preorder re
+ ceive a signature LOADED shirt. To attend\, leave a comment on the origin
+ al post to receive an RSVP and preorder link.
+END:VEVENT
+END:VCALENDAR

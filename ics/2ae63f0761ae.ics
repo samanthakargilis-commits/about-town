@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2ae63f0761ae@bay-events
+DTSTAMP:20261212T064919Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:Holiday Vibe Art Fair
+LOCATION:Pier 27\, 27 The Embarcadero\, San Francisco\, San Francisco
+URL:https://ma.to/event/vibe-artisan-markets-holiday-market-12-dec-2026
+DESCRIPTION:Fairs & festivals + Art\nhttps://ma.to/event/vibe-artisan-mark
+ ets-holiday-market-12-dec-2026\n\nThe holiday edition of Vibe Artisan Mar
+ kets fills two indoor floors of Pier 27 with more than 140 artists and ma
+ kers selling handmade ceramics\, fine art\, blown glass\, jewellery\, lea
+ ther goods and more. The event includes an interactive art gallery\, a vi
+ nyl DJ\, specialty coffee\, food trucks and a cocktail bar. The first 25 
+ people in line each day receive a free swag bag with goodies from partici
+ pat
+END:VEVENT
+END:VCALENDAR

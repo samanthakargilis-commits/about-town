@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4efb2742c3f6@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261223T193000
+DTEND;TZID=America/Los_Angeles:20261223T213000
+SUMMARY:2026 Holly Jolly Pops: SF Symphony Holiday Spectacular (Davies Hal
+ l)
+LOCATION:Davies Symphony Hall\, 201 Van Ness Ave\, San Francisco\, CA 9410
+ 2\, San Francisco
+URL:https://sf.funcheap.com/holly-jolly-pops-sf-symphony/
+DESCRIPTION:Concerts + Musical theatre\nhttps://sf.funcheap.com/holly-joll
+ y-pops-sf-symphony/\n\nExperience a sumptuous array of holiday music with
+  full orchestra and chorus. Broadway vocalists Ashley Brown and Christian
+  Dante White star in a program featuring seasonal classics like “It’s
+  the Most Wonderful Time of the Year\,” “Deck the Halls\,” “The C
+ hristmas Song\,” “Toyland\,” and more. And ...
+END:VEVENT
+END:VCALENDAR

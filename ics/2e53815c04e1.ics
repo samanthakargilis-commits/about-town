@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2e53815c04e1@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;TZID=America/Los_Angeles:20261218T160000
+DTEND;TZID=America/Los_Angeles:20261218T200000
+SUMMARY:Bayside Holiday Market
+LOCATION:2940 16th St\, 2940 16th St San Francisco\, San Francisco
+URL:https://partiful.com/e/dINcSohHjccDxQ5EUejH
+DESCRIPTION:Fairs & festivals + Craft\nhttps://partiful.com/e/dINcSohHjccD
+ xQ5EUejH\n\nJoin us for Bayside’s first ever holiday market! We’ll ha
+ ve a ton of clothes for sale\, all embroidered and printed by us in the s
+ tudio. We will also have some prints & ceramics for sale\, too\, by a few
+  friends of the studio! Come check out the space\, do some last minute sh
+ opping\, and learn more about our upcoming courses & workshops. We hope t
+ o meet you soon! Bayside is a design studio in the Missi
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00673110a346@bay-events
+DTSTAMP:20261212T064920Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Union Square’s Winter Walk 2026
+LOCATION:Union Square\, San Francisco
+URL:https://visitunionsquaresf.com/winter-walk
+DESCRIPTION:Theatre · Featured on Funcheap\nhttps://visitunionsquaresf.co
+ m/winter-walk\n\nDecember 8-27\, 2026 – SF (Union Square) – FREE – 
+ This 12-day celebration transforms two blocks of Stockton Street into a f
+ estive holiday destination\, featuring a holiday marketplace\, interactiv
+ e vendors\, food trucks\, family-friendly stage performances\, seasonal d
+ rinks\, holiday decor\, the oversized Ornament Trail\, and more. Union Sq
+ uare Alliance
+END:VEVENT
+END:VCALENDAR

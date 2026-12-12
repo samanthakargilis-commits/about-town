@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4b2603f5150c@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T120000
+SUMMARY:Remembering Jacky Jie Cai Liang: Coming together as a community 
+ 追思梁傑財先生凝聚社區力量
+LOCATION:San Francisco City Hall\, San Francisco City Hall\, 1 Dr Carlton 
+ B Goodlett Pl\, San Francisco\, CA 94102\, USA\, San Francisco
+URL:https://luma.com/4xglxfi2
+DESCRIPTION:New in your area\nhttps://luma.com/4xglxfi2\n\nJoin neighbors 
+ and community organizations on the steps of San Francisco City Hall to re
+ member Jacky Jie Cai Liang and stand together against anti-Asian violence
+ . In the wake of Jacky’s killing\, we’ll come together to support his
+  family\, his friends\, and all who are grieving his loss. We’ll hear f
+ rom community speakers on the steps\, honor those affected by violence\, 
+ and support a safer San Francis
+END:VEVENT
+END:VCALENDAR

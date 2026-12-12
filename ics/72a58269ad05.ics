@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:72a58269ad05@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T140000
+SUMMARY:Santa Brunch at Beach Chalet
+LOCATION:Beach Chalet Brewery & Restaurant\, San Francisco
+URL:https://ma.to/event/santa-brunch-at-beach-chalet-12-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/santa-brunch-at-beach-chalet-12-dec-2
+ 026\n\nThe December 12 Santa Brunch at Beach Chalet Brewery & Restaurant 
+ is a festive family brunch with a special visit from Santa. Santa visits 
+ the mural lobby from 11 AM to 2 PM. Reservations are recommended.
+END:VEVENT
+END:VCALENDAR

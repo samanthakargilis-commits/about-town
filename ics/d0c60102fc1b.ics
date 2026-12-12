@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d0c60102fc1b@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20270116T100000
+DTEND;TZID=America/Los_Angeles:20270116T120000
+SUMMARY:JoyCon: A Festival for Joy
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/joycon
+DESCRIPTION:Fairs & festivals\nhttps://luma.com/joycon\n\nJoyCon is a fest
+ ival that my friend Cyan Banister and I have been dreaming about for year
+ s. For a few days in January 2027\, San Francisco becomes a playground of
+  experiences that bring you back to your presence\, your intuition\, and 
+ maybe even into your childhood self. We have prototyped dozens of experie
+ nces and are excited to share them with you (from stonefruit omakases to 
+ Joy Safaris with no ma
+END:VEVENT
+END:VCALENDAR

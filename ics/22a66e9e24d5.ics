@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:22a66e9e24d5@bay-events
+DTSTAMP:20261212T064922Z
+DTSTART;TZID=America/Los_Angeles:20270110T170000
+DTEND;TZID=America/Los_Angeles:20270110T220000
+SUMMARY:Destroy All! Humans + more
+LOCATION:Sunset Village Music Hall\, 4114 Judah Street\, San Francisco\, C
+ alifornia 94122\, United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6b106164f3891d00011afbcc
+DESCRIPTION:New in your area\nhttps://dice.fm/event/6b106164f3891d00011afb
+ cc\n\nMesa Productions & Lapse of Memory present: Destroy All! Humans Don
+ t Fear the End Call Me the Boxer anvilchandelier Minerva Hoyt Let Them Ea
+ t Horses Sunday\, January 10th 2027 Sunset Village Music Hall 4114 Judah 
+ St San Francisco\, CA 94122 $15 in adv $20 at the door Doors at 5pm Music
+  at 6pm ends before 10pm ALL AGES
+END:VEVENT
+END:VCALENDAR

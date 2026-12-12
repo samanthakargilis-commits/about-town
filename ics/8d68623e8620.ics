@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8d68623e8620@bay-events
+DTSTAMP:20261212T064921Z
+DTSTART;TZID=America/Los_Angeles:20261214T163000
+DTEND;TZID=America/Los_Angeles:20261214T193000
+SUMMARY:Robots In The Loop
+LOCATION:Cooley LLP\, Cooley LLP\, 3 Embarcadero Ctr 20th Floor\, San Fran
+ cisco\, CA 94111\, USA\, San Francisco
+URL:https://luma.com/3rdx4xpx
+DESCRIPTION:New in your area\nhttps://luma.com/3rdx4xpx\n\nPeKe Labs\, in 
+ association with Cooley\, invites you to Robots in the Loop\, a night for
+  the people who build robots and the people who back them. In October\, 2
+ 50+ builders came to Robotics\, Off the Record. This one is bigger: worki
+ ng robots on the floor\, live demos and a hand-picked crowd. Note: Busine
+ ss attire is strongly encouraged. Expect to witness Robots in action A fi
+ rst public look at the PeK
+END:VEVENT
+END:VCALENDAR
