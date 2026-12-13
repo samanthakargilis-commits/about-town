@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:49773f3272c2@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:A Soulful Christmas Show
+LOCATION:@geoffreysinnercircle1\, San Francisco
+URL:https://ma.to/event/a-soulful-christmas-show-12-dec-2026
+DESCRIPTION:Concerts\nhttps://ma.to/event/a-soulful-christmas-show-12-dec-
+ 2026\n\nThe ‘A Soulful Christmas’ album release show at @geoffreysinn
+ ercircle1 features a band and string quartet performing soul-steeped rend
+ itions of seasonal classics and holiday originals.
+END:VEVENT
+END:VCALENDAR

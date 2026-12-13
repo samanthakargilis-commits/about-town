@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dba7957ca020@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T080000
+DTEND;TZID=America/Los_Angeles:20261212T093000
+SUMMARY:Breakfast with Santa Palo Alto Neiman Marcus Saturday\, Dec. 12\, 
+ 8:00am
+LOCATION:NM Cafe\, 400 Stanford Shopping Center\, Palo Alto
+URL:https://www.eventbrite.com/e/breakfast-with-santa-palo-alto-neiman-mar
+ cus-saturday-dec-12-800am-tickets-2001709462888
+DESCRIPTION:Palo Alto\nhttps://www.eventbrite.com/e/breakfast-with-santa-p
+ alo-alto-neiman-marcus-saturday-dec-12-800am-tickets-2001709462888\n\nA b
+ reakfast feast at Neiman Marcus with a special appearance by Santa\, offe
+ ring a festive holiday morning for families.
+END:VEVENT
+END:VCALENDAR

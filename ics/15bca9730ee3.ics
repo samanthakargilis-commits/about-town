@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:15bca9730ee3@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T213000
+SUMMARY:The City Slam
+LOCATION:Muddy Waters\, 521 Valencia St\, San Francisco\, CA 94110\, San F
+ rancisco
+URL:https://ma.to/event/the-city-slam-12-dec-2026
+DESCRIPTION:Singing + Writing\nhttps://ma.to/event/the-city-slam-12-dec-20
+ 26\n\nThe City Slam is an open mic for poetry and music at Muddy Waters i
+ n the Mission District. Doors are at 6pm and music and poetry run until 9
+ :30pm. Attendees can bring something to read or come to listen\, and poet
+ s travel from around the Bay Area for the night\, so arriving earlier imp
+ roves the choice of seats. Suggested donation is $20. Muddy Waters sits a
+ t 521 Valencia St at 16th.
+END:VEVENT
+END:VCALENDAR

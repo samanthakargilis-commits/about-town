@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cf87d3f0fadc@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261213T110000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+SUMMARY:9th Annual Holiday Craft Fair
+LOCATION:Harvey Milk Center for the Arts\, 50 Scott St.\, San Francisco\, 
+ San Francisco
+URL:https://ma.to/event/9th-annual-holiday-craft-fair-13-dec-2026
+DESCRIPTION:Craft + Fairs & festivals\nhttps://ma.to/event/9th-annual-holi
+ day-craft-fair-13-dec-2026\n\nThe 9th annual Holiday Craft Fair features 
+ local artists offering handmade holiday gifts for sale at the Harvey Milk
+  Center for the Arts. The event includes family-friendly craft activities
+ \, a free photo booth\, and free hot apple cider. Vendor applications are
+  due by Tuesday\, November 3\, 2026\; booth fees are $75 and table fees a
+ re $5. For vendor inquiries\, email HMCAevents@sfgov.org or call (415) 
+END:VEVENT
+END:VCALENDAR

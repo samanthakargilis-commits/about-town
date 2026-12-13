@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1035c51a9255@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20270103T160000
+DTEND;TZID=America/Los_Angeles:20270103T190000
+SUMMARY:RÜFÜS DU SOL | Live @ Pier 80 Warehouse\, San Francisco
+LOCATION:Pier 80 Warehouse\, 401 Cesar Chavez Street San Francisco\, San F
+ rancisco
+URL:https://partiful.com/e/G0MG8PV2fPI69Ddiho8z
+DESCRIPTION:New in your area\nhttps://partiful.com/e/G0MG8PV2fPI69Ddiho8z\
+ n\nRÜFÜS DU SOL live at Pier 80 Warehouse in San Francisco on Sunday\, 
+ January 3. With special guests Dixon\, Jimi Jules\, Julya Karma\, and RIC
+ HE. 🎶 Electronic 🏟️ 20\,000-capacity venue 🎟️ You need a tic
+ ket from Tixr to get in. RSVP here to get a reminder before the show and 
+ see who's going.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f7401032e7d5@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261212T160000
+DTEND;TZID=America/Los_Angeles:20261212T220000
+SUMMARY:Queer Magic Holigay Dance Party
+LOCATION:Temescal Brewing\, Temescal
+URL:https://ma.to/event/queer-magic-holigay-dance-party-12-dec-2026
+DESCRIPTION:Gay / queer + Dance nights · Temescal\nhttps://ma.to/event/qu
+ eer-magic-holigay-dance-party-12-dec-2026\n\nQueer Magic's annual holigay
+  edition brings a holiday market\, a mixer and a dance party together. Th
+ e Holigay Market opens at 4pm with queer makers and gifts. Queer Meet run
+ s 5–6pm\, a cozy mixer with Bex and AJ before the dance floor. DJ Black
+ Woman and KREAM provide music through the night\, alongside food\, drinks
+ \, tarot and astrology readers\, and firepits on the patio. Advance ticke
+ ts are availabl
+END:VEVENT
+END:VCALENDAR

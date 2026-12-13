@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:065834df7d4e@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:Screening: Night of the Comet
+LOCATION:Balboa Theater\, San Francisco
+URL:https://ma.to/event/screening-night-of-the-comet-17-dec-2026
+DESCRIPTION:Gay / queer + Camp & Halloween · Thursday evening\nhttps://ma
+ .to/event/screening-night-of-the-comet-17-dec-2026\n\nGirlie Movie Club p
+ resents a screening of Night of the Comet at Balboa Theater\, with live d
+ rag. Set eleven days before Christmas\, the film follows two sisters navi
+ gating zombie-infested Los Angeles and heading to the mall.
+END:VEVENT
+END:VCALENDAR

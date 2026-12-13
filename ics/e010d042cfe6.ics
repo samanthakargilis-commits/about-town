@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e010d042cfe6@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T130000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:SantaCon 2026 at Silvercloud
+LOCATION:Silvercloud\, 1994 Lombard Street\, San Francisco\, CA 94123\, Sa
+ n Francisco
+URL:https://ma.to/event/santacon-2026-at-silvercloud-12-dec-2026
+DESCRIPTION:Singing\nhttps://ma.to/event/santacon-2026-at-silvercloud-12-d
+ ec-2026\n\nSantaCon 2026 celebration at Silvercloud with karaoke starting
+  at 1 PM. Dress code: Santa\, elves\, deer and similar costumes. No cover
+  all night.
+END:VEVENT
+END:VCALENDAR

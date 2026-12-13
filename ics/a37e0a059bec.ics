@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a37e0a059bec@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Metal Night at The Hub
+LOCATION:The Hub\, 2650 Broadway Redwood City CA\, Redwood City
+URL:https://ma.to/event/metal-night-at-the-hub-12-dec-2026
+DESCRIPTION:Redwood City\nhttps://ma.to/event/metal-night-at-the-hub-12-de
+ c-2026\n\nSilent Night Evil Night is a four-band metal bill at The Hub in
+  Redwood City. The lineup is BFH (thrash/death)\, Self Mitigation (scorch
+ ed sludge punk)\, Tehmodhjin (black metal) and Astral Flesh (cosmic death
+ ). Doors open at 7 PM. Attendance is 21+ and there is a $15 cover.
+END:VEVENT
+END:VCALENDAR

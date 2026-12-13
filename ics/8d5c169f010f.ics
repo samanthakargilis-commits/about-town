@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8d5c169f010f@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T220000
+SUMMARY:¡Que Siga La Salsa! Holiday Nights
+LOCATION:The Ramp SF\, 855 Terry A Francois Blvd\, San Francisco\, San Fra
+ ncisco
+URL:https://ma.to/event/que-siga-la-salsa-holiday-nights-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/que-siga-la-salsa-holida
+ y-nights-12-dec-2026\n\nThe Holiday Nights Edition of ¡Que Siga La Salsa
+ ! takes place Saturday\, December 12\, 2026\, from 6 PM to 10 PM at The R
+ amp SF. DJ Sal and DJ Romero of BayCultura spin salsa sets for a night of
+  dancing under holiday lights. Cocktails are available at the waterfront 
+ venue\, and tickets are available on Eventbrite.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e68ef07d93ca@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261213T193000
+DTEND;TZID=America/Los_Angeles:20261213T213000
+SUMMARY:Trivia Night w/ Big Queer Pub Quiz
+LOCATION:St Marys Pub\, San Francisco
+URL:https://ma.to/event/trivia-night-w-big-queer-pub-quiz-13-dec-2026
+DESCRIPTION:Gay / queer\nhttps://ma.to/event/trivia-night-w-big-queer-pub-
+ quiz-13-dec-2026\n\nDec 13 · San Francisco. Trivia Night with Big Queer 
+ Pub Quiz at St Marys Pub\, from 7:30pm to 9:30pm. When Sunday\, 13 Decemb
+ er 19:30–21:30 · America/Los_Angeles Add to Calendar Add to Calendar A
+ bout Trivia Night with Big Queer Pub Quiz at St Marys Pub\, from 7:30pm t
+ o 9:30pm. Organisers and promoters St. Mary's Pub Where St Marys Pub \, S
+ an Francisco Open in Google Maps
+END:VEVENT
+END:VCALENDAR

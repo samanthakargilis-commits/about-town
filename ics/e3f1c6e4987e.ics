@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e3f1c6e4987e@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261219T180000
+DTEND;TZID=America/Los_Angeles:20261219T200000
+SUMMARY:Dinner\, Drinks & Saturday Night Film\, Dune Part 3
+LOCATION:Alameda Theatre & Cineplex\, 2317 Central Avenue\, Alameda\, CA A
+ lameda\, Alameda
+URL:https://www.meetup.com/alameda-foodie-film-meetup/events/317445840/
+DESCRIPTION:Theatre · Alameda\nhttps://www.meetup.com/alameda-foodie-film
+ -meetup/events/317445840/\n\n**Join us for dinner\, drinks and the sci-fi
+  epic [Dune\, Part 3](https://youtu.be/NdvqHc56lE0?si=iI-waXuZJjuvMaA_).*
+ * Return to the futuristic world where Emperor Paul Atreides (Timothée C
+ halamet) faces rebellion\, betrayal and a battle for the fate of the univ
+ erse. The all-star cast includes Zendaya\, Florence Pugh\, Jason Momoa\, 
+ and Robert Pattinson. **Reserve Your Spot: $3 via Venmo** Non-refundabl
+END:VEVENT
+END:VCALENDAR

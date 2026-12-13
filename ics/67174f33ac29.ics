@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:67174f33ac29@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T123000
+DTEND;TZID=America/Los_Angeles:20261213T130000
+SUMMARY:Los Lupeños Academy Fall Recital 2026
+LOCATION:Mexican Heritage Plaza Theater\, 1700 Alum Rock Avenue\, San Jose
+ \, CA 95116 San Jose\, San Jose
+URL:https://www.eventbrite.com/e/los-lupenos-academy-fall-recital-2026-tic
+ kets-2004467812185
+DESCRIPTION:Concerts + Theatre · San Jose\nhttps://www.eventbrite.com/e/l
+ os-lupenos-academy-fall-recital-2026-tickets-2004467812185\n\nThe Los Lup
+ eños Academy Recital is a joyful celebration of our dancers’ growth th
+ roughout this session.
+END:VEVENT
+END:VCALENDAR

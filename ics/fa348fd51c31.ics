@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fa348fd51c31@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261213T100000
+DTEND;TZID=America/Los_Angeles:20261213T130000
+SUMMARY:Nature Walk in French
+LOCATION:Joseph D. Grant County Park\, San Francisco
+URL:https://ma.to/event/nature-walk-in-french-13-dec-2026
+DESCRIPTION:Discourse\nhttps://ma.to/event/nature-walk-in-french-13-dec-20
+ 26\n\nAlliance Française Silicon Valley hosts a moderate 4.4-mile (7.1 k
+ m) nature walk along the Circle Corral and Bass Lake Loop. The route cros
+ ses open grasslands and oak woodlands with views of Bass Lake\, and the m
+ orning includes French conversation with fellow French speakers and learn
+ ers. The walk concludes with a picnic at Stockman's Picnic Area\; partici
+ pants bring their own lunch. Registration is
+END:VEVENT
+END:VCALENDAR

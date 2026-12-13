@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3fc81c99798f@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261214T180000
+DTEND;TZID=America/Los_Angeles:20261214T210000
+SUMMARY:World Mechanics Happy Hour
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/5pospsm7
+DESCRIPTION:Discourse\nhttps://luma.com/5pospsm7\n\nWe are so enthusiastic
+  about the nascent and growing community working across interpretability 
+ and models of the physical world. As we build World Mechanics\, we are ve
+ ry committed to supporting the ecosystem of folks working on and committe
+ d to engaging with these research problems. Our aim is to make AI that op
+ erates in the physical world interpretable\, and we’re bringing togethe
+ r people working 
+END:VEVENT
+END:VCALENDAR

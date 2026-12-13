@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:78506be34010@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261217T180000
+DTEND;TZID=America/Los_Angeles:20261217T193000
+SUMMARY:FORECAST 2026 Artist Talk
+LOCATION:SF Camerawork\, San Francisco
+URL:https://ma.to/event/forecast-2026-artist-talk-17-dec-2026
+DESCRIPTION:Art + Discourse · Thursday evening\nhttps://ma.to/event/forec
+ ast-2026-artist-talk-17-dec-2026\n\nArtist talk at SF Camerawork featurin
+ g Aishah Balogun\, Ari Salomon and Beatrice Thornton as part of FORECAST 
+ 2026: SF Camerawork’s Annual Survey Exhibition. Aishah Olabisi Balogun 
+ and Ari Salomon are FORECAST 2026 Honorable Mentions featured online excl
+ usively. The talk runs 6–7:30 PM. RSVP is available via the link in bio
+ . The exhibition is on view through January 24\, 2027.
+END:VEVENT
+END:VCALENDAR

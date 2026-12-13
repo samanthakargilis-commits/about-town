@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:03a5a019ea8f@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261212T210000
+DTEND;TZID=America/Los_Angeles:20261213T020000
+SUMMARY:Sapphoria Holiday Party
+LOCATION:El Rio\, San Francisco
+URL:https://ma.to/event/sapphoria-2026-holiday-party-12-dec-2026
+DESCRIPTION:Gay / queer + Camp & Halloween\nhttps://ma.to/event/sapphoria-
+ 2026-holiday-party-12-dec-2026\n\nSapphoria's 2026 Holiday Party in the S
+ tage Room features festive bangers from DJs FeLine\, Kurrensi\, mood ring
+ \, Nikki Diamonds\, and Oshe. Includes drag performances by Princess Capr
+ i and Veronica Starr\, and a Sexy (Sapphic) Santa catwalk competition hos
+ ted by St. Germain at 11:30 PM\, with $100 for the winner and prizes for 
+ runners-up. Gifts and giveaways all night. Entry is $10 at the door\; 21+
+ .
+END:VEVENT
+END:VCALENDAR

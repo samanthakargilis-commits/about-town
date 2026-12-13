@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fcdfa14c0c1b@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261213T190000
+DTEND;TZID=America/Los_Angeles:20261213T201500
+SUMMARY:A XXXMas Singalong with Hunky Jesus & Foxy Mary!
+LOCATION:Martuni's\, 4 Valencia Street\, San Francisco\, CA 94103 San Fran
+ cisco\, San Francisco
+URL:https://www.eventbrite.com/e/a-xxxmas-singalong-with-hunky-jesus-foxy-
+ mary-tickets-2004314530716
+DESCRIPTION:Singing\nhttps://www.eventbrite.com/e/a-xxxmas-singalong-with-
+ hunky-jesus-foxy-mary-tickets-2004314530716\n\nXXX Christmas singalong wi
+ th Foxy Mary (Dirty Carol) and Hunky Jesus! WITNESS the "Like a Virgin Bi
+ rth!"
+END:VEVENT
+END:VCALENDAR

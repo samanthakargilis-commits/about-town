@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:978eab6ff0e5@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261213T000000
+DTEND;TZID=America/Los_Angeles:20261213T020000
+SUMMARY:City of Courage\, Legacy of Change
+LOCATION:Civic Center Plaza\, San Francisco
+URL:https://ma.to/event/city-of-courage-legacy-of-change-13-dec-2026
+DESCRIPTION:Reading + Gay / queer\nhttps://ma.to/event/city-of-courage-leg
+ acy-of-change-13-dec-2026\n\nCity of Courage\, Legacy of Change is a ligh
+ t installation at Civic Center Plaza in tribute to San Francisco's human 
+ rights history. As night falls\, 30 beams of light rise into the night sk
+ y\, one for each article of the Universal Declaration of Human Rights. Th
+ e installation is a collaboration between the Heising-Simons Foundation\,
+  Illuminate\, and the San Francisco Human Rights Commission. Mileston
+END:VEVENT
+END:VCALENDAR

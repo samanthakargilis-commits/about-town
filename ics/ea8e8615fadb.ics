@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ea8e8615fadb@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261212T213000
+DTEND;TZID=America/Los_Angeles:20261213T030000
+SUMMARY:SET x Safra with Darco (Maccabi House) Extended Set
+LOCATION:The Great Northern SF\, 119 Utah St\, San Francisco\, CA 94103 Sa
+ n Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/set-x-safra-with-darco-maccabi-house-exte
+ nded-set-tickets-2003436968905
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/set-x-safra-wit
+ h-darco-maccabi-house-extended-set-tickets-2003436968905\n\nDARCO headlin
+ es The Great Northern. Main room and Loft. Saturday December 12.
+END:VEVENT
+END:VCALENDAR

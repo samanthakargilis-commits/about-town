@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:30304f2d7944@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:Paw-liday Movie Night
+LOCATION:Whiskerwood Haven\, 3000 Geary Blvd\, San Francisco\, CA\, San Fr
+ ancisco
+URL:https://ma.to/event/paw-liday-movie-night-17-dec-2026
+DESCRIPTION:Thursday evening\nhttps://ma.to/event/paw-liday-movie-night-17
+ -dec-2026\n\nPaw-liday Movie Night is part of Whiskerwood Haven's Decembe
+ r holiday programme and runs 7-9pm. Guests watch a holiday film in the ca
+ t lounge with the resident cats in the room. Whiskerwood Haven is a cat l
+ ounge and adoption center\, and its cats are adoptable. The same movie ni
+ ght is also scheduled for 12/10\, 7-9pm. Advance booking is available thr
+ ough the lounge's online booking page.
+END:VEVENT
+END:VCALENDAR

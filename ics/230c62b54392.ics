@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:230c62b54392@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261213T200000
+DTEND;TZID=America/Los_Angeles:20261213T220000
+SUMMARY:Comedy at The Next Record Store
+LOCATION:The Next Record Store\, 1899 Mendocino Ave\, Santa Rosa\, Santa R
+ osa
+URL:https://ma.to/event/comedy-at-the-next-record-store-2026-12-13
+DESCRIPTION:Comedy · Santa Rosa\nhttps://ma.to/event/comedy-at-the-next-r
+ ecord-store-2026-12-13\n\nA comedy show at The Next Record Store\, 1899 M
+ endocino Ave in Santa Rosa\, with Chantavy\, Mike\, Jake\, James\, Emmanu
+ el\, Josh\, Nate and Abe\, plus music by Danny. The show starts at 8pm. A
+ dmission is $15 and the event is 21 and over.
+END:VEVENT
+END:VCALENDAR

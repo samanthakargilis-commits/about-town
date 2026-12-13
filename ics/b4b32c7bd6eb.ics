@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b4b32c7bd6eb@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:“The Guardsmen: Tree Lot Party” w/ 19 Open Bars at Fort Mason
+LOCATION:Festival Pavilion at the Fort Mason Center for Arts & Culture\, 2
+  Marina Boulevard\, Landmark Building C\, Suite 260\, San Francisco\, CA 
+ 94123\, San Francisco
+URL:https://sf.funcheap.com/guardsmen-tree-lot-party-19-open-bars-fort-mas
+ on-sf/
+DESCRIPTION:Fairs & festivals · A yearly tradition\nhttps://sf.funcheap.c
+ om/guardsmen-tree-lot-party-19-open-bars-fort-mason-sf/\n\nSF’s Favorit
+ e Holiday Party is Back! The Tree Lot Party is back on Saturday\, Decembe
+ r 12. We turn the Festival Pavilion at Fort Mason into an indoor winter w
+ onderland among the Christmas trees. San Francisco Magazine called it the
+  “top holiday soiree” of the year. Enjoy 19 ...
+END:VEVENT
+END:VCALENDAR

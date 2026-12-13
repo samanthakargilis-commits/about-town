@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:711cb5050fde@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Soulful Sleigh Ride
+LOCATION:Black Cat Jazz Supper Club\, San Francisco
+URL:https://ma.to/event/soulful-sleigh-ride-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/soulful-sleigh-ride-12-d
+ ec-2026\n\nSoulful Sleigh Ride returns for its third year\, part of the w
+ eekend residency running December 10–13. This performance features Cour
+ tney Knott on vocals\, John Palowitch on sax\, Joel Levine on piano\, And
+ y McCauley on bass\, and Malachi Whitson on drums. Funky\, soulful\, jazz
+ -infused spin on holiday favorites. Tickets are available.
+END:VEVENT
+END:VCALENDAR

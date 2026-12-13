@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:48dccb00cf75@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T130000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+SUMMARY:SANTACON 2026 at Rick & Roxy’s
+LOCATION:Rick & Roxy’s\, 2131 Lombard Street\, San Francisco\, San Franc
+ isco
+URL:https://ma.to/event/santacon-2026-at-rick-roxys-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/santacon-2026-at-rick-ro
+ xys-12-dec-2026\n\nSANTACON 2026 brings a full day and night of DJs\, dri
+ nks\, dancing and holiday mischief to Rick & Roxy’s. Costumes are highl
+ y encouraged\, including Santa suits\, elf outfits\, ugly sweaters and ot
+ her festive dress. Audio1 plays 1 PM–6 PM\, Arman 6 PM–10 PM and Dill
+ y 10 PM–2 AM. Capacity is limited\, and early arrival is encouraged. No
+ te: This event is part of the city-wide San Francisco SantaCon bar cr
+END:VEVENT
+END:VCALENDAR

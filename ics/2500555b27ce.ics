@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2500555b27ce@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261212T170000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Yama Uba Record Release Matinee
+LOCATION:The Knockout\, San Francisco
+URL:https://ma.to/event/yama-uba-record-release-matinee-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/yama-uba-record-release-
+ matinee-12-dec-2026\n\nAn early show of dark electronics featuring post-i
+ ndustrial sound by Skoto\, synth-pop and darkwave anthems from Los Angele
+ s act Spiral Teeth\, and a record release party for Yama Uba. The matinee
+  show runs from 5:00 - 9:00 pm. Admission is $10.
+END:VEVENT
+END:VCALENDAR

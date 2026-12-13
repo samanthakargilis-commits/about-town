@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:832aa2bdaf08@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261213T133000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+SUMMARY:Haight-NOPA Repair Cafe
+LOCATION:Park Branch Library\, 1833 Page Street\, San Francisco
+URL:https://ma.to/event/haight-nopa-repair-cafe-13-dec-2026
+DESCRIPTION:Reading\nhttps://ma.to/event/haight-nopa-repair-cafe-13-dec-20
+ 26\n\nThe final Repair Cafe of the year offers free repairs for electroni
+ cs\, jewelry\, clothing\, trinkets and other items. Attendees are encoura
+ ged to diagnose items beforehand and bring extra parts for a higher repai
+ r success rate. Entry is first come\, first served\, with last entry at 3
+ :30pm or when capacity is reached. The event is held at Park Branch Libra
+ ry and is not a library-sponsored program.
+END:VEVENT
+END:VCALENDAR

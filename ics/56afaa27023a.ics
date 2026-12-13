@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:56afaa27023a@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261213T150000
+DTEND;TZID=America/Los_Angeles:20261213T180000
+SUMMARY:Bachata Footwork: First Session
+LOCATION:Danzhaus Dance Studio\, San Francisco
+URL:https://ma.to/event/bachata-footwork-first-session-13-dec-2026
+DESCRIPTION:Theatre\nhttps://ma.to/event/bachata-footwork-first-session-13
+ -dec-2026\n\nFirst of two rehearsal sessions in the Bachata Footwork Perf
+ ormance Challenge\, taught by Bryon Stroud at Danzhaus Dance Studio. Acro
+ ss both sessions participants put in five hours learning a new bachata sh
+ ines routine\, with the option to take it to the stage at the Inessence W
+ inter Showcase on December 19 at the Marine Memorial Theatre. No partner 
+ or prior experience is required\; the work is footw
+END:VEVENT
+END:VCALENDAR

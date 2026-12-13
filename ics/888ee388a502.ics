@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:888ee388a502@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261219T123000
+DTEND;TZID=America/Los_Angeles:20261219T173000
+SUMMARY:Pt. Bonita Lighthouse Sunset Hours
+LOCATION:Pt. Bonita Lighthouse Overlook Trail\, Marin Headlands\, Marin
+URL:https://ma.to/event/pt-bonita-lighthouse-sunset-hours-19-dec-2026
+DESCRIPTION:Marin\nhttps://ma.to/event/pt-bonita-lighthouse-sunset-hours-1
+ 9-dec-2026\n\nThe Pt. Bonita Lighthouse Overlook Trail in the Marin Headl
+ ands is open for extended hours from 12:30pm to 5:30pm. Special holiday r
+ anger programs take place during the afternoon. The overlook offers Pacif
+ ic sunset views near the lighthouse that guards the Golden Gate. Meet at 
+ the Pt. Bonita trailhead / parking area.
+END:VEVENT
+END:VCALENDAR

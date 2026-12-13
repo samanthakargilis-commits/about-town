@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:30112e3b7526@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T150000
+DTEND;TZID=America/Los_Angeles:20261213T180000
+SUMMARY:Holiday Ornament Making
+LOCATION:Together Wine Lounge\, 2490 3rd Street\, San Francisco\, CA\, San
+  Francisco
+URL:https://ma.to/event/holiday-ornament-making-13-dec-2026
+DESCRIPTION:Craft + Art\nhttps://ma.to/event/holiday-ornament-making-13-de
+ c-2026\n\nCreate a personalized holiday ornament at Together Wine Lounge'
+ s Holiday Ornament Making workshop\, hosted by artist Chez Rhonel. The 21
+ + session runs Sunday\, December 13\, 3:00 - 6:00 PM\, with a glass of wi
+ ne to enjoy while crafting. The $75 admission includes all art supplies. 
+ Register by scanning the QR code or RSVP by email to rhonel@chezrhonel.co
+ m.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:24d3b82baa67@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261215T190000
+DTEND;TZID=America/Los_Angeles:20261215T210000
+SUMMARY:Bar Bingo at Danny Coyle’s
+LOCATION:Danny Coyle’s\, 668 Haight St\, San Francisco
+URL:https://ma.to/event/bar-bingo-at-danny-coyles-15-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/bar-bingo-at-danny-coyle
+ s-15-dec-2026\n\nBar Bingo takes place Tuesdays from 7 to 9 pm at Danny C
+ oyle’s\, with prizes every round and plenty of off-color jokes. The bar
+  is at 668 Haight St\, near Pierce St in the Lower Haight.
+END:VEVENT
+END:VCALENDAR

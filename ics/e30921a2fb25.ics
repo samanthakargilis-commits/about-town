@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e30921a2fb25@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261218T210000
+DTEND;TZID=America/Los_Angeles:20261219T030000
+SUMMARY:SABO x 20 Yrs of Sol Selectas\, 360 Experience x Open 2 Close By S
+ ET & Safra
+LOCATION:Public Works SF\, 161 Erie St\, san francisco\, CA 94103 san fran
+ cisco\, san francisco
+URL:https://www.eventbrite.com/e/sabo-x-20-yrs-of-sol-selectas-360-experie
+ nce-x-open-2-close-by-set-safra-tickets-2004692586491
+DESCRIPTION:Weird & unusual\nhttps://www.eventbrite.com/e/sabo-x-20-yrs-of
+ -sol-selectas-360-experience-x-open-2-close-by-set-safra-tickets-20046925
+ 86491\n\nSABO plays all night at Public Works to celebrate 20 years of So
+ l Selectas. 9PM to 3AM. 360 experience presented by SET Underground & Saf
+ ra.
+END:VEVENT
+END:VCALENDAR

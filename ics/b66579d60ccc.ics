@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b66579d60ccc@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T220000
+SUMMARY:Psychedelic Community Party
+LOCATION:Live Worms Gallery\, 1345 Grant Avenue\, San Francisco\, San Fran
+ cisco
+URL:https://ma.to/event/psychedelic-community-holiday-party-12-dec-2026-1
+DESCRIPTION:Art + Writing\nhttps://ma.to/event/psychedelic-community-holid
+ ay-party-12-dec-2026-1\n\nThe second annual Psychedelic Community Holiday
+  Party brings the Bay Area psychedelic community together for a festive e
+ vening. Activists\, educators\, artists\, therapists\, researchers\, chur
+ ch members\, psychonauts and curious minds can meet\, discover local orga
+ nizations\, exchange ideas and reconnect. The Albino Mushroom Gift Giveaw
+ ay is a White Elephant-style exchange: participants bring a wrapped g
+END:VEVENT
+END:VCALENDAR

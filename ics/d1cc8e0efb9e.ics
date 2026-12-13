@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d1cc8e0efb9e@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261216T190000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:Abominable Film Screening
+LOCATION:Church of Mother Gong / Live Worms Gallery\, 1345 Grant Avenue\, 
+ North Beach\, San Francisco\, San Francisco
+URL:https://ma.to/event/abominable-film-screening-16-dec-2026
+DESCRIPTION:Camp & Halloween + Art\nhttps://ma.to/event/abominable-film-sc
+ reening-16-dec-2026\n\nA free screening of Abominable (2006)\, directed b
+ y Ryan Schifrin\, presented as another edition of a monthly film series. 
+ The creature feature combines the Bigfoot legend with suspense\, old-scho
+ ol practical effects and B-movie horror\, following an isolated mountain 
+ cabin\, a mysterious creature and a man trying to convince others of what
+  he has witnessed. Admission is free.
+END:VEVENT
+END:VCALENDAR

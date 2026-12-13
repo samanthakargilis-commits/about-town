@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d8c7ca75bdb4@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T183000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Fantasy on Ice Holiday Show
+LOCATION:Yerba Buena Ice Arena\, San Francisco
+URL:https://ma.to/event/fantasy-on-ice-holiday-show-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/fantasy-on-ice-holiday-s
+ how-12-dec-2026\n\nYerba Buena Ice Arena presents Fantasy on Ice\, the 20
+ 26 Holiday Ice Show\, an evening of holiday ice skating performances. It 
+ takes place Saturday\, December 12\, 2026\, from 6:30 to 9:00 p.m. Space 
+ is limited\, and tickets are selling fast.
+END:VEVENT
+END:VCALENDAR

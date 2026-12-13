@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7ae1ff2ec039@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261217T200000
+DTEND;TZID=America/Los_Angeles:20261217T230000
+SUMMARY:The Polish Ambassador | Live @ The Independent\, San Francisco
+LOCATION:The Independent\, 628 Divisadero St San Francisco\, San Francisco
+URL:https://partiful.com/e/RBZg23JeByd03xeZprey
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/RBZg23JeByd03xeZprey\
+ n\nThe Polish Ambassador live at The Independent in San Francisco on Thur
+ sday\, December 17. With special guests Elysian Moon. 🎶 Electronic 
+ 🎤 500-capacity room 🎟️ You need a ticket from TicketWeb to get in
+ . RSVP here to get a reminder before the show and see who's going.
+END:VEVENT
+END:VCALENDAR

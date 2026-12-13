@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7bad1df06fd4@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:The Importance of Being Earnest
+LOCATION:Victoria Theatre\, San Francisco
+URL:https://ma.to/event/the-importance-of-being-earnest-12-dec-2026
+DESCRIPTION:Gay / queer + Theatre\nhttps://ma.to/event/the-importance-of-b
+ eing-earnest-12-dec-2026\n\nBard Theatre presents The Importance of Being
+  Earnest at the historic Victoria Theatre in San Francisco. Oscar Wilde
+ ’s Victorian England setting is reimagined through the queer and artist
+ ic subcultures of 1980s Thatcher-era England\, drawing on androgynous gla
+ m rock and flamboyant gender rebels such as the New Romantics. The stagin
+ g highlights the queerness of the classic text with unconventional g
+END:VEVENT
+END:VCALENDAR

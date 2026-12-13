@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1d4c24dddc5f@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Loaded Kettle Chip Pop-Up
+LOCATION:Capo’s\, San Francisco\, San Francisco
+URL:https://ma.to/event/loaded-kettle-chip-pop-up-12-dec-2026-1
+DESCRIPTION:New in your area\nhttps://ma.to/event/loaded-kettle-chip-pop-u
+ p-12-dec-2026-1\n\nThe first Loaded kettle chip restaurant pop-up takes o
+ ver Capo’s in San Francisco for a few hours\, serving four different re
+ cipes. RSVP and preorder are offered.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2fb704a1c376@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Moving Van Live with Guests
+LOCATION:Up The Creek Records\, 2042 Mt Diablo Blvd\, Walnut Creek\, CA\, 
+ Walnut Creek
+URL:https://ma.to/event/moving-van-live-with-guests-12-dec-2026
+DESCRIPTION:Walnut Creek\nhttps://ma.to/event/moving-van-live-with-guests-
+ 12-dec-2026\n\nMoving Van\, Bad Camper and Bruised Banana perform live at
+  Up The Creek Records from 6:00 to 9:00 PM. Moving Van features Alise Bra
+ dford on vocals\, Josh Clouse on guitar\, Ian Carlton on keys\, Kobe Tabu
+ linar on bass and Liam McKay on drums\, playing groove-driven music with 
+ influences including Vulfpeck\, Hiatus Kaiyote and Sly and the Family Sto
+ ne. Bad Camper is a five-piece SF Bay Area band led by h
+END:VEVENT
+END:VCALENDAR

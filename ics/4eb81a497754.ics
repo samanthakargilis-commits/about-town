@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4eb81a497754@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261216T193000
+DTEND;TZID=America/Los_Angeles:20261216T213000
+SUMMARY:The Queen's Cartoonists Holiday
+LOCATION:Miner Auditorium\, SFJAZZ Center\, San Francisco
+URL:https://ma.to/event/the-queens-cartoonists-holiday-16-dec-2026
+DESCRIPTION:Comedy + Concerts\nhttps://ma.to/event/the-queens-cartoonists-
+ holiday-16-dec-2026\n\nThe Queen's Cartoonists return to SFJAZZ for a hol
+ iday show featuring a multi-national sextet led by pianist Joel Pierson. 
+ They perform intricate\, note-for-note scores live and synchronized to sc
+ reenings of classic animated shorts from the 1930s through the 1950s and 
+ contemporary cult favorites. The program includes works by Duke Ellington
+ \, Carl Stalling\, Raymond Scott\, Mozart and Rossini\, alongsi
+END:VEVENT
+END:VCALENDAR

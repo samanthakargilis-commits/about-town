@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dd6f34294ed5@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T150000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+SUMMARY:Santacon at Casanova
+LOCATION:Casanova Cocktail Lounge\, 527 Valencia St\, San Francisco\, CA 9
+ 4110\, San Francisco
+URL:https://ma.to/event/santacon-at-casanova-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/santacon-at-casanova-12-
+ dec-2026\n\nCasanova opens at 3 pm for Santacon festivities and the Very 
+ Merry Valencia Merchant Walk during the holiday season. The lounge is 21 
+ and older.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bed2a1fff718@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261219T160000
+DTEND;TZID=America/Los_Angeles:20261219T220000
+SUMMARY:Ugly Sweater Pub Crawl San Francisco - Sweatercon
+LOCATION:Mayes Oyster House\, 1233 Polk Street\, San Francisco\, CA 94109 
+ San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/ugly-sweater-pub-crawl-san-francisco-swea
+ tercon-tickets-1983633154162
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/ugly-sweater-pu
+ b-crawl-san-francisco-sweatercon-tickets-1983633154162\n\nThe Official Sa
+ n Francisco Ugly Sweater Pub Crawl. Celebrate the Holidays with cheap dri
+ nks\, DJs and more.
+END:VEVENT
+END:VCALENDAR

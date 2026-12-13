@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2274ac49e97f@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261213T130000
+DTEND;TZID=America/Los_Angeles:20261213T153000
+SUMMARY:Handbuilding Class: Sunday
+LOCATION:uncle paul’s ceramics\, San Francisco
+URL:https://ma.to/event/handbuilding-class-sunday-2026-12-13
+DESCRIPTION:Craft\nhttps://ma.to/event/handbuilding-class-sunday-2026-12-1
+ 3\n\nBeginner-friendly handbuilding class in a six-week November/December
+  session. The Sunday section meets weekly from November 8 through Decembe
+ r 13\, 1–3:30 pm. Participants can make gifts for the holidays. Almost 
+ all class spots across the November/December session are sold out\; sign-
+ up is open.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ba3870dfddd9@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T100000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+SUMMARY:Farewell Function
+LOCATION:1220 Harbor Bay Pkwy\, Alameda\, CA\, Alameda
+URL:https://ma.to/event/farewell-function-13-dec-2026
+DESCRIPTION:Alameda\nhttps://ma.to/event/farewell-function-13-dec-2026\n\n
+ Farewell Function combines a final farewell gathering with a warehouse sa
+ le offering deep discounts. It takes place at 1220 Harbor Bay Pkwy in Ala
+ meda on Sunday\, December 13\, from 10 AM to 4 PM. The gathering is an in
+ -person send-off with stories and a chance to take home a piece of the Cl
+ ub. RSVP is required.
+END:VEVENT
+END:VCALENDAR

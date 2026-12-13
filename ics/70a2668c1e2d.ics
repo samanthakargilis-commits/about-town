@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:70a2668c1e2d@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261212T170000
+DTEND;TZID=America/Los_Angeles:20261212T213000
+SUMMARY:SF Neo-Futurists: Best of The Infinite Wrench 2026
+LOCATION:Z Space's Steindler Stage\, 450 Florida St.\, San Francisco\, CA\
+ , San Francisco
+URL:https://sf.funcheap.com/sf-neo-futurists-best-of-the-infinite-wrench-2
+ 026-dec-11-12/
+DESCRIPTION:Theatre + Weird & unusual · A yearly tradition\nhttps://sf.fu
+ ncheap.com/sf-neo-futurists-best-of-the-infinite-wrench-2026-dec-11-12/\n
+ \nZ Below hosts The Infinite Wrench: Best of 2026\, a one-hour program of
+  30 short plays by the SF Neo-Futurists. The company's best plays of the 
+ year return for this edition. The Infinite Wrench has been performed on F
+ ridays and Saturdays since 2013. Tickets are available\, and the organize
+ rs expect the show to sell out.
+END:VEVENT
+END:VCALENDAR

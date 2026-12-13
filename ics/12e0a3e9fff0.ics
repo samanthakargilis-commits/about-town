@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:12e0a3e9fff0@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T100000
+DTEND;TZID=America/Los_Angeles:20261213T150000
+SUMMARY:Friends With Benedicts Pop Up
+LOCATION:570 Green Street\, 570 Green Street\, North Beach\, SF\, San Fran
+ cisco
+URL:https://ma.to/event/friends-with-benedicts-pop-up-13-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/friends-with-benedicts-p
+ op-up-13-dec-2026\n\nFriends With Benedicts Pop Up serves its themed brun
+ ch on Sunday\, Dec 13\, from 10 AM to 3 PM at 570 Green Street in North B
+ each\, San Francisco. It is closed Saturday\, Dec 12. Reservations are av
+ ailable.
+END:VEVENT
+END:VCALENDAR

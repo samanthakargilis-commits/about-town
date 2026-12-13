@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fedbffa92d79@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261213T000000
+DTEND;TZID=America/Los_Angeles:20261213T020000
+SUMMARY:Phoebe Bridgers’ Lost Weekend
+LOCATION:California Academy of Sciences — Morrison Planetarium\, San Fra
+ ncisco
+URL:https://ma.to/event/phoebe-bridgers-lost-weekend-13-dec-2026-1
+DESCRIPTION:Theatre + Museum exhibits\nhttps://ma.to/event/phoebe-bridgers
+ -lost-weekend-13-dec-2026-1\n\nReturning after its original August run\, 
+ the hour-long\, phone-free Lost Weekend Planetarium Experience at the Cal
+ ifornia Academy of Sciences pairs the full album with immersive night-sky
+  visuals by photographer Babak Tafreshi\, projected across Morrison Plane
+ tarium’s dome. It is a listening experience\, not a live performance by
+  Phoebe Bridgers. Tickets are available through @calacademy.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c6e86ecfd439@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261214T180000
+DTEND;TZID=America/Los_Angeles:20261214T200000
+SUMMARY:Cacao and Clay Vision Boards
+LOCATION:Artillery AG Pottery Studio\, San Francisco
+URL:https://ma.to/event/cacao-and-clay-vision-boards-14-dec-2026
+DESCRIPTION:Craft\nhttps://ma.to/event/cacao-and-clay-vision-boards-14-dec
+ -2026\n\nPart of Artillery AG's Rituals with Clay series\, this session p
+ airs cacao with clay work for seasonal reflection\, with participants sha
+ ping vision boards for the season ahead. The studio's Rituals with Clay p
+ rogramme also includes the Shaping Rituals pottery offering for reflectio
+ n. Monday\, Dec 14 at 6pm.
+END:VEVENT
+END:VCALENDAR

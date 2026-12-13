@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ff9049b47906@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261213T110000
+DTEND;TZID=America/Los_Angeles:20261213T170000
+SUMMARY:Holiday Art Fair at Pier 27
+LOCATION:Pier 27\, San Francisco\, San Francisco
+URL:https://ma.to/event/holiday-art-fair-at-pier-27-13-dec-2026
+DESCRIPTION:Fairs & festivals + Art\nhttps://ma.to/event/holiday-art-fair-
+ at-pier-27-13-dec-2026\n\nVibe Artisan Markets hosts a free indoor holida
+ y art fair at Pier 27 from 11am to 5pm\, with 125+ artists\, a DJ and a c
+ ocktail bar. The first 25 people each day receive a swag bag.
+END:VEVENT
+END:VCALENDAR

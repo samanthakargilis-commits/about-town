@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d3e368faba48@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261215T210000
+DTEND;TZID=America/Los_Angeles:20261215T230000
+SUMMARY:Film Class: Love Lies Bleeding
+LOCATION:Mother\, 3079 16th St\, San Francisco\, San Francisco
+URL:https://ma.to/event/film-class-love-lies-bleeding-15-dec-2026-1
+DESCRIPTION:New in your area\nhttps://ma.to/event/film-class-love-lies-ble
+ eding-15-dec-2026-1\n\nScreening in Mother Film Class's December series S
+ apphics in Sports. Jackie (Katy O'Brian)\, a bodybuilder passing through 
+ town and training for a Vegas competition\, is thrust into the dangerous 
+ plot of a violent crime family when she falls into a steamy romance with 
+ her trainer\, reclusive gym manager Lou (Kristen Stewart). The film start
+ s at 9pm at Mother in San Francisco's Mission District. Entry
+END:VEVENT
+END:VCALENDAR

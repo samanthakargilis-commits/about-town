@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f19f21c9e7ec@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T130000
+DTEND;TZID=America/Los_Angeles:20261213T170000
+SUMMARY:eggcorn ~ Meredith Edgar ~ Minor Birds
+LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, Californi
+ a 94107\, United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6aea982f5c15a40001cee145
+DESCRIPTION:New in your area\nhttps://dice.fm/event/6aea982f5c15a40001cee1
+ 45\n\nSpend your afternoon with this talented roster of incredible voices
+  and studied musicians\; eggcorn headlines\, Meredith Edgar supports and 
+ Minor Birds open. The Bottom of the Hill does not use QR codes for entry.
+  You must present a valid photo ID that matches the name on your DICE tic
+ ket to enter. All ticket transfers must be completed through the DICE app
+  before the transfer deadline. Instructions
+END:VEVENT
+END:VCALENDAR

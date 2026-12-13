@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d957a09c5b2e@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261213T000000
+SUMMARY:TUMBAO: Salsa Rueda & Party
+LOCATION:Dragon Gate Oakland\, 1 Franklin Street\, Oakland\, Oakland
+URL:https://ma.to/event/tumbao-salsa-rueda-class-12-dec-2026
+DESCRIPTION:Dance nights · Oakland\nhttps://ma.to/event/tumbao-salsa-rued
+ a-class-12-dec-2026\n\nOpening event for TUMBAO at Dragon Gate Oakland in
+  Jack London Square\, featuring a wooden dance floor\, bar and food. Pabl
+ o Dinámico leads a salsa rueda dance class at 7pm ($15)\, followed by a 
+ timba and reparto dance party with DJ JuanLove from 8pm to midnight ($10)
+ . Taiwanese and Chinese dinner menu available before the dancing. Secure 
+ parking is available at Jack London Square for $3 per hour wit
+END:VEVENT
+END:VCALENDAR

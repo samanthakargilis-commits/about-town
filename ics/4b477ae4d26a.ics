@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4b477ae4d26a@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T140000
+SUMMARY:SantaCon Day Party
+LOCATION:Providence SF\, 1351 Polk St\, San Francisco\, San Francisco
+URL:https://ma.to/event/santacon-after-party-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/santacon-after-party-12-
+ dec-2026\n\nSantaCon Day Party is the Saturday daytime edition of SantaCo
+ n Weekend at Providence SF\, running from noon to late. The event feature
+ s a day-to-night celebration following the SantaCon bar crawl on Polk St.
+  The celebration includes a day party starting at 12 PM with six DJs\, fo
+ llowed by a night party starting at 9 PM with three additional DJs. Nine 
+ DJs total. 21+ only. Santa costumes and drinks ar
+END:VEVENT
+END:VCALENDAR

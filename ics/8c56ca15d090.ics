@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8c56ca15d090@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T120000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+SUMMARY:Mahjong and Eats at Volcano Kimchi
+LOCATION:Volcano Kimchi\, 1074 Illinois St at 22nd\, San Francisco
+URL:https://ma.to/event/mahjong-and-eats-at-volcano-kimchi-13-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/mahjong-and-eats-at-volc
+ ano-kimchi-13-dec-2026\n\nMo Pai Mahjong Club's event is an intimate afte
+ rnoon of mahjong paired with Hong Kong and Taiwanese comfort food at Volc
+ ano Kimchi's Dogpatch hub in San Francisco. The tableside tasting is a co
+ llaboration with LauLauMeow and Oramasama of @pengyousf. The ticket inclu
+ des a dedicated indoor playing seat (16 spots total)\, a curated five-cou
+ rse tasting menu and drink pairing served during gameplay\, and
+END:VEVENT
+END:VCALENDAR

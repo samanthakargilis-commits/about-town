@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af06f3f0cda6@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261231T203000
+DTEND;TZID=America/Los_Angeles:20261231T223000
+SUMMARY:Midnight at the Mark: 100 Years Above San Francisco | NYE 2026
+LOCATION:Top of the Mark\, 999 California Street\, San Francisco\, CA 9410
+ 8 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/midnight-at-the-mark-100-years-above-san-
+ francisco-nye-2026-tickets-2003320597836
+DESCRIPTION:Thursday evening\nhttps://www.eventbrite.com/e/midnight-at-the
+ -mark-100-years-above-san-francisco-nye-2026-tickets-2003320597836\n\nCel
+ ebrate 100 years of the Mark Hopkins this New Year’s Eve with Champagne
+ \, a luxury Centennial buffet\, vinyl DJ\, dancing & skyline views.
+END:VEVENT
+END:VCALENDAR

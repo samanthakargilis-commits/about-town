@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d0c8f4fc6a48@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T100000
+DTEND;TZID=America/Los_Angeles:20261213T120000
+SUMMARY:Vegan Sushi Making Class
+LOCATION:Aedan Koji Kitchen\, 613 York St.\, San Francisco\, San Francisco
+URL:https://ma.to/event/vegan-sushi-making-class-13-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/vegan-sushi-making-class
+ -13-dec-2026\n\nA hands-on class with Breakthrough Sushi covering three s
+ tyles: Chumaki Sushi Roll (salmon\, mango\, cucumber)\, Dungeness Crab Te
+ maki\, and traditional Nigiri. Participants make two Japanese-inspired co
+ cktails: a Shiso Mojito and a Seaside Gin & Cucumber Cocktail. The experi
+ ence finishes with a guided tasting of Gold Bar Black Double Cask Bourbon
+ . The event takes place on Treasure Island with views o
+END:VEVENT
+END:VCALENDAR

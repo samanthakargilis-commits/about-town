@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4f62a119a509@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261214T120000
+DTEND;TZID=America/Los_Angeles:20261214T150000
+SUMMARY:Wheelchair Accessory Workshop
+LOCATION:GOAT Space\, San Francisco
+URL:https://ma.to/event/wheelchair-accessory-workshop-14-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/wheelchair-accessory-wor
+ kshop-14-dec-2026\n\nA hands-on workshop on making and installing wheelch
+ air accessories. Participants can explore a range of accessories and atta
+ chment methods\, try their hand at the work\, and get help designing some
+ thing useful and figuring out how to install it. Examples include lights\
+ , cane holders and pouches.
+END:VEVENT
+END:VCALENDAR

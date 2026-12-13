@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1b8c1ed43ee5@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261213T100000
+DTEND;TZID=America/Los_Angeles:20261213T140000
+SUMMARY:East Bay Holiday Market
+LOCATION:Studio 26\, 5303 Claremont Ave\, Oakland\, Oakland
+URL:https://ma.to/event/east-bay-holiday-market-13-dec-2026
+DESCRIPTION:Fairs & festivals + Big Bay Area traditions · Oakland\nhttps:
+ //ma.to/event/east-bay-holiday-market-13-dec-2026\n\nThe East Bay Open St
+ udios & Holiday Market brings local vendors to Studio 26 for a holiday sh
+ opping event. Art\, clothes\, vintage goods\, handmade gifts and ornament
+  making are part of the market. It runs Sunday\, December 13\, from 10am 
+ to 2pm.
+END:VEVENT
+END:VCALENDAR

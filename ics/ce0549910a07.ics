@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ce0549910a07@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T100000
+DTEND;TZID=America/Los_Angeles:20261213T120000
+SUMMARY:Adult Nicaraguan Folk Dance Class
+LOCATION:Studio Aura\, 2141 Mission St.\, San Francisco\, CA 94110\, San F
+ rancisco
+URL:https://ma.to/event/adult-nicaraguan-folk-dance-class-13-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/adult-nicaraguan-folk-da
+ nce-class-13-dec-2026\n\nAdult Nicaraguan folk dance class at Studio Aura
+ \, held Sundays at 10:00 AM as part of preparations for the annual produc
+ tion of El Güegüense. Dancers of all experience levels are welcome to l
+ earn\, meet others and take part in the production. Information is availa
+ ble at (415) 871-4613.
+END:VEVENT
+END:VCALENDAR

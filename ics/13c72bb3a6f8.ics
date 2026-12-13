@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:13c72bb3a6f8@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:Dult\, Dear Someone\, Tree Eater Live
+LOCATION:Sub Rosa\, Santa Cruz\, San Francisco
+URL:https://ma.to/event/dult-dear-someone-tree-eater-live-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/dult-dear-someone-tree-e
+ ater-live-12-dec-2026\n\nLive show at Sub Rosa in Santa Cruz with Dult\, 
+ Dear Someone\, Tree Eater and Slow Blink. Doors open at 6:30pm and the ba
+ nds start at 7:00pm. The show is NOTAFLOF — no one turned away for lack
+  of funds — and Sub Rosa is a dry space\; guests are asked to respect t
+ he space and each other.
+END:VEVENT
+END:VCALENDAR

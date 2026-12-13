@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bb0084c41c52@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261212T213000
+DTEND;TZID=America/Los_Angeles:20261212T233000
+SUMMARY:Shake Body: Naughty List – Afrobeats & Amapiano Party
+LOCATION:The Valencia Room\, 647 Valencia St\, San Francisco\, CA 94110\, 
+ San Francisco
+URL:https://sf.funcheap.com/shake-body-naughty-list-afrobeats-amapiano-par
+ ty/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/shake-body-naughty-l
+ ist-afrobeats-amapiano-party/\n\nSantaCon night\, SHAKE BODY style. Pull 
+ up to The Valencia Room in a Santa hat and get in free before 9:30PM with
+  a free RSVP on Eventbrite. SHAKE BODY is one of the Bay Area’s biggest
+  Afrobeats parties\, from the crew that’s had Davido and Ayra ...
+END:VEVENT
+END:VCALENDAR

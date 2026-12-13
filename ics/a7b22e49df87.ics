@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a7b22e49df87@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261216T180000
+DTEND;TZID=America/Los_Angeles:20261216T193000
+SUMMARY:Velvet Underground History Talk
+LOCATION:San Francisco Public Library\, Main Library\, San Francisco
+URL:https://ma.to/event/velvet-underground-history-talk-16-dec-2026
+DESCRIPTION:Weird & unusual + Discourse\nhttps://ma.to/event/velvet-underg
+ round-history-talk-16-dec-2026\n\nRock historian and author Richie Unterb
+ erger explores The Velvet Underground through rare audio recordings\, arc
+ hival film clips and stories of Lou Reed\, John Cale\, Nico\, Sterling Mo
+ rrison and Maureen Tucker. The program celebrates the release of his book
+  #DoWhatYouFearMost: The History of the Velvet Underground\, and signed b
+ ooks are available for purchase. The talk runs 6–7:30 p.m. in the Koret
+  Au
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:14ba037aecfb@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261215T193000
+DTEND;TZID=America/Los_Angeles:20261215T213000
+SUMMARY:Tom’s Trivia at Flying Pig SF
+LOCATION:Flying Pig SF\, 433 South Van Ness\, San Francisco\, CA 94103\, S
+ an Francisco
+URL:https://ma.to/event/toms-trivia-at-flying-pig-sf-15-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/toms-trivia-at-flying-pi
+ g-sf-15-dec-2026\n\nTom hosts his second-to-last trivia of the year at Fl
+ ying Pig SF\, with five rounds of questions. The Tuesday session runs fro
+ m 7:30 to 9:30 p.m. The following week brings the final edition. The bar 
+ serves beers and food and has a pool table.
+END:VEVENT
+END:VCALENDAR

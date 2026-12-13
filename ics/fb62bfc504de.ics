@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fb62bfc504de@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:Learn to dance: Lindy Hop🎄Holiday [Soul]stice Edition
+LOCATION:Upcider\, 1160 Polk St San Francisco\, San Francisco
+URL:https://partiful.com/e/X5qJHDYmVDbjLwdysorY
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/X5qJHDYmVDbjLwdysorY\
+ n\nCome swing dressed as Santa (or seasonally appropriate) for The FINAL 
+ class in December — and 2026! 🎅❄️ FREE Beginner Drop-In Lesson f
+ rom 7:00 to 8:00 p.m - especially for those who have never danced before 
+ but want to dip their toes :) Get ahead of your New Year’s Resolution! 
+ Join us for a night of dancin’ at the fabulous DecoDance bar ✨ Where 
+ we do a throwback swing dance style (Lindy Hop) to a 
+END:VEVENT
+END:VCALENDAR

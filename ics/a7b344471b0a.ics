@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a7b344471b0a@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261218T130000
+DTEND;TZID=America/Los_Angeles:20261218T180000
+SUMMARY:Coffee with Winston & Chick
+LOCATION:Red Door Coffee at 111 Minna\, San Francisco
+URL:https://ma.to/event/coffee-with-winston-chick-18-dec-2026
+DESCRIPTION:Museum exhibits + Art\nhttps://ma.to/event/coffee-with-winston
+ -chick-18-dec-2026\n\nJoin Winston & Chick at Red Door Coffee inside 111 
+ Minna Gallery for coffee\, conversation\, and a look at the final hours o
+ f the Bat Show. Those who stay after 4 PM can help bring down the exhibit
+ ion. This session provides a quieter atmosphere during the takedown proce
+ ss.
+END:VEVENT
+END:VCALENDAR

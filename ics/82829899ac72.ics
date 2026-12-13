@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:82829899ac72@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261227T100000
+DTEND;TZID=America/Los_Angeles:20261227T120000
+SUMMARY:LGBTQ+ Singles Museum of Illisions (San Francisco)
+LOCATION:Museum of Illusions San Francisco\, 735 Market St\, San Francisco
+ \, CA 94103\, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/together-date-and-friends/events/317772666/
+DESCRIPTION:Gay / queer + Museum exhibits\nhttps://www.meetup.com/together
+ -date-and-friends/events/317772666/\n\n## An **LGBTQ+ Singles Museum of I
+ llusions day in San Francisco**! Meet cool LGBTQ+ singles while exploring
+  mind-bending illusions and having a blast together! $27 for tickets to t
+ his museum. I can get that discount if I get a group to join. Experience 
+ a unique and exciting in-person event at the **Museum of Illusions San Fr
+ ancisco** on **December 27\, 2026 at 10:00 AM.** This gathering is a fant
+ as
+END:VEVENT
+END:VCALENDAR

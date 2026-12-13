@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:30d428f2abb8@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261213T000000
+DTEND;TZID=America/Los_Angeles:20261213T020000
+SUMMARY:Oakland Coffee Market
+LOCATION:Oakland\, CA\, Oakland
+URL:https://ma.to/event/oakland-coffee-market-13-dec-2026
+DESCRIPTION:Oakland\nhttps://ma.to/event/oakland-coffee-market-13-dec-2026
+ \n\nOakland Coffee Market takes place on December 13. Grand Coffee\, whic
+ h grew out of a small café in San Francisco's Mission District and has i
+ ts roastery in West Oakland\, will be there with a rotating lineup of cof
+ fees. The market brings coffee tasting\, shopping and the chance to meet 
+ the people behind it. Tickets are available.
+END:VEVENT
+END:VCALENDAR

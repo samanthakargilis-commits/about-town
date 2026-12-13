@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4f61ffa7ba23@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T180000
+DTEND;TZID=America/Los_Angeles:20261212T220000
+SUMMARY:Fake Melody at Ula Restaurant
+LOCATION:Ula Restaurant\, San Francisco
+URL:https://ma.to/event/fake-melody-at-ula-restaurant-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/fake-melody-at-ula-resta
+ urant-12-dec-2026\n\nDec 12 · San Francisco. Fake Melody performs swing\
+ , bebop and blues at Ula Restaurant. When Saturday\, 12 December 18:00–
+ 22:00 · America/Los_Angeles Add to Calendar Add to Calendar Also on Sat 
+ 19 Dec 18:00 Sat 26 Dec 18:00 About Fake Melody performs swing\, bebop an
+ d blues at Ula Restaurant. Organisers and promoters Fake Melody Where Ula
+  Restaurant \, San Francisco Open in Google Maps
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8967c51cfcd8@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261219T100000
+DTEND;TZID=America/Los_Angeles:20261219T130000
+SUMMARY:Guided Walk at Glen Canyon Park
+LOCATION:George Christopher Playground\, 5210 Diamond Heights Boulevard\, 
+ San Francisco
+URL:https://ma.to/event/guided-walk-at-glen-canyon-park-19-dec-2026
+DESCRIPTION:Animals\nhttps://ma.to/event/guided-walk-at-glen-canyon-park-1
+ 9-dec-2026\n\nA free guided walk through Glen Canyon Park led as part of 
+ the San Francisco Recreation & Parks Canyons\, Paths & Promenades program
+ . The beginner-friendly route introduces the canyon's plants and wildlife
+  and is open to all ages. The walk meets at George Christopher Playground
+ \, 5210 Diamond Heights Boulevard\, behind Safeway. The trail includes st
+ airs and uneven ground\, so strollers are not recomme
+END:VEVENT
+END:VCALENDAR

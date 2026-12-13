@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:24dee7c78846@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T160000
+DTEND;TZID=America/Los_Angeles:20261212T220000
+SUMMARY:Winter Soulstice '26
+LOCATION:Oakland\, CA\, Oakland
+URL:https://ma.to/event/winter-soulstice-26-12-dec-2026
+DESCRIPTION:Dance nights · Oakland\nhttps://ma.to/event/winter-soulstice-
+ 26-12-dec-2026\n\nWinter Soulstice '26 is a day-to-night all-vinyl dance 
+ party spanning boogie\, soul\, house\, funk and related sounds. The lineu
+ p features DJs qweentexture (aka tsundrea)\, seankwo\, piscespace and luc
+ as.on.wax\, with sound by brplspkr and food by pigandpupfriends. The even
+ t runs 4–10 PM. Presale tickets are $15\; admission at the door is $20.
+  Space is limited. NOTAFLOF: no one turned away for lack of fu
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e22c617b3fc3@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261212T000000
+DTEND;TZID=America/Los_Angeles:20261212T020000
+SUMMARY:Saturday Supper: Jambalaya
+LOCATION:Louie's Bar\, 55 Stevenson St\, SF CA\, San Francisco
+URL:https://ma.to/event/saturday-supper-jambalaya-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/saturday-supper-jambalay
+ a-12-dec-2026\n\nLouie's Bar hosts a Saturday Supper built around a heart
+ y bowl of jambalaya with chicken\, shrimp\, andouille sausage\, peppers a
+ nd onions in lobster stock\, served with a glass of J. Lohr Hilltop Caber
+ net. It is one of two Saturday Suppers on the calendar in December 2026\,
+  alongside a December 19 surf-and-turf supper. The bar is closed for a pr
+ ivate party on December 5 and takes a Christmas break on 
+END:VEVENT
+END:VCALENDAR

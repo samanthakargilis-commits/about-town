@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6ff872189641@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:Free Live Trivia at The Blue Light
+LOCATION:The Blue Light\, 1979 Union\, San Francisco
+URL:https://ma.to/event/free-live-trivia-at-the-blue-light-17-dec-2026-1
+DESCRIPTION:Thursday evening\nhttps://ma.to/event/free-live-trivia-at-the-
+ blue-light-17-dec-2026-1\n\nFree live trivia runs every Thursday from 7 t
+ o 9 pm at The Blue Light. The pub quiz offers prizes and swag\, and entry
+  is free. The Blue Light is at 1979 Union.
+END:VEVENT
+END:VCALENDAR

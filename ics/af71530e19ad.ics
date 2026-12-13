@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af71530e19ad@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T210000
+SUMMARY:The Third Annual Salinas Toy Drive
+LOCATION:The Beerded Bean\, San Francisco
+URL:https://ma.to/event/the-third-annual-salinas-toy-drive-12-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/the-third-annual-salinas
+ -toy-drive-12-dec-2026\n\nThe third annual Salinas Toy Drive features Dec
+ ades In\, Wolf King\, Phonebooth and Hopeless Samaritan\, with more acts 
+ to be announced. Doors open at 6pm and music begins at 7pm. Admission is 
+ $5 with a sealed toy or $15 without. Food is provided by Vegan Donuts 831
+ . The event is all ages and takes place at The Beerded Bean in Salinas.
+END:VEVENT
+END:VCALENDAR

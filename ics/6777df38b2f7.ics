@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6777df38b2f7@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T140000
+SUMMARY:SantaCon Block Party
+LOCATION:The Merriest Bar at Shotski’s\, 239 Kearny St\, San Francisco\,
+  San Francisco
+URL:https://ma.to/event/santacon-on-claude-lane-12-dec-2026-1
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/santacon-on-claude-lane
+ -12-dec-2026-1\n\nThe Merriest Bar at Shotski’s Alpine Lodge hosts a Sa
+ ntaCon block party on Claude Lane. Enjoy holiday cocktails\, a claw machi
+ ne\, festive lodge decor\, and food by Andrea Lobo Catering\, including e
+ mpanadas. DJs Cutz!\, Mojo\, Jae Coca and CShay take over from 1PM. Santa
+  suits are encouraged\, elf ears are accepted and Grinch energy is tolera
+ ted. Doors open at 12PM. Entry at 239 Kearny St. Walk-ins only
+END:VEVENT
+END:VCALENDAR

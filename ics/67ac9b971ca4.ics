@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:67ac9b971ca4@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261214T000000
+DTEND;TZID=America/Los_Angeles:20261214T020000
+SUMMARY:Criminal with Phoebe Judge
+LOCATION:Bimbo's 365 Club\, San Francisco
+URL:https://ma.to/event/criminal-phoebe-judge-14-dec-2026
+DESCRIPTION:Writing\nhttps://ma.to/event/criminal-phoebe-judge-14-dec-2026
+ \n\nCriminal presents Don't Worry with Phoebe Judge at Bimbo's 365 Club. 
+ Phoebe Judge\, host and co-creator of the podcast Criminal\, comes to the
+  club for a live show. Expect the same curiosity and storytelling that ma
+ de the podcast a staple. This show is sold out.
+END:VEVENT
+END:VCALENDAR

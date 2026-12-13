@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d5d1ef0c8668@bay-events
+DTSTAMP:20261213T053219Z
+DTSTART;TZID=America/Los_Angeles:20261213T110000
+DTEND;TZID=America/Los_Angeles:20261213T200000
+SUMMARY:Winter Walk
+LOCATION:Maiden Lane\, Union Square\, San Francisco\, CA\, San Francisco
+URL:https://ma.to/event/san-franciscos-winter-walk-13-dec-2026
+DESCRIPTION:Craft + Fairs & festivals\nhttps://ma.to/event/san-franciscos-
+ winter-walk-13-dec-2026\n\nWinter Walk Presented by JPMorganChase is a ho
+ liday market on Maiden Lane in Union Square featuring more than 20 local 
+ vendors\, wooden chalets\, seasonal food\, drinks\, and live entertainmen
+ t. It runs December 9–27\, 2026. The market features the Patchwork Show
+  with rotating local makers and holiday gifts. On December 13\, the marke
+ t is open 11 AM–8 PM\; regular hours are Monday–Wednesday 11 AM–7 P
+ M an
+END:VEVENT
+END:VCALENDAR

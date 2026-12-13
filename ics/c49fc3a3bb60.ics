@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c49fc3a3bb60@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20270101T140000
+DTEND;TZID=America/Los_Angeles:20270101T170000
+SUMMARY:SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)
+LOCATION:All Over San Francisco\, San Francisco\, CA
+URL:https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-
+ 2026-2027-6/
+DESCRIPTION:A yearly tradition\nhttps://sf.funcheap.com/sfs-20th-annual-ci
+ ty-wide-kwanzaa-celebration-2026-2027-6/\n\nThe Village Project\, in coll
+ aboration with eleven community businesses & community organizations\, wi
+ ll present its 20th Anniversary Kwanzaa Celebration City in San Francisco
+ . The celebration is seven days of free events throughout the city to cel
+ ebrate the seven principles (Nguzo Saba) of Kwanzaa. There will ...
+END:VEVENT
+END:VCALENDAR

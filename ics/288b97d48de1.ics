@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:288b97d48de1@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261216T180000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:LitLounge: Holiday Bedtime Stories
+LOCATION:Saint Joseph's Arts Society\, 1401 Howard Street\, San Francisco
+URL:https://ma.to/event/litlounge-holiday-bedtime-stories-16-dec-2026
+DESCRIPTION:Reading + Discourse\nhttps://ma.to/event/litlounge-holiday-bed
+ time-stories-16-dec-2026\n\nLitLounge: Holiday Bedtime Stories brings aut
+ hors\, books\, and cocktails together at Saint Joseph's Arts Society. Ada
+ m Mansbach\, author of Go the Fck to Sleep\, opens with a short bedtime v
+ isit before joining Stuart Schuffman for a conversation and reading of ho
+ liday bedtime stories. Guests can then settle into the venue's cozy alcov
+ es with a good book. General admission is $10\; members are free. Pr
+END:VEVENT
+END:VCALENDAR

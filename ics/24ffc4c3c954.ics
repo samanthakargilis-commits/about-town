@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:24ffc4c3c954@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261219T213000
+DTEND;TZID=America/Los_Angeles:20261219T233000
+SUMMARY:END CREDITS
+LOCATION:XeX\, 1131 Polk St San Francisco\, San Francisco
+URL:https://partiful.com/e/Uv1AEvvnukqkpu5fdkfC
+DESCRIPTION:New in your area\nhttps://partiful.com/e/Uv1AEvvnukqkpu5fdkfC\
+ n\nCalling all situationships\, bad decisions\, and unfinished business. 
+ Let’s give 2026 one last plot twist before the credits roll. 🎬 Join 
+ us at XeX for END CREDITS\, hosted by Kayla and Irene. One more night of 
+ drinks\, dancing\, and questionable choices before we pretend to have our
+  lives together in 2027. One last dumpster fire for the year. See you the
+ re. 🪩
+END:VEVENT
+END:VCALENDAR

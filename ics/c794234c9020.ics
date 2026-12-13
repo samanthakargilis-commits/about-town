@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c794234c9020@bay-events
+DTSTAMP:20261213T053221Z
+DTSTART;TZID=America/Los_Angeles:20261213T180000
+DTEND;TZID=America/Los_Angeles:20261213T200000
+SUMMARY:Christmas Cards with Cats
+LOCATION:Whiskerwood Haven\, 3000 Geary Blvd\, San Francisco\, CA\, San Fr
+ ancisco
+URL:https://ma.to/event/christmas-cards-with-cats-13-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/christmas-cards-with-cats-13-dec-2026
+ \n\nChristmas Cards with Cats is a festive holiday card-painting session 
+ surrounded by the cats of Whiskerwood Haven. Run as part of the lounge's 
+ December holiday programme\, it offers a creative way to spend a Sunday e
+ vening. Advance booking is available through the lounge's online booking 
+ page.
+END:VEVENT
+END:VCALENDAR

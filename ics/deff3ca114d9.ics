@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:deff3ca114d9@bay-events
+DTSTAMP:20261213T053222Z
+DTSTART;TZID=America/Los_Angeles:20261216T180000
+DTEND;TZID=America/Los_Angeles:20261216T200000
+SUMMARY:Wednesday Trivia at Patriot House
+LOCATION:Patriot House\, 2 Embarcadero Center\, Level P\, San Francisco
+URL:https://ma.to/event/wednesday-trivia-at-patriot-house-16-dec-2026-1
+DESCRIPTION:New in your area\nhttps://ma.to/event/wednesday-trivia-at-patr
+ iot-house-16-dec-2026-1\n\nWednesday Trivia is a weekly pub trivia sessio
+ n at Patriot House\, held from 6-8pm. Prizes are awarded to the top teams
+ . Patriot House is located at 2 Embarcadero Center\, Level P.
+END:VEVENT
+END:VCALENDAR

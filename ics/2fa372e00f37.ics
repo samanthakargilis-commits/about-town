@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2fa372e00f37@bay-events
+DTSTAMP:20261213T053220Z
+DTSTART;TZID=America/Los_Angeles:20261214T190000
+DTEND;TZID=America/Los_Angeles:20261214T210000
+SUMMARY:Beauty Night (miok x Wildtype)
+LOCATION:2525 3rd St\, 2525 3rd St San Francisco\, San Francisco
+URL:https://partiful.com/e/UmSlFl1YP1kZBtHGQTR3
+DESCRIPTION:Concerts + Discourse\nhttps://partiful.com/e/UmSlFl1YP1kZBtHGQ
+ TR3\n\nWildtype and K-beauty brand miok are teaming up for a night of liv
+ e music\, tasty bites\, product samples\, tours of a working salmon cell 
+ lab\, and the newest ideas in beauty technology. Come curious\, leave glo
+ wing. RSVP required.
+END:VEVENT
+END:VCALENDAR
