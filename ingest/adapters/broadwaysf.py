@@ -13,9 +13,17 @@ def runs(html: str) -> dict:
     """Show title -> (first day, last day) from the cards' data."""
     out = {}
     for title, dates in RUN.findall(html):
-        found = find_dates(dates.replace(" - ", " to "), now().date())
+        # "Tue, Oct 13 - Sun, Nov 1, 2026": drop the weekdays so it reads as one range
+        # and the year at the end applies to both ends
+        text = re.sub(r"\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*,?\s*", "", dates, flags=re.I)
+        found = find_dates(text.replace(" - ", " to "), now().date())
         if found:
             first, last = found[0][0], (found[-1][1] or found[-1][0])
+            year = re.search(r"(20\d\d)\s*$", text.strip())
+            if year and last.year != int(year.group(1)):
+                last = last.replace(year=int(year.group(1)))   # the year at the end is the closing night's
+            while first > last:
+                first = first.replace(year=first.year - 1)     # an opening night with no year of its own
             out[title.lower()] = (first, last)
     return out
 
