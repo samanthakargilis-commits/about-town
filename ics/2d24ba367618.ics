@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2d24ba367618@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20270101T020000
+SUMMARY:CHAPTER 54 | A New Year's Eve Disco Affair @ Novela
+LOCATION:Novela\, 662 Mission Street\, San Francisco\, CA 94105 San Franci
+ sco\, San Francisco
+URL:https://www.eventbrite.com/e/chapter-54-a-new-years-eve-disco-affair-n
+ ovela-tickets-2006015813298
+DESCRIPTION:Dance nights · Thursday evening\nhttps://www.eventbrite.com/e
+ /chapter-54-a-new-years-eve-disco-affair-novela-tickets-2006015813298\n\n
+ Ring in 2027 at Novela's Studio 54-inspired NYE party. Disco glamour\, th
+ emed cocktails\, DJ Ibarra and a spectacular midnight balloon drop.
+END:VEVENT
+END:VCALENDAR

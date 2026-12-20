@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5365c1a9fb45@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261220T100000
+DTEND;TZID=America/Los_Angeles:20261220T120000
+SUMMARY:Hand-Building Ceramic Workshop
+LOCATION:Jiaren Café\, Santa Clara\, Santa Clara
+URL:https://ma.to/event/hand-building-ceramic-workshop-20-dec-2026
+DESCRIPTION:Craft · Santa Clara\nhttps://ma.to/event/hand-building-cerami
+ c-workshop-20-dec-2026\n\nHand-building ceramic workshop at Jiaren Café 
+ in Santa Clara\, led by @miasolart. Participants work with clay to make a
+  piece of their own\; no previous experience is needed. The workshop star
+ ts at 10 AM on Sunday\, December 20. Jiaren Café's Sunday holiday hours 
+ are 9 AM–2 PM. Spaces are limited\, and advance reservation is availabl
+ e.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:69c2bba2a672@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261220T130000
+DTEND;TZID=America/Los_Angeles:20261220T160000
+SUMMARY:Holiday Card-Making
+LOCATION:Presidio Field Station\, San Francisco
+URL:https://ma.to/event/holiday-card-making-20-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/holiday-card-making-20-dec-2026\n\nHa
+ nds-on holiday card-making at the Presidio Field Station\, inspired by th
+ e park’s native plants and natural surroundings. Paper\, markers\, stam
+ ps and other art supplies are provided\, and Park Guides prepare a specia
+ l tea while participants draw and design their cards. The activity is off
+ ered 1–4 PM each day of the Friday\, December 18–Sunday\, December 20
+ \, 2026 programme.
+END:VEVENT
+END:VCALENDAR

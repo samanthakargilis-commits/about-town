@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:07a3a6a84693@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Learning Differences & Special Education: Policy\, Practice & What
+ ’s Ahead
+LOCATION:Crystal Springs Uplands School\, 400 Uplands Drive\, Hillsborough
+ \, CA\, Hillsborough
+URL:https://sf.funcheap.com/learning-differences-special-education-policy-
+ practice/
+DESCRIPTION:Hillsborough\nhttps://sf.funcheap.com/learning-differences-spe
+ cial-education-policy-practice/\n\nA free community evening on what the l
+ atest developments in legislation and education policy mean for students 
+ with learning differences\, and for the educators and families who suppor
+ t them. Keynote by Dr. Jacqueline Rodriguez\, CEO of the National Center 
+ for Learning Disabilities (NCLD)\, followed by ...
+END:VEVENT
+END:VCALENDAR

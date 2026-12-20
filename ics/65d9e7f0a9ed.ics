@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:65d9e7f0a9ed@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261230T190000
+DTEND;TZID=America/Los_Angeles:20261230T210000
+SUMMARY:Trivia at Chief Sullivan's
+LOCATION:Chief Sullivan's\, 622 Green St\, San Francisco
+URL:https://ma.to/event/trivia-at-chief-sullivans-30-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/trivia-at-chief-sullivan
+ s-30-dec-2026\n\nFree live pub trivia runs every Wednesday from 7-9 PM at
+  Chief Sullivan's\, 622 Green St near Columbus. Prizes go to the top team
+ s and the best team name.
+END:VEVENT
+END:VCALENDAR

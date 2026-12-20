@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d0fe4260823a@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270109T140000
+DTEND;TZID=America/Los_Angeles:20270109T153000
+SUMMARY:Presentation: San Francisco Beginnings of Korean American Immigrat
+ ion
+LOCATION:San Francisco Public Library (Main)\, 100 Larkin Street\, San Fra
+ ncisco\, CA 94102\, San Francisco
+URL:https://sf.funcheap.com/presentation-san-francisco-beginnings-korean-a
+ merican-immigration/
+DESCRIPTION:Reading\nhttps://sf.funcheap.com/presentation-san-francisco-be
+ ginnings-korean-american-immigration/\n\nLearn the history of Korean immi
+ gration to San Francisco. Koreans have immigrated to the U.S. for over 13
+ 0 years. Yet\, many still do not know that the earliest Korean community 
+ on the mainland of the U.S. was formed right here in San Francisco. A ver
+ y small ...
+END:VEVENT
+END:VCALENDAR

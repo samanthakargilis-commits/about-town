@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6163696a909d@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270113T073000
+DTEND;TZID=America/Los_Angeles:20270113T093000
+SUMMARY:Outrun the JPM Chaos: San Francisco Run & Walk hosted by Stifel Ba
+ nk & MBC BioLabs
+LOCATION:52 Post St\, 52 Post St\, San Francisco\, CA 94104\, USA\, San Fr
+ ancisco
+URL:https://luma.com/mbc-v6v3
+DESCRIPTION:Discourse\nhttps://luma.com/mbc-v6v3\n\nStart your JPM Wednesd
+ ay with fresh air and good company\, before the meetings take over. Remem
+ ber that the best networking conversations don't always happen indoors. S
+ tifel and MBC BioLabs invite you on a morning loop through the heart of S
+ an Francisco: Chinatown's lanterns\, North Beach's cafés\, the views fro
+ m Telegraph Hill\, and a waterfront finish along the Embarcadero. You'll 
+ see more of the ci
+END:VEVENT
+END:VCALENDAR

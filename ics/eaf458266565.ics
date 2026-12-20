@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eaf458266565@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261219T190000
+DTEND;TZID=America/Los_Angeles:20261219T210000
+SUMMARY:Vio-lence & Plague Ritual
+LOCATION:Mabuhay Gardens\, 443 Broadway\, San Francisco\, CA\, San Francis
+ co
+URL:https://ma.to/event/vio-lence-with-plague-ritual-19-dec-2026
+DESCRIPTION:Spirituality + Musical theatre\nhttps://ma.to/event/vio-lence-
+ with-plague-ritual-19-dec-2026\n\nVIO-LENCE headline the holiday metal sh
+ ow A Thrashing Christmas in SF at Mabuhay Gardens (The Mab) on Saturday\,
+  December 19\, 2026. Oakland's Plague Ritual opens\, with the two Bay Are
+ a metal bands playing back-to-back. Doors open at 7pm. The event is 21+\;
+  tickets are $40 in advance and $45 at the door. The Mab is the downstair
+ s space at 443 Broadway in San Francisco.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:06e7a2e3a471@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Clown Burlesque: Devil’s Night Out
+LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA 94134\,
+  San Francisco
+URL:https://sf.funcheap.com/clown-burlesque-devils-night/
+DESCRIPTION:Weird & unusual + Comedy\nhttps://sf.funcheap.com/clown-burles
+ que-devils-night/\n\nWelcome to Clown Burlesque! Shimmy\, bump\, and step
+  those heels into the depths of hell with Peggifer and Lucy as their clow
+ ns strip away their noses\, collars\, oversized shoes\, and so much more.
+  Like you’ve never seen before – a multidisciplinary showcase of mast
+ erful minds and ...
+END:VEVENT
+END:VCALENDAR

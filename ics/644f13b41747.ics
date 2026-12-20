@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:644f13b41747@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261224T190000
+DTEND;TZID=America/Los_Angeles:20261224T210000
+SUMMARY:Trivia at Underdogs Cantina
+LOCATION:Underdogs Cantina\, 128 King Street\, San Francisco
+URL:https://ma.to/event/trivia-at-underdogs-cantina-24-dec-2026
+DESCRIPTION:Thursday evening\nhttps://ma.to/event/trivia-at-underdogs-cant
+ ina-24-dec-2026\n\nUnderdogs Cantina hosts team trivia every Thursday fro
+ m 7 to 9 PM. Prizes go to the top teams and the best team name. The venue
+  is located at 128 King Street in SoMa\, near the ballpark.
+END:VEVENT
+END:VCALENDAR

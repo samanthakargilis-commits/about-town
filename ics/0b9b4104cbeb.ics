@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0b9b4104cbeb@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T140000
+DTEND;TZID=America/Los_Angeles:20261220T160000
+SUMMARY:The Deep Talk Picnic : New Friends!
+LOCATION:Mission Dolores Park\, Dolores St &\, 19th St\, San Francisco\, C
+ A 94114\, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/gist-irl/events/317317848/
+DESCRIPTION:Discourse\nhttps://www.meetup.com/gist-irl/events/317317848/\n
+ \n**RSVP via:** https://app.gistirl.com/event-details/2GpMKSTJVUjSRr7895A
+ f **Early Bird Discounts | More $ Later** Hi fellow deep thinkers\, **RSV
+ P ON THE GIST APP** not just on Meetup Come join me on the warm grass thi
+ s afternoon to dive into the kind of questions that actually matter. We'l
+ l kick things off with an hour of app-guided chats to spark some great di
+ alogue\, and then you'll gather up your
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1ac5e5a8e5b3@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261220T190000
+DTEND;TZID=America/Los_Angeles:20261220T210000
+SUMMARY:East Bay Christmas Mixer 40+
+LOCATION:Aloft Hotel by Marriott\, 4075 Grafton Street\, Dublin\, Dublin
+URL:https://ma.to/event/east-bay-christmas-mixer-40-20-dec-2026
+DESCRIPTION:Dublin\nhttps://ma.to/event/east-bay-christmas-mixer-40-20-dec
+ -2026\n\nThe East Bay Christmas Mixer is a holiday social for singles age
+ d 40 and over\, held at the Aloft Hotel by Marriott in Dublin from 7:00 p
+ m to 9:00 pm.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f2e6880ac9fe@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261221T180000
+DTEND;TZID=America/Los_Angeles:20261221T210000
+SUMMARY:bye bye arc browser
+LOCATION:tiat\, tiat\, 151 Powell St\, San Francisco\, CA 94102\, USA\, Sa
+ n Francisco
+URL:https://luma.com/byearc
+DESCRIPTION:New in your area\nhttps://luma.com/byearc\n\nSad to learn Arc 
+ is sunsetting? You are not alone!!! On Tuesday\, December 22\, 2026\, the
+  browser so many of us genuinely loved will stop working for good. For a 
+ few years\, Arc made the web feel personal and whimsical again. Colorful 
+ spaces\, thin borders\, easel\, little arc\, air traffic control\, the bo
+ ost and the zap... These features are what make us pitching it to every f
+ riend who glanced at our sc
+END:VEVENT
+END:VCALENDAR

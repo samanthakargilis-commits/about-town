@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:862c8ace95f8@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261221T100000
+DTEND;TZID=America/Los_Angeles:20261221T150000
+SUMMARY:One County One Mission to Give
+LOCATION:Redwood City\, Redwood City
+URL:https://ma.to/event/one-county-one-mission-to-give-21-dec-2026
+DESCRIPTION:Redwood City\nhttps://ma.to/event/one-county-one-mission-to-gi
+ ve-21-dec-2026\n\nPart of the one-day One County One Mission blood drive 
+ competition\, with San Mateo County law enforcement agencies and Stanford
+  Blood Center working to keep critical blood supplies available during th
+ e holiday season. Donations are accepted at the Redwood City location fro
+ m 10am to 3pm. The four donation locations are Half Moon Bay\, San Bruno\
+ , San Mateo and Redwood City. Appointments can be made t
+END:VEVENT
+END:VCALENDAR

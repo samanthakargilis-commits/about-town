@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:96906be142fd@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261226T200000
+DTEND;TZID=America/Los_Angeles:20261226T220000
+SUMMARY:Stand-Up Comedy in Downtown San Leandro
+LOCATION:Filarmonica Artista Amadora\, 844 Alvarado St San Leandro\, San L
+ eandro
+URL:https://partiful.com/e/azpSbhc0l7iuPR02dhOZ
+DESCRIPTION:Comedy · San Leandro\nhttps://partiful.com/e/azpSbhc0l7iuPR02
+ dhOZ\n\nDane Anthony is closing out Christmas 🎄🎤 And he’s bringin
+ g some of his favorite comics along for the sleigh ride: Greg Schoepp Cla
+ ire Jolliffe Stephen Cha 📍 Downtown San Leandro 🚪 Doors open 7:30pm
+  Dane Anthony is a Los Angeles comedian who grew up in the Bay Area with 
+ a stripper dad and a really supportive mom. His whimsical delivery and si
+ lly personality won him the East Bay comedy competition i
+END:VEVENT
+END:VCALENDAR

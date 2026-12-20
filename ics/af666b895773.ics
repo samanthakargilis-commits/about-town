@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af666b895773@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261222T130000
+DTEND;TZID=America/Los_Angeles:20261222T150000
+SUMMARY:Knitting Circle at Glen Park
+LOCATION:Glen Park Library\, San Francisco
+URL:https://ma.to/event/knitting-circle-at-glen-park-22-dec-2026
+DESCRIPTION:Craft + Reading\nhttps://ma.to/event/knitting-circle-at-glen-p
+ ark-22-dec-2026\n\nThe Knitting Circle at Glen Park meets twice a month. 
+ Its next meeting is December 22 at 1 p.m. Attendees bring their own knitt
+ ing\, crochet\, weaving or fiber-art projects to share and work on in an 
+ inclusive social circle. No instructor is present\, and all skills are we
+ lcome.
+END:VEVENT
+END:VCALENDAR

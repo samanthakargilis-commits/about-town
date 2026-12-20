@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e04a4adad57c@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20270101T000000
+SUMMARY:horsegiirL | Live @ Castro Theatre\, San Francisco
+LOCATION:Castro Theatre\, 429 Castro Street San Francisco\, San Francisco
+URL:https://partiful.com/e/WdyP41Dbpde635VlDcsV
+DESCRIPTION:Gay / queer + Theatre · Thursday evening\nhttps://partiful.co
+ m/e/WdyP41Dbpde635VlDcsV\n\nhorsegiirL live at Castro Theatre in San Fran
+ cisco on Thursday\, December 31. With special guests Ali RQ. 🎶 Electro
+ nic 🏟️ 1\,400-capacity venue 🎟️ You need a ticket from Ticketma
+ ster to get in. RSVP here to get a reminder before the show and see who's
+  going.
+END:VEVENT
+END:VCALENDAR

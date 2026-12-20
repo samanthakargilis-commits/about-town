@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:767ae7cbfb52@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261222T190000
+DTEND;TZID=America/Los_Angeles:20261222T210000
+SUMMARY:HWC Trivia Night
+LOCATION:The Halfway Club\, 1166 Geneva Ave\, San Francisco\, CA 94112\, S
+ an Francisco
+URL:https://ma.to/event/hwc-trivia-night-22-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/hwc-trivia-night-22-dec-
+ 2026\n\nHWC Trivia Night's special holiday edition starts at The Halfway 
+ Club on Tuesday\, December 22\, 2026 at 7:00 PM. John Da Bomb DJs\, and t
+ he night includes an extended music round by JDB. There is no cover charg
+ e\, and all ages are welcome.
+END:VEVENT
+END:VCALENDAR

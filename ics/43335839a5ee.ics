@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:43335839a5ee@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270102T140000
+DTEND;TZID=America/Los_Angeles:20270102T160000
+SUMMARY:The 2nd Sf politics and cognitive science chat
+LOCATION:Ballast Coffee\, 329 W Portal Ave San Francisco\, CA 94127 United
+  States\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/san-francisco-political-cognitive-science-meetu
+ p-group/events/317850713/
+DESCRIPTION:Reading\nhttps://www.meetup.com/san-francisco-political-cognit
+ ive-science-meetup-group/events/317850713/\n\nWe will discuss and perform
+  a cognitive analysis of different aspects of the relationship between th
+ e U.S and China such as trade\, national security\, and AI policy. We’l
+ l also discuss the events and aftermath of the G20 summit a gathering of 
+ the leaders of the world’s 20 biggest economies and the effects that ho
+ lidays\, such as Christmas have on the human brain and psyche. If there a
+ re any other to
+END:VEVENT
+END:VCALENDAR

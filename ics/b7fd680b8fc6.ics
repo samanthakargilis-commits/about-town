@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b7fd680b8fc6@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20261231T220000
+SUMMARY:Dance into 2027! Join the Revelry
+LOCATION:Make-Out Room\, 3225 22nd St\, San Francisco\, CA 94110\, USA\, S
+ an Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/baysocials/events/317618371/
+DESCRIPTION:Dance nights · Thursday evening\nhttps://www.meetup.com/bayso
+ cials/events/317618371/\n\nJoin me in ringing in the New Year dancing at 
+ Make-Out Room in San Francisco's Mission District! That's it! No agenda\,
+  no organized group activities\, and no pressure to stick together. Just 
+ bring yourself and a desire to dance! I'm not promoting this club\, it's 
+ just somewhere I enjoy going every New Year's which is close to my home. 
+ Guaranteed fun! Bonus: There will be a balloon drop and champagne
+END:VEVENT
+END:VCALENDAR

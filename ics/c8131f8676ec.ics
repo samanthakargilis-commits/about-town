@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c8131f8676ec@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Rudolph the Red-Nosed Reindeer Holiday Pop-Up at Dr. Funk
+LOCATION:29 N San Pedro St\, San Jose\, CA 95110 Dates: December 1-31\, 20
+ 26 Dr
+URL:https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars
+ /
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/sf-ba
+ y-areas-festive-christmas-bars/\n\nLocation: 29 N San Pedro St\, San Jose
+ \, CA 95110 Dates: December 1-31\, 2026 Dr. Funk’s rum-focused bar gets
+  a Rudolph-inspired holiday makeover\, with festive decorations and seaso
+ nal cocktails. It’s another stop on downtown San Jose’s growing holid
+ ay bar crawl. View this post on Instagram A post shared by Dr. Funk: Rum 
+ House + Kitchen (@dr.funksj)
+END:VEVENT
+END:VCALENDAR

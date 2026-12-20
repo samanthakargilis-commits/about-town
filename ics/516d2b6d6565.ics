@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:516d2b6d6565@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T180000
+DTEND;TZID=America/Los_Angeles:20261219T200000
+SUMMARY:International Night: DJ Elembe
+LOCATION:Muddy Waters Café & Lounge\, 521 Valencia St at 16th\, San Franc
+ isco\, San Francisco
+URL:https://ma.to/event/international-night-dj-elembe-19-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/international-night-dj-e
+ lembe-19-dec-2026\n\nInternational Night brings Gringo Magia and DJ Elemb
+ e to Muddy Waters Café & Lounge for an evening of Afro\, amapiano\, Lati
+ n\, Brazilian and Middle Eastern music on one dance floor. Gringo Magia p
+ lays from 6 to 9 PM\, followed by DJ Elembe from 9 PM until close. There 
+ is no cover. A special welcome is extended to the Bay Area's West African
+  students and campus communities. Attendees can bring a frien
+END:VEVENT
+END:VCALENDAR

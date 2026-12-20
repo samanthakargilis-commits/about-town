@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:57f2a4f1d400@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Free Cider Saturdays at SLEIIIGH! Bar
+LOCATION:620 Jones St\, San Francisco\, CA 94102 Dates: November 28-Decemb
+ er 19\, 2026 (Saturdays only
+URL:https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars
+ /
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/sf-ba
+ y-areas-festive-christmas-bars/\n\nLocation: 620 Jones St\, San Francisco
+ \, CA 94102 Dates: November 28-December 19\, 2026 (Saturdays only) 620 Jo
+ nes celebrates the season with Free Cider Saturdays\, offering compliment
+ ary cider (with a food or drink purchase) alongside seasonal cocktails in
+  its garden patio and indoor bar. It’s a more relaxed alternative to th
+ e elaborate Christmas pop-ups. View this post on Instagram A post shared 
+ by 
+END:VEVENT
+END:VCALENDAR

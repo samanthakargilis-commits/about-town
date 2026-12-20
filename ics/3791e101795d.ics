@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3791e101795d@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261220T110000
+DTEND;TZID=America/Los_Angeles:20261220T150000
+SUMMARY:415 Coffee Club: Secret Santa Holiday Day Party
+LOCATION:Secret SoMa venue (address revealed Sat 12/19 at 11am)\, SoMa\, S
+ an Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/415-coffee-club-secret-santa-holiday-day-party
+ /
+DESCRIPTION:Weird & unusual\nhttps://sf.funcheap.com/415-coffee-club-secre
+ t-santa-holiday-day-party/\n\n415 Coffee Club’s holiday day party\, Sec
+ ret Santa edition: surprise DJ sets at a secret SoMa venue with arcade ga
+ mes\, coffee tastings and a full bar\, Sunday Dec 20 from 11am to 3pm. Wh
+ at makes it different: It’s a day party\, so you’re home by dinner Fr
+ ee bagels ...
+END:VEVENT
+END:VCALENDAR

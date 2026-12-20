@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5d2f5a32b2ef@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20270123T180000
+DTEND;TZID=America/Los_Angeles:20270123T200000
+SUMMARY:Got Milk? A Cow Disco
+LOCATION:Public Works\, 161 Erie St San Francisco\, San Francisco
+URL:https://partiful.com/e/xRfVTNOB5mTNPxc0UcnV
+DESCRIPTION:Dance nights\nhttps://partiful.com/e/xRfVTNOB5mTNPxc0UcnV\n\nT
+ ix: https://www.tixr.com/groups/publicsf/events/got-milk-a-cow-disco-2153
+ 56 Chew your cud\, dust off your hooves\, and lather up those udders – 
+ it’s time to get milky at the first annual winter Cow Disco! Like any g
+ ood barnyard romp we’ll have: 🪩 Upbeat\, funky house tunes to keep t
+ he herd stomping all night\, spun by DJ Shi Shi\, Slippy Devin\, and Sonr
+ isa. 🥛 Your favorite dairy and pasture-themed coc
+END:VEVENT
+END:VCALENDAR

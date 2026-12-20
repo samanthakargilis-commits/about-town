@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9e537e145434@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270120T200000
+DTEND;TZID=America/Los_Angeles:20270121T000000
+SUMMARY:Escape From The Zoo and Hemmed Up
+LOCATION:Kilowatt\, 3160 16th Street\, San Francisco\, California 94103\, 
+ United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6ae8e0bd346df80001bf7e29
+DESCRIPTION:Animals\nhttps://dice.fm/event/6ae8e0bd346df80001bf7e29\n\nLea
+ d singer of Days N Daze\, Jesse Sendejas\, takes his songs full electric.
+  “Escape From the Zoo are one of those bands where you are expecting a 
+ mellow trip down Mr. Toads wild ride\, and suddenly realize you accidenta
+ lly got in line for a death coaster that speeds down the track at 70 mile
+ s per hour\, with no seat belts” – PunkRock News
+END:VEVENT
+END:VCALENDAR

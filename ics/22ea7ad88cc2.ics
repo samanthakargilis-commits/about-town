@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:22ea7ad88cc2@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261220T110000
+DTEND;TZID=America/Los_Angeles:20261220T140000
+SUMMARY:Singaporean Breakfast Club Vol. 4
+LOCATION:Dabao Singapore\, Metreon\, 135 4th street\, SF\, San Francisco
+URL:https://ma.to/event/singaporean-breakfast-club-vol-4-20-dec-2026
+DESCRIPTION:Craft\nhttps://ma.to/event/singaporean-breakfast-club-vol-4-20
+ -dec-2026\n\nDabao Singapore's fourth and final Singaporean Breakfast Clu
+ b of the year gathers guests around one table at Metreon for soft-boiled 
+ eggs\, kaya toast\, kopi or teh\, plus fresh popiah and muah chee. There 
+ will be an additional special treat planned for this edition. The first 2
+ 0 guests to purchase a ticket receive a complimentary can of the newly la
+ unched Yeo's Craft Chrysanthemum Tea\, courtesy of Y
+END:VEVENT
+END:VCALENDAR

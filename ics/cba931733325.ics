@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cba931733325@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270102T210000
+DTEND;TZID=America/Los_Angeles:20270103T020000
+SUMMARY:NYE Do-Over: Bootie Mashup
+LOCATION:The Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, San Fran
+ cisco
+URL:https://sf.funcheap.com/nye-doover-bootie-mashup/
+DESCRIPTION:A yearly tradition\nhttps://sf.funcheap.com/nye-doover-bootie-
+ mashup/\n\nRing in the New Year... again! Complete with midnight countdow
+ n & confetti! Since 2013\, Bootie Mashup has been giving San Francisco pa
+ rty-goers a second chance to ring in the New Year – but without the ann
+ oying “amateur night” crowds\, overpriced drinks\, or ridiculous cove
+ r charges! Perhaps you ...
+END:VEVENT
+END:VCALENDAR

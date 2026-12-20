@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f49546b5a315@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261221T150000
+DTEND;TZID=America/Los_Angeles:20261221T180000
+SUMMARY:Kris Kringle Market
+LOCATION:farm:table\, 754 Post St\, San Francisco\, CA 94109\, San Francis
+ co
+URL:https://ma.to/event/kris-kringle-market-dec-21-21-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/kris-kringle-market-dec-
+ 21-21-dec-2026\n\nFarm:Table's Kris Kringle Market runs Dec 16–21\, 3
+ –6 pm daily. Features hot cocoa\, hot apple cider\, local vendors\, and
+  a Santa Paws gift-wrapping table for charity. On-site pet portraits by T
+ utone Arts\, Wagging Tail gifts for pets\, build-your-own holiday bouquet
+ s (Dec 18 & 19)\, and a Christmas shop offering ornaments\, mugs\, French
+  candies\, and herb gardens. A percentage of every ornament sold goes
+END:VEVENT
+END:VCALENDAR

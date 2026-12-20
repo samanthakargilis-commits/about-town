@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a9b9f762e938@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270119T181500
+DTEND;TZID=America/Los_Angeles:20270119T201500
+SUMMARY:January Read - Yesteryear by Caro Claire Burke
+LOCATION:Barnes & Noble\, 11 W Hillsdale Blvd\, San Mateo\, CA San Mateo\,
+  San Mateo
+URL:https://www.meetup.com/meetup-group-ebzcslow/events/317851392/
+DESCRIPTION:Comedy + Reading · San Mateo\nhttps://www.meetup.com/meetup-g
+ roup-ebzcslow/events/317851392/\n\nJoin us to discuss our January 2027 bo
+ ok\, ***Yesteryear* by Caro Claire Burke**. Note the group attendance pol
+ icy: 1. Show up if you mark yourself as "Going." Repeated no-shows or dro
+ pping out at the last minute fills up slots for others. 2. Do not just sh
+ ow up. You must have a confirmed "Going" status to attend our events. Abo
+ ut the book: #1 NEW YORK TIMES BESTSELLER • A GMA BOOK CLUB PICK • A 
+ NE
+END:VEVENT
+END:VCALENDAR

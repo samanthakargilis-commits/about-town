@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:397c97d68e2d@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;TZID=America/Los_Angeles:20261220T110000
+DTEND;TZID=America/Los_Angeles:20261220T200000
+SUMMARY:Very Merry Valencia: Holiday Party
+LOCATION:Valencia Street\, San Francisco
+URL:https://ma.to/event/very-merry-valencia-sun-dec-20-20-dec-2026
+DESCRIPTION:Craft + Singing\nhttps://ma.to/event/very-merry-valencia-sun-d
+ ec-20-20-dec-2026\n\nPart of the two-day A Very Merry Valencia holiday ce
+ lebration at The Marsh San Francisco. The December 20 programme runs 1–
+ 7 PM: Lauren Smith's puppet show “Witch Hazel and the Missing Star” w
+ ith star making (1–2 PM)\; Latin marching band Sandor y su Mecanica wit
+ h Latin rhythms and holiday tunes (3:45–4 PM)\; a caroling sing-along w
+ ith Joshua Raoul Brody and Barbara Early (4–5 PM)\; and holiday story
+END:VEVENT
+END:VCALENDAR

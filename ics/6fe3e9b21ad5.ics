@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6fe3e9b21ad5@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270101T090000
+DTEND;TZID=America/Los_Angeles:20270101T120000
+SUMMARY:Volunteer: Presidio Forest Stewards
+LOCATION:Presidio of San Francisco\, 220 Halleck St San Francisco\, San Fr
+ ancisco
+URL:https://partiful.com/e/i7cwlQsKon0unCas4BOH
+DESCRIPTION:New in your area\nhttps://partiful.com/e/i7cwlQsKon0unCas4BOH\
+ n\nStart the new year giving back with Presidio Forest Stewards on Friday
+ \, January 1\, from 9:00 AM to noon\, helping tend the health of the Pres
+ idio's historic forests. The volunteer work party is free to join\, but r
+ egistration is required\, and the meeting location comes in the registrat
+ ion confirmation email. It is a working morning in the Presidio\, not a s
+ ocial event. This event is not hosted by Par
+END:VEVENT
+END:VCALENDAR

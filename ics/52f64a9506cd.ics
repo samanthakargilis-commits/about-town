@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:52f64a9506cd@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20270101T073000
+DTEND;TZID=America/Los_Angeles:20270101T170000
+SUMMARY:SF Botanical Garden\, Free Admission Day (New Year's Day)
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave San Francisco\, San
+  Francisco
+URL:https://partiful.com/e/KsMI93ZcnRTQcIFhGdab
+DESCRIPTION:A yearly tradition\nhttps://partiful.com/e/KsMI93ZcnRTQcIFhGda
+ b\n\nStart the new year among the magnolias. The San Francisco Botanical 
+ Garden is free for everyone on Friday\, January 1\, open 7:30 AM to 5:00 
+ PM with last entry at 4:00 PM. The 55-acre garden inside Golden Gate Park
+  holds thousands of plants from around the world\, and January is magnoli
+ a season\, when the big trees bloom pink and white. Enter through the Mai
+ n Gate at 1199 9th Avenue\; the garden is alw
+END:VEVENT
+END:VCALENDAR

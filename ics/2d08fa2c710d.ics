@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2d08fa2c710d@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T210000
+DTEND;TZID=America/Los_Angeles:20261220T000000
+SUMMARY:Supertask | Live @ Public Works (Main Room)\, San Francisco
+LOCATION:Public Works (Main Room)\, 161 Erie St. San Francisco\, San Franc
+ isco
+URL:https://partiful.com/e/6l6S7itIN6KFLu3xJ3zz
+DESCRIPTION:New in your area\nhttps://partiful.com/e/6l6S7itIN6KFLu3xJ3zz\
+ n\nSupertask live at Public Works (Main Room) in San Francisco on Saturda
+ y\, December 19. With special guests Goopsteppa. 🎶 Electronic 🏟️ 
+ 1\,200-capacity venue 🎟️ You need a ticket from EventBrite to get in
+ . RSVP here to get a reminder before the show and see who's going.
+END:VEVENT
+END:VCALENDAR

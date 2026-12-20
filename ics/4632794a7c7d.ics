@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4632794a7c7d@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:The Merriest at Shotski’s Alpine Lodge
+LOCATION:239 Kearny St\, San Francisco\, CA 94108 Dates: November 23 – D
+ ecember 26\, 2026 The Merriest
+URL:https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars
+ /
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/sf-ba
+ y-areas-festive-christmas-bars/\n\nLocation: 239 Kearny St\, San Francisc
+ o\, CA 94108 Dates: November 23 – December 26\, 2026 The Merriest retur
+ ns as one of San Francisco’s most over-the-top Christmas pop-ups\, taki
+ ng over Shotski’s Alpine Lodge near Union Square. Expect twinkling ligh
+ ts\, tinsel\, glitter\, Christmas movies\, holiday tunes and seasonal coc
+ ktails served in festive glassware. There’s even a Santa throne for hol
+ iday photo op
+END:VEVENT
+END:VCALENDAR

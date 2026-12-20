@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4ad7e9a2b25c@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261219T170000
+DTEND;TZID=America/Los_Angeles:20261219T190000
+SUMMARY:Lightscape at SF Botanical Garden
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, Golden Gate Park\
+ , San Francisco\, San Francisco
+URL:https://ma.to/event/lightscape-at-sf-botanical-garden-19-dec-2026
+DESCRIPTION:Craft + Museum exhibits\nhttps://ma.to/event/lightscape-at-sf-
+ botanical-garden-19-dec-2026\n\nLightscape transforms the 55-acre San Fra
+ ncisco Botanical Garden into a one-mile night trail illuminated by one mi
+ llion lights. In its second year\, the self-paced route features new ligh
+ t sculptures\, including Winter Cathedral\, a glowing tunnel\; Floraison\
+ , with 300 light-up poppies\; Voyage\, featuring oversized color-changing
+  origami boats\; and Herbum Ora\, a 16-foot sculpture. Festive food\, dri
+ nks\,
+END:VEVENT
+END:VCALENDAR

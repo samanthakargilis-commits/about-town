@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9d64568cff4e@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T160000
+DTEND;TZID=America/Los_Angeles:20261220T210000
+SUMMARY:Spire Night Market
+LOCATION:Spire the Church\, 825 Athens Avenue\, Oakland\, California\, Oak
+ land
+URL:https://ma.to/event/spire-night-market-20-dec-2026
+DESCRIPTION:Fairs & festivals · Oakland\nhttps://ma.to/event/spire-night-
+ market-20-dec-2026\n\nA Sunday evening night market hosted at Spire the C
+ hurch in Oakland\, with music and gift shopping\, a raffle and photos wit
+ h Krampus. Donations for locals in need are collected at the market. Mark
+ et attendees who visit Stay Gold Deli that day get 10% off food by asking
+  for the Spire discount.
+END:VEVENT
+END:VCALENDAR

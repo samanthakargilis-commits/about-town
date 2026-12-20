@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b7a9789213e1@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261220T144500
+DTEND;TZID=America/Los_Angeles:20261220T164500
+SUMMARY:Marin Oratorio free concert: Vivaldi to Dylan\, A Winter Celebrati
+ on
+LOCATION:James Dunn Theatre\, 835 College Ave\, Kentfield\, CA 94904\, USA
+ \, Kentfield\, CA Kentfield\, Kentfield
+URL:https://www.meetup.com/marin-and-the-city/events/317865886/
+DESCRIPTION:Concerts + Singing · Kentfield\nhttps://www.meetup.com/marin-
+ and-the-city/events/317865886/\n\nMarin Oratorio presents two visions of 
+ the season\, written nearly three centuries apart: Vivaldi's beloved Glor
+ ia and Sarah Quartel's Snow Angel\, during an afternoon of free music in 
+ the James Dunn Theater at the College of Marin. One of the most performed
+  choral works in the world\, Vivaldi's Gloria juxtaposes bursts of trumpe
+ t-and-chorus celebration with softer\, more intimate moments. Where Vival
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5a444d394fb3@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Free Art Opening: “Colors Of The West”
+LOCATION:Alliance Française of San Francisco\, 1345 Bush Street\, San Fra
+ ncisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/free-art-opening-colors-west-sf/
+DESCRIPTION:Art + Museum exhibits\nhttps://sf.funcheap.com/free-art-openin
+ g-colors-west-sf/\n\nThe Francophone Museum is pleased to present Colors 
+ of the West\, a new exhibition by French-American photographer Claire Mae
+ n\, with a special opening reception on January 16th\, 2027. When Claire 
+ Maen left France for California more than 10 years ago\, she experienced 
+ three visual shocks: the ...
+END:VEVENT
+END:VCALENDAR

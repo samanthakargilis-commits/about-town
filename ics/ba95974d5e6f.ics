@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ba95974d5e6f@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261220T100000
+DTEND;TZID=America/Los_Angeles:20261220T190000
+SUMMARY:Handcrafted Holiday Sale
+LOCATION:Ruby's Clay Studio and Gallery\, 552A Noe St\, San Francisco\, CA
+  94114\, San Francisco
+URL:https://ma.to/event/handcrafted-holiday-sale-20-dec-2026
+DESCRIPTION:Craft + Gay / queer\nhttps://ma.to/event/handcrafted-holiday-s
+ ale-20-dec-2026\n\nThe handcrafted holiday sale at Ruby's Clay Studio and
+  Gallery features pottery from more than 20 local ceramicists. The sale r
+ uns December 4–23\, 2026\, with daily hours of 10am to 7pm\, and this i
+ s its final weekend. The studio is at 552A Noe Street in the Castro\, bet
+ ween 18th and 19th streets.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7a753375b681@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20270103T170000
+DTEND;TZID=America/Los_Angeles:20270103T200000
+SUMMARY:tinker nights ⟡ hardware hacking & playful experimentation
+LOCATION:Museum of Art and Digital Entertainment - (MADE)\, Museum of Art 
+ and Digital Entertainment - (MADE)\, 921 Washington St\, Oakland\, CA 946
+ 07\, USA\, Oakland
+URL:https://luma.com/2fuw2vph
+DESCRIPTION:Craft + Theatre · Oakland\nhttps://luma.com/2fuw2vph\n\ncome 
+ take things apart\, put things together\, and dream up new ways to play 
+ ⟡ tinker nights is an open gathering for artists\, makers\, designers\,
+  and curious minds interested in experimenting with hardware\, interactiv
+ e systems\, and unusual ways of playing. learn to solder\, mess around wi
+ th circuits\, experiment with new technologies\, and explore the MADE’s
+  huge collection of historical game hardware.
+END:VEVENT
+END:VCALENDAR

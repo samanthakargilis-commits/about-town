@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:db272615b284@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270116T080000
+DTEND;TZID=America/Los_Angeles:20270116T180000
+SUMMARY:Quest Series - Chapter 1: Crosstown Trail
+LOCATION:San Francisco\, CA\, undefined undefined San Francisco\, San Fran
+ cisco
+URL:https://partiful.com/e/Mtz9OWmZZYHKVZLPFCxj
+DESCRIPTION:New in your area\nhttps://partiful.com/e/Mtz9OWmZZYHKVZLPFCxj\
+ n\nWelcome to the first event in Paper Trail’s Quest Series! The Quest 
+ Series: The Quest Series is an initiative for hikers/readers looking for 
+ a more challenging adventure than our monthly meetings typically offer. T
+ hese quests are more strenuous than a typical day hike\, so please take t
+ ime to carefully assess if you are up to the challenge. If you are newer 
+ to hiking\, please consider starting with 
+END:VEVENT
+END:VCALENDAR

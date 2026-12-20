@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e01688edd398@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T200000
+DTEND;TZID=America/Los_Angeles:20261220T220000
+SUMMARY:Shock Infinity SF Premiere
+LOCATION:Thrillhouse Records\, 3422 Mission Street San Francisco CA 94110\
+ , San Francisco
+URL:https://ma.to/event/shock-infinity-sf-premiere-20-dec-2026
+DESCRIPTION:Musical theatre + Singing\nhttps://ma.to/event/shock-infinity-
+ sf-premiere-20-dec-2026\n\nShock Infinity is a 2025 psychotronic film mad
+ e in Cleveland\, Ohio\, presented in its San Francisco premiere. Directed
+  by Jake Griswold and starring Katherine Vaughn\, it comprises three tale
+ s\, each in a different genre and shot with a different camera\, with the
+  stories converging in a final sequence. It runs 116 minutes and is rated
+  R. The program includes a short musical performance by HEADBOGGLE.
+END:VEVENT
+END:VCALENDAR

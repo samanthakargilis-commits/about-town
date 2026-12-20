@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:52ab583e63b2@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Holiday Art Sale + Live Music at Hayes Valley Art Works
+LOCATION:Hayes Valley Art Works\, 295 Oak Street\, San Francisco\, CA 9410
+ 2\, San Francisco
+URL:https://sf.funcheap.com/holiday-art-sale-live-music-hayes-valley-art-w
+ orks-sf/
+DESCRIPTION:Concerts + Art\nhttps://sf.funcheap.com/holiday-art-sale-live-
+ music-hayes-valley-art-works-sf/\n\nHoliday Art Show & Sale + Holiday Par
+ ty with Live Music (Hayes Valley) Celebrate the holidays with an afternoo
+ n of art\, live music\, festive refreshments and neighborhood cheer at Ha
+ yes Valley Art Works\, an all-volunteer-run community gallery and garden 
+ in the heart of Hayes Valley. Meet local ...
+END:VEVENT
+END:VCALENDAR

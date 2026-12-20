@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6b31bd112f95@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;TZID=America/Los_Angeles:20261220T180000
+DTEND;TZID=America/Los_Angeles:20261220T210000
+SUMMARY:Nights of Wonder: Pyramid of Light
+LOCATION:Transamerica Redwood Park\, 600 Montgomery St\, San Francisco\, S
+ an Francisco
+URL:https://ma.to/event/nights-of-wonder-pyramid-of-light-20-dec-2026-1
+DESCRIPTION:Craft + Fairs & festivals\nhttps://ma.to/event/nights-of-wonde
+ r-pyramid-of-light-20-dec-2026-1\n\nFree outdoor holiday market in Transa
+ merica Redwood Park\, set among redwoods beneath a 24-foot Christmas tree
+ . The 12-night market features festive shopping chalets with local makers
+ \, holiday lights\, seasonal treats\, Santa appearances\, live music\, an
+ d open-air movie nights (including Elf\, Home Alone\, A Christmas Story a
+ nd The Grinch). Runs Thursday through Sunday\, 6–9 PM\, December 10–2
+ 7. Food and 
+END:VEVENT
+END:VCALENDAR

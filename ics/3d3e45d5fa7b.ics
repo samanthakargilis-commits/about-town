@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3d3e45d5fa7b@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261224T170000
+DTEND;TZID=America/Los_Angeles:20261224T180000
+SUMMARY:Conservatory Light Show (nightly)
+LOCATION:Conservatory of Flowers\, 100 John F Kennedy Dr San Francisco\, S
+ an Francisco
+URL:https://partiful.com/e/3DaeLBnliNWGuokShhGd
+DESCRIPTION:Museum exhibits · Thursday evening\nhttps://partiful.com/e/3D
+ aeLBnliNWGuokShhGd\n\nThe Conservatory of Flowers glows after dark with i
+ ts free nightly light show\, running through January 30\, 2027\, on the f
+ ront lawns at 100 John F Kennedy Drive. The free show begins about half a
+ n hour after sunset and lasts about 30 minutes\, washing the Victorian gl
+ asshouse in color. It is free and open to the public every night\, includ
+ ing Christmas Eve\, Christmas Day\, New Year's Eve\, and New Year
+END:VEVENT
+END:VCALENDAR

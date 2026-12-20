@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5adc64a4fcf6@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T150000
+DTEND;TZID=America/Los_Angeles:20261220T180000
+SUMMARY:Kris Kringle Market
+LOCATION:farm:table\, 754 Post St\, San Francisco\, CA 94109\, San Francis
+ co
+URL:https://ma.to/event/kris-kringle-market-dec-20-20-dec-2026
+DESCRIPTION:Craft\nhttps://ma.to/event/kris-kringle-market-dec-20-20-dec-2
+ 026\n\nfarm:table's Kris Kringle Market runs Dec 16–21\, 3–6 PM daily
+ . Features local vendors including @tutone.art\, @spirson\, @voulezvous_c
+ rochet_avecmoi\, @bearycrafty\, and @sweetgirlsunday. Highlights include 
+ ornaments\, mugs\, French candies\, herb gardens\, lollipops\, hot cocoa\
+ , hot apple cider\, holiday cookie pops\, Wagging Tail gifts for pets\, a
+ nd on-site pet portraits by Tutone Arts. A Santa Paws gift-w
+END:VEVENT
+END:VCALENDAR

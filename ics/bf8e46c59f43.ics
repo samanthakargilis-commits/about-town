@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bf8e46c59f43@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T200000
+DTEND;TZID=America/Los_Angeles:20261220T020000
+SUMMARY:Frozen at DNA Lounge
+LOCATION:DNA Lounge\, 375 11th St\, San Francisco\, CA 94103\, San Francis
+ co
+URL:https://ma.to/event/frozen-at-dna-lounge-19-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/frozen-at-dna-lounge-19-
+ dec-2026\n\nSynked presents FROZEN\, a two-room trance night in San Franc
+ isco. The event runs from 8 PM to 2 AM. Admission is 18+ with photo ID. A
+ dvance tickets are available at dnalounge.com. Dazzle Room: Dirty-N-Divin
+ e (8–9 PM)\, Alastair James (9–10 PM)\, COFUN (10–11 PM)\, Duvala (
+ 11 PM–12 AM)\, Michael Liu (12–1 AM)\, and Triceradrops (1–2 AM). A
+ bove DNA: BLURR (8–9 PM)\, Derek Ryan (9–10 PM)\, Sequence Six (10–
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:df03278d5c7b@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261230T190000
+DTEND;TZID=America/Los_Angeles:20261230T203000
+SUMMARY:Well of Being
+LOCATION:SF Dharma Collective\, 2929 24th Street\, San Francisco\, CA 9411
+ 0 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/well-of-being-tickets-1999720908067
+DESCRIPTION:Meditation + Spirituality\nhttps://www.eventbrite.com/e/well-o
+ f-being-tickets-1999720908067\n\nEve offers Tibetan Buddhist tools couple
+ d with modern psychology for cultivating concentration\, emotional awaren
+ ess\, insight\, and compassion
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b99ea92308e9@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T190000
+DTEND;TZID=America/Los_Angeles:20261220T000000
+SUMMARY:Chic Cocktail Party
+LOCATION:Mushin Social Club\, 416 13th St\, Oakland\, Oakland
+URL:https://ma.to/event/chic-cocktail-party-19-dec-2026
+DESCRIPTION:Oakland\nhttps://ma.to/event/chic-cocktail-party-19-dec-2026\n
+ \nCHIC is an elegant cocktail party for the 35+ WLW community\, presented
+  by Social Life Presents and held as a pre-birthday celebration for Chane
+ y Turner at Mushin Social Club. The evening brings R&B\, refreshing cockt
+ ails and music from DJ Lady Ryan\, Black and DJ Kream. Guests dress up fo
+ r the occasion. Tickets are available.
+END:VEVENT
+END:VCALENDAR

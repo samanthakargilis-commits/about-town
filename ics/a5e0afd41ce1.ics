@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a5e0afd41ce1@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261220T190000
+DTEND;TZID=America/Los_Angeles:20261220T220000
+SUMMARY:Jason Crosby | Live @ Sweetwater Music Hall\, Mill Valley
+LOCATION:Sweetwater Music Hall\, 19 Corte Madera Avenue Mill Valley\, Mill
+  Valley
+URL:https://partiful.com/e/KpKL4GHayej4RxATUWdw
+DESCRIPTION:Mill Valley\nhttps://partiful.com/e/KpKL4GHayej4RxATUWdw\n\nJa
+ son Crosby live at Sweetwater Music Hall in Mill Valley on Sunday\, Decem
+ ber 20. With special guests Lebo (Dan Lebowitz)\, Steve Adams\, and Ezra 
+ Lipp. 🎶 Jam band 🎤 300-capacity room 🎟️ You need a ticket from
+  eTix to get in. RSVP here to get a reminder before the show and see who'
+ s going.
+END:VEVENT
+END:VCALENDAR

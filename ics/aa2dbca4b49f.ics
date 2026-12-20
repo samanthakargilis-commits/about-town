@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aa2dbca4b49f@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270104T000000
+DTEND;TZID=America/Los_Angeles:20270104T020000
+SUMMARY:Fiona Ma Swearing-In Ceremony
+LOCATION:California State Railroad Museum\, Old Sacramento\, San Francisco
+URL:https://ma.to/event/fiona-ma-swearing-in-ceremony-04-jan-2027
+DESCRIPTION:Spirituality + Museum exhibits\nhttps://ma.to/event/fiona-ma-s
+ wearing-in-ceremony-04-jan-2027\n\nFiona Ma is sworn in as California’s
+  51st Lieutenant Governor by the Honorable Willie L. Brown\, Jr. at the C
+ alifornia State Railroad Museum in Old Sacramento. The January 4\, 2027 s
+ wearing-in is a special tribute to Senator John Burton and Dr. William Ma
+ . Brown was the longest-serving Speaker of the California State Assembly 
+ and served two terms as Mayor of San Francisco.
+END:VEVENT
+END:VCALENDAR

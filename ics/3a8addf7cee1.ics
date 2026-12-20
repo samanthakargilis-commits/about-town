@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3a8addf7cee1@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T170000
+DTEND;TZID=America/Los_Angeles:20261220T013000
+SUMMARY:The Great Grinch Meetup
+LOCATION:Thriller Social Club\, 508 4th St.\, San Francisco\, CA\, San Fra
+ ncisco
+URL:https://ma.to/event/the-great-grinch-meetup-19-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/the-great-grinch-meetup-
+ 19-dec-2026\n\nThe Great Grinch Meetup is a Grinch- and Whoville-themed h
+ oliday party at Thriller Social Club. Highlights include a meet-and-greet
+  with the Grinch. Guests dressed to the theme (Grinch outfit or ugly swea
+ ter) receive a free $5 game card. Drink specials are available before 10p
+ m for those in theme: $5 mixed shots\, $6 beers and $7 cocktails. Red and
+  green Jello shots are also available for $5. Festi
+END:VEVENT
+END:VCALENDAR

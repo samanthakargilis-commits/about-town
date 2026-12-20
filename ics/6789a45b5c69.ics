@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6789a45b5c69@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T160000
+DTEND;TZID=America/Los_Angeles:20261220T020000
+SUMMARY:Sycamore Fund-Rager
+LOCATION:The Willows\, 1582 Folsom St\, San Francisco\, CA\, San Francisco
+URL:https://ma.to/event/fund-rager-syconium-fundraiser-19-dec-2026
+DESCRIPTION:Comedy + Art\nhttps://ma.to/event/fund-rager-syconium-fundrais
+ er-19-dec-2026\n\nThe Sycamore Fund-Rager is a fundraiser for staff membe
+ rs of The Sycamore following a police cruiser crash into the bar’s fron
+ t door. The event features vinyl sets by DJ Superclump and Sycamore Vinyl
+  DJs\, a raffle\, a custom photo booth\, art sales\, and food and drink s
+ pecials. The event runs from 4pm to 2am\, with raffle winners drawn at 9:
+ 30pm. Raffle tickets will be sold on-site\; prices: 1 for $2\,
+END:VEVENT
+END:VCALENDAR

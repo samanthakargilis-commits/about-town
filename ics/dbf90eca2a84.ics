@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dbf90eca2a84@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:World Premiere: Vox Lumina Intermedia Opera (Mission)
+LOCATION:Brava Theater\, 2781 24th St\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/world-premiere-vox-lumina-intermedia-opera-mis
+ sion/
+DESCRIPTION:Concerts + Theatre\nhttps://sf.funcheap.com/world-premiere-vox
+ -lumina-intermedia-opera-mission/\n\nOn Saturday\, January 23\, 2027 at 8
+ :00 pm and Sunday\, January 24\, 2027 at 4:00 pm at the Brava Theater in 
+ San Francisco’s Mission District\, Other Minds is proud to present the 
+ world premiere of Theresa Wong’s Vox Lumina. Vox Lumina is an intermedi
+ a opera and ...
+END:VEVENT
+END:VCALENDAR

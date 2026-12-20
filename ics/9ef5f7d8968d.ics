@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9ef5f7d8968d@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Free Bruno Mars “Finesse” Dance Break Class
+LOCATION:Smuin Center for Dance\, 1830 17th Street\, San Francisco\, CA 94
+ 103\, San Francisco
+URL:https://sf.funcheap.com/free-bruno-mars-finesse-dance-break-class-sf/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/free-bruno-mars-fine
+ sse-dance-break-class-sf/\n\nOne night\, one dance break. Learn the FINES
+ SE dance break to Bruno Mars in a single class. All levels welcome – we
+  use a music slowing app so everyone gets up to speed\, and there is an o
+ ptional performance at the end.
+END:VEVENT
+END:VCALENDAR

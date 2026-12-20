@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f88d5e9fd571@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:“Nights of Wonder” 2026: Holiday Market Under the Redwoods
+LOCATION:
+URL:https://nightsofwonder.com/
+DESCRIPTION:Fairs & festivals · Featured on Funcheap\nhttps://nightsofwon
+ der.com/\n\nDecember 10 – 27\, 2026 – San Francisco (Transamerica Red
+ wood Park) – FREE – A new holiday market transforms the redwood grove
+  beneath the Transamerica Pyramid into a winter wonderland\, with illumin
+ ated trees \, local artisan vendors\, festive food and drinks\, live perf
+ ormances\, outdoor holiday movies \, and even artificial snowfall every 3
+ 0 minutes . Enjoy everything from classical music and jazz to 
+END:VEVENT
+END:VCALENDAR

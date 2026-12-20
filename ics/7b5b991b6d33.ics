@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7b5b991b6d33@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;TZID=America/Los_Angeles:20270107T170000
+DTEND;TZID=America/Los_Angeles:20270107T220000
+SUMMARY:SF’s “Downtown First Thursdays” Free Monthly Street Party w/
+  Ruby Ibarra
+LOCATION:Natoma Caban\, 90 Natoma St.\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/sfs-downtown-thursdays-free-monthly-street-par
+ ty-ruby-ibarra-january-2027/
+DESCRIPTION:Gay / queer + Camp & Halloween · Thursday evening\nhttps://sf
+ .funcheap.com/sfs-downtown-thursdays-free-monthly-street-party-ruby-ibarr
+ a-january-2027/\n\nDowntown SF’s FREE massive monthly street party is b
+ ack for 2027! DFT returns on 1/7 with special guest Ruby Ibarra. All-ages
+  fun every first Thursday of the month\, sprinkle or shine. With drag\, D
+ J and live music performances\, food and retail vendors\, free activities
+ \, games and crafts\, ...
+END:VEVENT
+END:VCALENDAR

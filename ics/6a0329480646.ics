@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6a0329480646@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261220T130000
+DTEND;TZID=America/Los_Angeles:20261220T160000
+SUMMARY:Monkey Safari | Live @ Hotel VIA\, San Francisco
+LOCATION:Hotel VIA\, 138 King Street San Francisco\, San Francisco
+URL:https://partiful.com/e/Mz0nLwF4oLagiC2HEym8
+DESCRIPTION:New in your area\nhttps://partiful.com/e/Mz0nLwF4oLagiC2HEym8\
+ n\nMonkey Safari live at Hotel VIA in San Francisco on Sunday\, December 
+ 20. 🎶 Electronic 🎤 225-capacity room 🎟️ You need a ticket from
+  EventBrite to get in. RSVP here to get a reminder before the show and se
+ e who's going.
+END:VEVENT
+END:VCALENDAR

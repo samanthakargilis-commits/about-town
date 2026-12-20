@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5595b34d3fdd@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20270101T010000
+SUMMARY:Free New Year’s Eve 2026 Party w/ DJs + Champagne (Wild Side Wes
+ t)
+LOCATION:Wild Side West\, 424 Cortland Ave San Francisco\, CA 94110
+URL:https://sf.funcheap.com/free-years-eve-2026-party-djs-champagne-wild-s
+ ide-west/
+DESCRIPTION:Gay / queer · Thursday evening\nhttps://sf.funcheap.com/free-
+ years-eve-2026-party-djs-champagne-wild-side-west/\n\nLet’s ring in 202
+ 7 on New Year’s Eve at Wild Side West\, an LGBTQIA+ bar in Bernal Heigh
+ ts\, San Francisco. DJ Zanne spins from 8 p.m. Free champagne toast at mi
+ dnight. Free/no cover. Learn about this lesbian-owned establishment at wi
+ ldsidewest.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6ed6fd9c5bc9@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270111T180000
+DTEND;TZID=America/Los_Angeles:20270111T210000
+SUMMARY:Meetup Featuring Paul Klein (Browserbase) & David Crawshaw (exe)
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/exe-8qza
+DESCRIPTION:Discourse\nhttps://luma.com/exe-8qza\n\nJoin us on January 11t
+ h for our third developer meetup in San Francisco. Speakers Paul Klein\, 
+ Founder & CEO\, Browserbase. The Internet Wasn’t Built for Agents David
+  Crawshaw\, Co-founder & CEO\, exe Third speaker to be announced shortly 
+ Expect short technical talks\, Q&A\, good food\, drinks\, and even better
+  company. As always\, no vendor pitches. Just good technical conversation
+ s with people who love b
+END:VEVENT
+END:VCALENDAR

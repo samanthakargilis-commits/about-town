@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:894cd06dc7e6@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Abiogenesis Artist Talk
+LOCATION:Heron Arts\, 7 Heron St\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/abiogenesis-artist-talk/
+DESCRIPTION:Art + Discourse\nhttps://sf.funcheap.com/abiogenesis-artist-ta
+ lk/\n\nHear directly from artists Philip Beesley & Casey Curran! Join us 
+ January 21 for a compelling artist walk through of Abiogenesis\, a duo ex
+ hibition featuring Philip Beesley and Casey Curran. Abiogenesis brings to
+ gether the work of Philip Beesley and Casey Curran around an elusive phen
+ omenon: the emergence ...
+END:VEVENT
+END:VCALENDAR

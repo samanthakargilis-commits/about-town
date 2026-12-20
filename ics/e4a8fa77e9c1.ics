@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e4a8fa77e9c1@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261220T180000
+DTEND;TZID=America/Los_Angeles:20261220T200000
+SUMMARY:SF Fire Dept Holiday Decorations
+LOCATION:San Francisco\, San Francisco
+URL:https://ma.to/event/sf-fire-dept-holiday-decorations-20-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/sf-fire-dept-holiday-dec
+ orations-20-dec-2026\n\nThe SF Fire Department’s 7th Annual Fire Statio
+ n Community Holiday Decorations Competition takes place on Sunday\, Decem
+ ber 20\, 2026. Community members can view festive decorations at their di
+ strict’s SFFD station starting around 6:00 pm and see what community pa
+ rtners are offering. Judging takes place that evening\, and winners are a
+ nnounced the following day. Station members cover the costs of dec
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0cd26f63c961@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270113T180000
+DTEND;TZID=America/Los_Angeles:20270113T200000
+SUMMARY:“Metropolis” 100 Years Later: Free Silent Sci-Fi Classic from 
+ 1927
+LOCATION:Goethe-Institut San Francisco\, 657 Howard Street San Francisco\,
+  CA 94105
+URL:https://sf.funcheap.com/metropolis-100-years-free-silent-scifi-classic
+ -1927-sf/
+DESCRIPTION:Weird & unusual\nhttps://sf.funcheap.com/metropolis-100-years-
+ free-silent-scifi-classic-1927-sf/\n\nIn the city of Metropolis\, society
+  is split into two classes. Above ground\, the rich enjoy lives of privil
+ ege. From his “New Tower of Babel\,” Joh Fredersen (Alfred Abel) cont
+ rols the heart of the system: an underground Moloch of machines and explo
+ ited workers. His son ...
+END:VEVENT
+END:VCALENDAR

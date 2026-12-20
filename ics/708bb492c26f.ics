@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:708bb492c26f@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261220T000000
+DTEND;TZID=America/Los_Angeles:20261220T020000
+SUMMARY:A Doll’s House
+LOCATION:Haas-Lilienthal House\, San Francisco
+URL:https://ma.to/event/a-dolls-house-20-dec-2026
+DESCRIPTION:Theatre + Museum exhibits\nhttps://ma.to/event/a-dolls-house-2
+ 0-dec-2026\n\nSan Francisco Classical Theatre presents Henrik Ibsen’s A
+  Doll’s House as an immersive staging inside the Haas-Lilienthal House.
+  The cast includes drag0n_mistress\, edricyz\, ricecrackerkid\, annatakay
+ o\, J Jha\, afuscoactor\, eikoyh and dominic.marco.canty\, with live pian
+ o by James Napoli. Presented with the Gregangelo Museum and San Francisco
+  Heritage. Capacity is limited to 25 guests per performance.
+END:VEVENT
+END:VCALENDAR

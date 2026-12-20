@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:261f9c2b6355@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261220T103000
+DTEND;TZID=America/Los_Angeles:20261220T123000
+SUMMARY:Grinch Stole the Barber Battle #4
+LOCATION:Marina Community Center\, 340 Marina Blvd\, Pittsburg\, CA\, Pitt
+ sburg
+URL:https://ma.to/event/grinch-stole-the-barber-battle-4-20-dec-2026
+DESCRIPTION:Pittsburg\nhttps://ma.to/event/grinch-stole-the-barber-battle-
+ 4-20-dec-2026\n\nHOW THE GRINCH STOLE THE BARBER BATTLE #4 is a barber co
+ mpetition at Marina Community Center. The event includes an education cla
+ ss (10:30 AM)\, doors (12 PM)\, and the battle (1 PM). Guest DJ WEST CARO
+ LINA provides the music. General admission is $20 with a brand-new\, unwr
+ apped toy or $40 without a toy. All toys collected will go to children of
+  incarcerated parents. Competitor registration is open.
+END:VEVENT
+END:VCALENDAR

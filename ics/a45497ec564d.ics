@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a45497ec564d@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261219T200000
+DTEND;TZID=America/Los_Angeles:20261220T000000
+SUMMARY:Kikioke: Sleigh Queens Karaoke
+LOCATION:620 Jones\, 620 Jones St\, San Francisco\, CA 94102\, San Francis
+ co
+URL:https://ma.to/event/kikioke-sleigh-queens-karaoke-19-dec-2026
+DESCRIPTION:Singing\nhttps://ma.to/event/kikioke-sleigh-queens-karaoke-19-
+ dec-2026\n\nKikioke is a Sleigh Queens holiday karaoke night hosted by @s
+ weetestmilksf at 620 Jones. Enjoy nibbles\, cocktails\, karaoke and maybe
+  a Christmas carol. At 620 Jones on this day\, free cider is also availab
+ le with the purchase of food or drink for the last free-cider Saturday of
+  the year. No cover.
+END:VEVENT
+END:VCALENDAR

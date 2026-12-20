@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:71c56e376cdb@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261219T183000
+DTEND;TZID=America/Los_Angeles:20261219T223000
+SUMMARY:Lazy Bear Holiday Dinner
+LOCATION:Lazy Bear\, 3416 19th St\, San Francisco\, CA 94110\, San Francis
+ co
+URL:https://ma.to/event/lazy-bear-holiday-dinner-20-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/lazy-bear-holiday-dinner
+ -20-dec-2026\n\nLazy Bear's annual Holiday Dinner returns. The evening be
+ gins in the mezzanine for your first few courses before you are guided do
+ wnstairs to join the chefs in the dining room. The holiday-inspired menu 
+ draws on nostalgic favorites and is paired with selections from the cella
+ r\; the oldest pour this year dates to 1956. Tickets are $1\,200++ per pe
+ rson and include the menu and wine pairing. Tickets s
+END:VEVENT
+END:VCALENDAR

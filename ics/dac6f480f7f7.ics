@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dac6f480f7f7@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Jingle Jam at Nomikai
+LOCATION:48 S 1st St\, San Jose\, CA 95113 Dates: November 19 – December
+  26\, 2026 Nomikai gets festiv
+URL:https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars
+ /
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/sf-ba
+ y-areas-festive-christmas-bars/\n\nLocation: 48 S 1st St\, San Jose\, CA 
+ 95113 Dates: November 19 – December 26\, 2026 Nomikai gets festive with
+  Jingle Jam \, a holiday pop-up featuring seasonal cocktails\, Christmas 
+ décor and music. The Japanese-inspired cocktail bar offers a different t
+ ake on the traditional Christmas bar experience. View this post on Instag
+ ram A post shared by nomikai (@nomikaisj)
+END:VEVENT
+END:VCALENDAR

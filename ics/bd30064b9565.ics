@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bd30064b9565@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T190000
+DTEND;TZID=America/Los_Angeles:20261219T210000
+SUMMARY:Team Alice: A Small World Tour
+LOCATION:The Natural\, 358 Brannan St\, San Francisco\, San Francisco
+URL:https://ma.to/event/team-alice-a-small-world-tour-19-dec-2026
+DESCRIPTION:Concerts\nhttps://ma.to/event/team-alice-a-small-world-tour-19
+ -dec-2026\n\nTeam Alice headline a Small World Tour concert at The Natura
+ l\, presented by Lapse Of Memory\, with Slinger\, Petals For Armor and Ve
+ tch in support. Doors open at 7pm\; admission is $15.
+END:VEVENT
+END:VCALENDAR

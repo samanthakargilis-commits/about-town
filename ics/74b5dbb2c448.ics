@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:74b5dbb2c448@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261223T120000
+DTEND;TZID=America/Los_Angeles:20261223T180000
+SUMMARY:Gabe Weis: Containing Multitudes
+LOCATION:Wessling Contemporary\, San Francisco
+URL:https://ma.to/event/gabe-weis-containing-multitudes-23-dec-2026
+DESCRIPTION:Museum exhibits + Art\nhttps://ma.to/event/gabe-weis-containin
+ g-multitudes-23-dec-2026\n\nContaining Multitudes is Gabe Weis’s solo e
+ xhibition at Wessling Contemporary in San Francisco’s Union Square Dist
+ rict. The exhibition closes Dec. 23\, with gallery hours noon–6 p.m. Fe
+ atured work: Fleeting Time\, 2026\, acrylic on canvas\, 557⁄8 x 62 in. 
+ (142.00 x 157.50 cm). Artwork availability and pricing can be requested b
+ y direct message or by email at enquire@wessling.com.
+END:VEVENT
+END:VCALENDAR

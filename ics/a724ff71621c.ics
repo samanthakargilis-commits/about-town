@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a724ff71621c@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20270110T170000
+DTEND;TZID=America/Los_Angeles:20270110T190000
+SUMMARY:“San Francisco Signal” SF’s New Pro Women’s Volleyball Ope
+ ning Night (Bill Graham Civic)
+LOCATION:The Theater at Bill Graham Civic Auditorium\, 99 Grove Street\, S
+ an Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/san-francisco-signal-sfs-pro-womens-volleyball
+ -opening-night-bill-graham-civic/
+DESCRIPTION:Theatre\nhttps://sf.funcheap.com/san-francisco-signal-sfs-pro-
+ womens-volleyball-opening-night-bill-graham-civic/\n\nMake history with t
+ he San Francisco Signal\, the Bay Area’s newest professional women’s 
+ sports team\, as they take the court against LOVB Atlanta for their inaug
+ ural home match at the iconic Bill Graham Civic Auditorium! Experience wo
+ rld-class volleyball\, cheer on Olympic medalists and international stars
+ \, ...
+END:VEVENT
+END:VCALENDAR

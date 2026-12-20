@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bbf6a7a0c5a8@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261221T180000
+DTEND;TZID=America/Los_Angeles:20261221T200000
+SUMMARY:Frameline's Carol Day
+LOCATION:Roxie Theater\, San Francisco
+URL:https://ma.to/event/gate-blanchett-costume-contest-21-dec-2026
+DESCRIPTION:Singing + Theatre\nhttps://ma.to/event/gate-blanchett-costume-
+ contest-21-dec-2026\n\nFrameline’s fourth annual Carol Day returns to t
+ he Roxie Theater. The event includes a screening\, a Cate Blanchett costu
+ me contest with prizes\, and merchandise. Inspiration for your look inclu
+ des Petra’s Father or a Met Gala heist. After the screening\, join the 
+ event at Mother bar for Martini Monday\, featuring a $10 martini special 
+ for Carol Day ticket holders. Advance tickets are sold out\; rush t
+END:VEVENT
+END:VCALENDAR

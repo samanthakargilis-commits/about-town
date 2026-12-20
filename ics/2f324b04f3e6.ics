@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2f324b04f3e6@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261222T173000
+DTEND;TZID=America/Los_Angeles:20261222T193000
+SUMMARY:Crochet With Kitties
+LOCATION:Whiskerwood Haven\, 3000 Geary Blvd\, San Francisco\, CA\, San Fr
+ ancisco
+URL:https://ma.to/event/crochet-with-kitties-22-dec-2026
+DESCRIPTION:Craft\nhttps://ma.to/event/crochet-with-kitties-22-dec-2026\n\
+ nJoin us for a beginner-friendly\, step-by-step crochet session held amon
+ g the resident cats at Whiskerwood Haven. Participants will make a festiv
+ e Christmas cat coaster and take home a crochet starter kit. All supplies
+  are provided. Open to beginners and seasoned crocheters alike. Advance b
+ ooking is available through the lounge's online booking page.
+END:VEVENT
+END:VCALENDAR

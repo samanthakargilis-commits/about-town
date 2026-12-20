@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:950b132d6e52@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261221T110000
+DTEND;TZID=America/Los_Angeles:20261221T190000
+SUMMARY:Winter Walk
+LOCATION:Union Square\, Maiden Lane between Stockton and Kearny + Grant Av
+ enue between Post and Geary\, San Francisco\, San Francisco
+URL:https://ma.to/event/winter-walk-at-union-square-21-dec-2026
+DESCRIPTION:Craft\nhttps://ma.to/event/winter-walk-at-union-square-21-dec-
+ 2026\n\nSan Francisco's Winter Walk returns to two car-free blocks: Maide
+ n Lane between Stockton and Kearny\, and Grant Avenue between Post and Ge
+ ary. This free European-style market features wooden chalets with rotatin
+ g local makers\, holiday gifts\, food\, drinks\, and daily live entertain
+ ment on Grant Avenue. Presented by JPMorganChase\, the market runs Decemb
+ er 9–27\, 2026 (closed Christmas Day). Highlights 
+END:VEVENT
+END:VCALENDAR

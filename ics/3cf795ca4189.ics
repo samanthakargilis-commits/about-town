@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3cf795ca4189@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Sadderday: An Emo/Pop-Punk/Screamo Dance Party
+LOCATION:SF\, 2800 24th St\, San Francisco\, CA 94110\, San Francisco
+URL:https://sf.funcheap.com/sadderday-an-emo-pop-punk-screamo-dance-party-
+ sf-105/
+DESCRIPTION:Dance nights\nhttps://sf.funcheap.com/sadderday-an-emo-pop-pun
+ k-screamo-dance-party-sf-105/\n\nSubmitted by the Event OrganizerSadderda
+ y: An Emo/Pop-Punk/Screamo Dance Party | SF Sadderday A night to relive t
+ he days of white belts\, myspace\, and bangs. Lots of them. Emo\, pop pun
+ k\, post-hardcore\, screamo\, indie\, electro\, 90s and 2000s all night l
+ ong. The party gets down at 9:30 pm on the First Thursday of each month a
+ t Pop’s Bar. – Updated 6/4/19 – Event info last checked via website
+  Upcoming
+END:VEVENT
+END:VCALENDAR

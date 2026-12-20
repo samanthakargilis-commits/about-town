@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4561c8abfc24@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261225T210000
+DTEND;TZID=America/Los_Angeles:20261226T013000
+SUMMARY:27th Annual “BlackXMass” Christmas/ Solstice Variety Show
+LOCATION:The Knockout\, 3223 Mission St\, San Francisco\, CA\, San Francis
+ co
+URL:https://sf.funcheap.com/27th-annual-blackxmass-christmas-solstice-vari
+ ety-show-sf/
+DESCRIPTION:A yearly tradition\nhttps://sf.funcheap.com/27th-annual-blackx
+ mass-christmas-solstice-variety-show-sf/\n\nKarla LaVey’s First Satanic
+  Church presents the 27th Annual Black X Mass A San Francisco tradition o
+ n Christmas night Acts in this year’s variety show will include: The Te
+ mple Beautiful Band – a punk\, new wave cover band founded by actor\, s
+ inger Geoffrey Pond\, CHARM WORLD ...
+END:VEVENT
+END:VCALENDAR

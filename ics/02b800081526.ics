@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:02b800081526@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261226T110000
+DTEND;TZID=America/Los_Angeles:20261226T130000
+SUMMARY:Coffee and Conversation at the Cove
+LOCATION:The Cove on Castro\, 434 Castro St\, San Francisco\, CA San Franc
+ isco\, San Francisco
+URL:https://www.meetup.com/discovery-community-san-francisco-bay-area/even
+ ts/317727053/
+DESCRIPTION:Discourse + Gay / queer\nhttps://www.meetup.com/discovery-comm
+ unity-san-francisco-bay-area/events/317727053/\n\nCome join us for our mo
+ nthly informal get-together at The Cove\, 434 Castro St. Meet other guys\
+ , learn about upcoming Discovery events\, and enjoy some scintillating co
+ nversations.
+END:VEVENT
+END:VCALENDAR

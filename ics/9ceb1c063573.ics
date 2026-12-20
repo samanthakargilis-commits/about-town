@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9ceb1c063573@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T130000
+DTEND;TZID=America/Los_Angeles:20261219T153000
+SUMMARY:Snow Queen
+LOCATION:Mountain View Center for the Performing Arts\, 500 Castro St\, Mo
+ untain View
+URL:https://www.destinationpaloalto.com/calendar#/details/20707841
+DESCRIPTION:Mountain View\nhttps://www.destinationpaloalto.com/calendar#/d
+ etails/20707841\n\nBayer Ballet stages The Snow Queen\, a full-length bal
+ let about a young girl's quest to rescue her friend from the Snow Queen's
+  icy spell.
+END:VEVENT
+END:VCALENDAR

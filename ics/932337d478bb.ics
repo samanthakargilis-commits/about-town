@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:932337d478bb@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Joe Nichols Live at “Hot Country Nights” at Graton (Rohnert Pa
+ rk)
+LOCATION:Graton Resort & Casino\, 288 Golf Course Dr W\, Rohnert Park\, CA
+ \, Rohnert Park
+URL:https://sf.funcheap.com/joe-nichols-live-hot-country-nights-graton-roh
+ nert-park/
+DESCRIPTION:Concerts · Rohnert Park\nhttps://sf.funcheap.com/joe-nichols-
+ live-hot-country-nights-graton-rohnert-park/\n\nPresented by Graton Resor
+ t & Casino and Froggy 92.9 Hot Country Nights Live in The Event at Graton
+  Resort & Casino. Doors Open at 7:00PM. Reserved Seating Only. Exclusive 
+ Bars Available Inside Concert Venue. Tickets On Sale Now! TICKETS STARTIN
+ G AT $49 PLUS APPLICABLE FEES Must be 21+ to attend.
+END:VEVENT
+END:VCALENDAR

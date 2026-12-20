@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:92ab4c471b79@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270130T190000
+DTEND;TZID=America/Los_Angeles:20270130T210000
+SUMMARY:HEART FROM THE START
+LOCATION:The Berkeley Alembic\, 2820 Seventh Street Berkeley\, CA 94710\, 
+ Berkeley\, CA Berkeley\, Berkeley
+URL:https://www.meetup.com/riseandroot/events/317869246/
+DESCRIPTION:Discourse + Dance nights · Berkeley\nhttps://www.meetup.com/r
+ iseandroot/events/317869246/\n\n:: HEART FROM THE START :: Connection Gam
+ es • Conscious Socializing • DJ Dance Party a new monthly combining c
+ onnection games\, tea & elixir socializing breaks\, great music & dancing
+  w/live DJs Boogiemeister & Elom playing House music (deep/World/tribal/g
+ lobal/melodic house to warm the Heart)! This event will be bringing the h
+ ealth & wellness and Music/Dance community together on a regular basis! T
+END:VEVENT
+END:VCALENDAR

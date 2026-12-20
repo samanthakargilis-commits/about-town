@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d0a8c0283b9d@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270121T180000
+DTEND;TZID=America/Los_Angeles:20270121T190000
+SUMMARY:Yasser El-Sayed with Chia-Chia Lin
+LOCATION:Kepler's Books\, 1010 El Camino Real Menlo Park\, CA\, 94025\, Me
+ nlo Park
+URL:https://www.keplers.org/upcoming-events-internal/el-sayed
+DESCRIPTION:Reading · Thursday evening · Menlo Park\nhttps://www.keplers
+ .org/upcoming-events-internal/el-sayed\n\nStanford professor Yasser El-Sa
+ yed joins us to discuss his debut novel\, Storm from a Distant Country \,
+  which explores the human yearning for connection and a place in the worl
+ d to call home.
+END:VEVENT
+END:VCALENDAR

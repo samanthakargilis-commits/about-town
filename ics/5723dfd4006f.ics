@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5723dfd4006f@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Miracle at Kona’s Street Market
+LOCATION:32 3rd St\, San Francisco\, CA 94103 Dates: November 27 – Decem
+ ber 31\, 2026 Pacific Cocktail
+URL:https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars
+ /
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/sf-ba
+ y-areas-festive-christmas-bars/\n\nLocation: 32 3rd St\, San Francisco\, 
+ CA 94103 Dates: November 27 – December 31\, 2026 Pacific Cocktail Haven
+ ’s sister bar\, Kona’s Street Market\, gets its own Miracle holiday t
+ akeover. Expect the same over-the-top Christmas decorations and festive c
+ ocktails\, with a tropical twist. It’s another chance to experience the
+  popular holiday pop-up without heading far from downtown.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:97d696e2c7b2@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20261231T220000
+SUMMARY:SamTrans
+LOCATION:
+URL:https://www.samtrans.com/rider-info/holiday-service
+DESCRIPTION:Featured on Funcheap · Thursday evening\nhttps://www.samtrans
+ .com/rider-info/holiday-service\n\nConfirmed for 12/31/25\; Last Checked 
+ 12/17/26 We’re waiting for 2026 details\; here’s what happened in 202
+ 5: SamTrans is once again offering free bus service on New Year’s Eve. 
+ Free fares will be available systemwide from 8 p.m. on Wednesday\, Dec. 3
+ 1\, through 3 a.m. on Thursday\, Jan. 1\, 2026. On New Year’s Day\, Thu
+ rsday\, Jan. 1\, SamTrans will operate on its holiday service schedule wi
+ th reduced bus
+END:VEVENT
+END:VCALENDAR

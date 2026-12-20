@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8f521ff60447@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year’s Eve Rooftop Party at Kaiyō Rooftop
+LOCATION:Kaiyō Rooftop\, 12th Floor\, 701 3rd Street\, San Francisco\, CA
+ \, San Francisco
+URL:https://sf.funcheap.com/years-eve-rooftop-party-kaiy-rooftop-sf/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/years-eve-rooftop-pa
+ rty-kaiy-rooftop-sf/\n\nNYE Rooftop Party at KAIYŌ Rooftop 9PM to 1AM | 
+ 21+ | Doors at 9PM ‍ Sparkling lights. NYE cocktails. DJ AWOOGA on the 
+ decks. The whole SF skyline at your feet. When the clock hits 12\, we cou
+ nt down together\, pop the champagne\, and watch fireworks burst ...
+END:VEVENT
+END:VCALENDAR

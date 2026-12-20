@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5756f82789b5@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270113T140000
+DTEND;TZID=America/Los_Angeles:20270113T170000
+SUMMARY:Compound x Benchling - Data Factories Today and Tomorrow
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/6izmo2nt
+DESCRIPTION:Near work for lunch\nhttps://luma.com/6izmo2nt\n\nCome to this
+  Compound Research Day with Benchling to understand the emerging field of
+  bio data factories. We will have several speakers discussing their data 
+ factory platforms and sales to pharma and AI labs. We will also have a co
+ uple speakers discussing what's next. What about factories for building n
+ ew bio assays? What is the robot building the robot version of data facto
+ ries? We still have a c
+END:VEVENT
+END:VCALENDAR

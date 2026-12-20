@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7f574a8ceb52@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Almaden Valley Athletic Club’s Annual New Year Kickoff Event
+LOCATION:Almaden Valley Athletic Club\, 5400 Camden Avenue\, San Jose\, CA
+  95124\, San Jose
+URL:https://sf.funcheap.com/almaden-valley-athletic-clubs-annual-year-kick
+ off-event/
+DESCRIPTION:A yearly tradition · San Jose\nhttps://sf.funcheap.com/almade
+ n-valley-athletic-clubs-annual-year-kickoff-event/\n\nReady to kick off t
+ he new year with some movement? Join Almaden Valley Athletic Club (AVAC) 
+ for its annual New Year’s Kickoff Event. Everyone is welcome\, includin
+ g AVAC members\, nonmembers\, and families with young children. This comm
+ unity event offers an opportunity to try new fitness classes\, ...
+END:VEVENT
+END:VCALENDAR

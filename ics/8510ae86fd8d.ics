@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8510ae86fd8d@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261222T190000
+DTEND;TZID=America/Los_Angeles:20261222T210000
+SUMMARY:Christmas Fondue Feast After Dark
+LOCATION:Barber Lee Spirits\, San Francisco
+URL:https://ma.to/event/christmas-fondue-feast-after-dark-22-dec-2026
+DESCRIPTION:Museum exhibits\nhttps://ma.to/event/christmas-fondue-feast-af
+ ter-dark-22-dec-2026\n\nA seated Christmas Fondue Feast After Dark in a l
+ ow-light room\, with the venue lights off and the Christmas Village illum
+ inated\, offered on Mondays and Tuesdays from December 8 through December
+  29. Tickets are sold per table. The $230 ticket covers one table for two
+  to four people\; children are welcome. Each table includes a bottle of w
+ ine\, roasted prosciutto purses\, assorted cheeses and salumi\, h
+END:VEVENT
+END:VCALENDAR

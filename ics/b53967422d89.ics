@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b53967422d89@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261225T180000
+DTEND;TZID=America/Los_Angeles:20261225T210000
+SUMMARY:Nights of Wonder 2026: Christmas “Grinch” Outdoor Movie + Nigh
+ t Market Under the Redwoods
+LOCATION:Transamerica Redwood Park\, Clay Street between Montgomery and Sa
+ nsome\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/nights-of-wonder-2026-christmas-grinch-outdoor
+ -movie-night-market-under-the-redwoods-sf/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/nights-of-wonder-202
+ 6-christmas-grinch-outdoor-movie-night-market-under-the-redwoods-sf/\n\nN
+ ights of Wonder: Pyramid of Light\, a free\, 12-night holiday market in t
+ he redwood grove beneath the Transamerica Pyramid. Nights of Wonder: Pyra
+ mid of Light comes this December at one of San Francisco’s most iconic 
+ landmarks. The free 12-night market in Redwood Park presents performances
+  ...
+END:VEVENT
+END:VCALENDAR

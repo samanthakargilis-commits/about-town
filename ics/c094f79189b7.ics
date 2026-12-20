@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c094f79189b7@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261220T170000
+DTEND;TZID=America/Los_Angeles:20261220T230000
+SUMMARY:Petite Percebes Birthday Bash
+LOCATION:Dalva & The Hideout\, 3121 16th St\, SF\, San Francisco
+URL:https://ma.to/event/petite-percebes-birthday-bash-20-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/petite-percebes-birthday
+ -bash-20-dec-2026\n\nPetite Percebes celebrates its third year with a bir
+ thday bash at Dalva & The Hideout. The evening runs from 5pm to 11pm\, wi
+ th food served from 5pm to 10pm and DJs from 6pm to 11pm. The food menu i
+ ncludes olives\, pintxos\, piparras\, tomatoes\, broiled oysters\, pommes
+  purée and a birthday cake. Sounds are curated by Güera Loca\, Bloodcur
+ rant and Mezcal Mija.
+END:VEVENT
+END:VCALENDAR

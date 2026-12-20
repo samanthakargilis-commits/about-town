@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:466ff40971e5@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261231T193000
+DTEND;TZID=America/Los_Angeles:20261231T213000
+SUMMARY:NYE Live: Wain Famous at The Savoy Tivoli
+LOCATION:The Savoy Tivoli\, 1434 Grant Ave San Francisco\, San Francisco
+URL:https://partiful.com/e/7qj8nvoHdBufVlGlNKS0
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/7qj8nvoHdBufVlGlNKS0\
+ n\nIt's a Wain Famous New Year! Come to The Savoy Tivoli on New Years Eve
+  for a night of pop\, rock\, and country hits along with all the Champagn
+ e and drinks you can handle. If you're still standing\, DJ Doc Fu on at 1
+ 1 to keep things moving until close. FREE entry! Come ready to dance and 
+ prepared for us to knock your socks off!!
+END:VEVENT
+END:VCALENDAR

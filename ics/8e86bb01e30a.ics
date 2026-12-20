@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8e86bb01e30a@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Recent Sins & Consequences: Derek Noble & Jeff Rassier
+LOCATION:ATAK Gallery\, 1038 Larkin St\, San Francisco\, CA 94109\, San Fr
+ ancisco
+URL:https://sf.funcheap.com/sins-consequences-derek-noble-jeff-rassier/
+DESCRIPTION:Museum exhibits + Art\nhttps://sf.funcheap.com/sins-consequenc
+ es-derek-noble-jeff-rassier/\n\nJeff Rassier painted the seven deadly sin
+ s. Derek Noble painted the devils that might be waiting afterward. A joke
+  between two tattooers became an exhibition that pairs Rassier’s seven 
+ paintings with Noble’s medieval-inspired visions of Hell. Opening recep
+ tion at ATAK Gallery\, 1038 Larkin St\, San ...
+END:VEVENT
+END:VCALENDAR

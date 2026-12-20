@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1bb2e8b47bfb@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261230T190000
+DTEND;TZID=America/Los_Angeles:20261230T210000
+SUMMARY:New Years Speed Dating for 40s/50s
+LOCATION:ERIA Marina\, 2300 Chestnut St\, San Francisco\, CA 94123\, USA\,
+  San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/iwanttodothatsf/events/317650120/
+DESCRIPTION:New in your area\nhttps://www.meetup.com/iwanttodothatsf/event
+ s/317650120/\n\nMeet new single friends\, j40s/50s\, 5 minutes at a time\
+ , for the New Year! The #1 New Years Resolution each year for singles (ot
+ her than losing weight!) is to find a romantic partner. Here’s your cha
+ nce to get a head start! Dress to impress. **[DISCOUNT TICKETS](https://w
+ ww.eventbrite.com/e/new-years-speed-dating-for-40s50s-tickets-20047387756
+ 44?aff=oddtdtcreator&keep_tld=true)**: $35/early birds. 
+END:VEVENT
+END:VCALENDAR

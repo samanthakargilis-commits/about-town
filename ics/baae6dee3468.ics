@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:baae6dee3468@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:The Essential Etiquette for House Parties and Hijinks
+LOCATION:Historic Hoover Theater\, 1635 Park Ave\, San Jose\, San Jose
+URL:https://sf.funcheap.com/essential-etiquette-house-parties-hijinks/
+DESCRIPTION:Comedy + Theatre · San Jose\nhttps://sf.funcheap.com/essentia
+ l-etiquette-house-parties-hijinks/\n\nSet against the glitter of Hollywoo
+ d in the hot summer of 1928\, The Essential Etiquette for House Parties a
+ nd Hijinks is a fast-paced original screwball comedy written by Ashauer H
+ ostetter for Starhouse Theatre Collective that draws on the farcical work
+ s of Wilde and Coward and ...
+END:VEVENT
+END:VCALENDAR

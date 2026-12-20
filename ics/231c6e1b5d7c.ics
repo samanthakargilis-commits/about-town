@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:231c6e1b5d7c@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Sing It Yourself Messiah 2026: Get Ready to Sing
+LOCATION:McKenna Theater (SF State)\, 1600 Holloway Ave\, San Francisco\, 
+ CA\, San Francisco
+URL:https://sf.funcheap.com/sing-messiah-2026-ready-sing/
+DESCRIPTION:Singing + Theatre\nhttps://sf.funcheap.com/sing-messiah-2026-r
+ eady-sing/\n\nRaise your voice in the Bay Area’s beloved holiday tradit
+ ion – Handel’s Sing It Yourself Messiah — sung by the audience and 
+ all! Whether you’re a seasoned singer or just love a good singalong\, t
+ his is choral magic the whole community creates together. Featuring Soloi
+ sts: Ann ...
+END:VEVENT
+END:VCALENDAR

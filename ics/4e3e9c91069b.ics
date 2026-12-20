@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4e3e9c91069b@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;TZID=America/Los_Angeles:20270101T170000
+DTEND;TZID=America/Los_Angeles:20270101T200000
+SUMMARY:Castro Art Walk
+LOCATION:Art House SF\, 2324 Market St\, Ste B San Francisco\, San Francis
+ co
+URL:https://partiful.com/e/mTtjRMnDbE6mhQlduHBR
+DESCRIPTION:Gay / queer + Art\nhttps://partiful.com/e/mTtjRMnDbE6mhQlduHBR
+ \n\nThe Castro Art Walk opens galleries and shops across the Castro on Ne
+ w Year's Day\, Friday\, January 1\, from 5:00 to 8:00 PM. The free monthl
+ y first-Friday walk is self-guided\, starting at Art House SF Gallery\, 2
+ 324B Market Street. The walk falls on its usual first-Friday night\, and 
+ no holiday skip was found. This event is not hosted by Partiful. It is an
+  event we recommend\, hosted by Castro Art Wal
+END:VEVENT
+END:VCALENDAR

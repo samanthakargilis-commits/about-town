@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f1c6610d9488@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Stand-Up Comedy Show: Stand-Up at The Garden
+LOCATION:Marvin Gardens\, 1160 Old County Rd\, Belmont\, Belmont
+URL:https://sf.funcheap.com/standup-comedy-show-standup-garden-2/
+DESCRIPTION:Comedy · Belmont\nhttps://sf.funcheap.com/standup-comedy-show
+ -standup-garden-2/\n\nWelcome to this Very Special Edition of “Stand-Up
+  @The Garden!” Come and Enjoy a Comedy Show Before Christmas Eve! “St
+ and-Up @The Garden” is the newest & hottest comedy show in the Peninsul
+ a and it takes place at Marvin Gardens on Wednesday\, December 23rd. Marv
+ in Gardens is a ...
+END:VEVENT
+END:VCALENDAR

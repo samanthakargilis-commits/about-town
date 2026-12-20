@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ecabce4cc1e1@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270110T130000
+DTEND;TZID=America/Los_Angeles:20270110T150000
+SUMMARY:Language Alchemy
+LOCATION:SF Dharma Collective\, 2929 24th St\, San Francisco\, CA San Fran
+ cisco\, San Francisco
+URL:https://www.meetup.com/san-francisco-mindfulness-meetup/events/3176915
+ 28/
+DESCRIPTION:Meditation\nhttps://www.meetup.com/san-francisco-mindfulness-m
+ eetup/events/317691528/\n\n## Navigating Family Dynamics through Consciou
+ s Communication #### **A hybrid workshop series with Alejandra Siroka** #
+ ### **Every Second Sunday from 1 pm - 3 pm** **Drop-ins welcome!** Family
+  is where we first learned to communicate\, and where we first learned wh
+ at not to say. Long before we had words for it\, we internalized our fami
+ ly’s unspoken rules: which feelings were welcome\, which topics l
+END:VEVENT
+END:VCALENDAR

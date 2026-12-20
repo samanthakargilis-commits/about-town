@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e4f719904b40@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270111T080000
+DTEND;TZID=America/Los_Angeles:20270111T110000
+SUMMARY:Lux Capital x Benchling Executive JPM Breakfast
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/3aclita0
+DESCRIPTION:New in your area\nhttps://luma.com/3aclita0\n\nJoin us for an 
+ informal breakfast gathering that brings together senior executives and i
+ nnovators from the biotech and pharmaceutical communities to connect\, ex
+ change insights\, and explore opportunities for collaboration. Start your
+  day with meaningful conversations in a relaxed setting as we kick off JP
+ M Healthcare Week. We hope you’ll join us as your schedule allows. By r
+ egistering for this even
+END:VEVENT
+END:VCALENDAR

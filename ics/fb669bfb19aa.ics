@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fb669bfb19aa@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20270118T100000
+DTEND;TZID=America/Los_Angeles:20270118T120000
+SUMMARY:San Francisco Chinatown Social Justice Tour with Josh Chuck
+LOCATION:Corner of California St. and Grant Ave.\, in front of Saint Mary'
+ s Cathedral\, 660 California Street\, San Francisco\, CA 94108 San Franci
+ sco\, San Francisco
+URL:https://www.eventbrite.com/e/san-francisco-chinatown-social-justice-to
+ ur-with-josh-chuck-tickets-2007041982598
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/san-francisco-c
+ hinatown-social-justice-tour-with-josh-chuck-tickets-2007041982598\n\nInt
+ eractive 2-hour walking tour of SF Chinatown\, led by fourth-generation C
+ hinatown native and co-director/producer of 'CHINATOWN RISING'
+END:VEVENT
+END:VCALENDAR

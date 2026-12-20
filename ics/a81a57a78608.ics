@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a81a57a78608@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261219T180000
+DTEND;TZID=America/Los_Angeles:20261219T210000
+SUMMARY:Nights of Wonder 2026: “Home Alone” Outdoor Movie Night + Nigh
+ t Market Under the Redwoods
+LOCATION:Transamerica Redwood Park\, Clay Street between Montgomery and Sa
+ nsome\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/nights-of-wonder-2026-home-alone-outdoor-movie
+ -night-night-market-under-the-redwoods-sf/
+DESCRIPTION:Concerts\nhttps://sf.funcheap.com/nights-of-wonder-2026-home-a
+ lone-outdoor-movie-night-night-market-under-the-redwoods-sf/\n\nNights of
+  Wonder 2026: SF’s Free Holiday Market Under the Redwoods (Dec. 10-27) 
+ Nights of Wonder 2026: Free Holiday Market in SF (December 10-27) Nights 
+ of Wonder: Pyramid of Light\, a free\, 12-night holiday market in the red
+ wood grove beneath the Transamerica Pyramid. Nights of Wonder: Pyramid of
+  Light comes this December at one of San Francisco’s most iconic landma
+ rks. The free 12-night market in
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:462a643c2630@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Make the Yuletide Gay: Safe Words Queer Comedy Showcase
+LOCATION:SF Eagle\, 398 12th St.\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/yuletide-gay-safe-words-queer-comedy-showcase/
+DESCRIPTION:Comedy + Gay / queer\nhttps://sf.funcheap.com/yuletide-gay-saf
+ e-words-queer-comedy-showcase/\n\nWednesday\, December 23 | 7 PM SF Eagle
+ \, 398 12th Street\, San Francisco 21+ | ♿ Accessible venue Give yourse
+ lf the gift of queer comedy this holiday season! Before the Christmas fes
+ tivities take over\, join Safe Words for a night of laughter\, queer comm
+ unity\, and a little relief from ...
+END:VEVENT
+END:VCALENDAR

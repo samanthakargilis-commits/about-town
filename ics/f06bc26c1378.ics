@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f06bc26c1378@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261220T150000
+DTEND;TZID=America/Los_Angeles:20261220T180000
+SUMMARY:$30 Tix: Women’s College Basketball w/ Cal & Stanford “Bay Are
+ a Women’s Classic” (Chase Center)
+LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, San Franci
+ sco
+URL:https://sf.funcheap.com/invisalign-bay-area-womens-classic/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/invisalign-bay-area-
+ womens-classic/\n\nReady for a double dose of elite collegiate hoops? Joi
+ n Chase Center for the Invisalign Bay Area Women’s Classic featuring fo
+ ur teams in a women’s college basketball doubleheader: Game 1: Cal vs. 
+ Nebraska — 3:00 PM Game 2: Stanford vs. Ohio State — 5:30 PM Doors op
+ en: 2:00 ...
+END:VEVENT
+END:VCALENDAR

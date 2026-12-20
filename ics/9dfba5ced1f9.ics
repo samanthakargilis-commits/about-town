@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9dfba5ced1f9@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T200000
+DTEND;TZID=America/Los_Angeles:20261219T220000
+SUMMARY:Cookie Picnic at the Ferry Building
+LOCATION:
+URL:https://secretsanfrancisco.com/cookie-picnic-ferry-building-sf-decembe
+ r-tickets/
+DESCRIPTION:New in your area\nhttps://secretsanfrancisco.com/cookie-picnic
+ -ferry-building-sf-december-tickets/\n\nThis Saturday\, December 19\, San
+  Francisco’s Ferry Building is hosting a festive cookie picnic. Attende
+ es each bring two dozen cookies to swap with fellow bakers. Organizers ar
+ e expecting an impressive 20\,000 cookies at the event\, so you’ll have
+  plenty to choose from. Bakers are encouraged to fully embrace the holida
+ y spirit with their cookies. Instead of classic chocolate chip cookies\, 
+ attendees a
+END:VEVENT
+END:VCALENDAR

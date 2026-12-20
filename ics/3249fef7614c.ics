@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3249fef7614c@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261220T120000
+DTEND;TZID=America/Los_Angeles:20261220T123000
+SUMMARY:Pas de feuille
+LOCATION:ATA Window Gallery\, 21st & Valencia\, San Francisco\, San Franci
+ sco
+URL:https://ma.to/event/pas-de-feuille-20-dec-2026
+DESCRIPTION:Art\nhttps://ma.to/event/pas-de-feuille-20-dec-2026\n\nPas de 
+ feuille is performed in three 30-minute sessions on December 20 as part o
+ f the 11th Almost-Public/Semi-Exposed programme at the ATA Window Gallery
+ \, 21st and Valencia in San Francisco. The first session runs from 12 to 
+ 12:30PM.
+END:VEVENT
+END:VCALENDAR

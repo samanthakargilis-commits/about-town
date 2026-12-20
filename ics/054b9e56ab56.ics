@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:054b9e56ab56@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270116T160000
+DTEND;TZID=America/Los_Angeles:20270116T173000
+SUMMARY:Stellabration: A 30th Anniversary Tribute to Stella
+LOCATION:Palace of Fine Arts Theatre\, 3301 Lyon Street\, San Francisco\, 
+ CA 94123 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/stellabration-a-30th-anniversary-tribute-
+ to-stella-tickets-2004610764760
+DESCRIPTION:Comedy + Fairs & festivals\nhttps://www.eventbrite.com/e/stell
+ abration-a-30th-anniversary-tribute-to-stella-tickets-2004610764760\n\nSF
+  Sketchfest: The San Francisco Comedy Festival presents 3 weeks of non-st
+ op live sketch\, improv\, stand-up\, podcasts\, reunions\, and more!
+END:VEVENT
+END:VCALENDAR

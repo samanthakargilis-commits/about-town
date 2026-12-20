@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:50db7e43c1cd@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270116T170000
+DTEND;TZID=America/Los_Angeles:20270116T220000
+SUMMARY:Eliminators (E.F.F.E Record Release Show)
+LOCATION:Sunset Village Music Hall\, 4114 Judah Street\, San Francisco\, C
+ alifornia 94122\, United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6af74ba3fd864c000108e759
+DESCRIPTION:New in your area\nhttps://dice.fm/event/6af74ba3fd864c000108e7
+ 59\n\nR'N'RG Presents: Eliminators (record release show) Slugger The Diff
+ erence Ante Mr. Radical Our Fight Saturday January 16th 2027 Sunset Villa
+ ge Music Hall 4114 Judah St San Francisco\, CA 94122 $15 in adv $20 dos D
+ oors at 5pm Music ends before 10pm ALL AGES
+END:VEVENT
+END:VCALENDAR

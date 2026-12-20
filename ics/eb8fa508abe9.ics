@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eb8fa508abe9@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261219T170000
+DTEND;TZID=America/Los_Angeles:20261219T190000
+SUMMARY:Salsa en Navidad at The Ramp
+LOCATION:The Ramp\, San Francisco
+URL:https://ma.to/event/salsa-en-navidad-at-the-ramp-19-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/salsa-en-navidad-at-the-
+ ramp-19-dec-2026\n\nSalsa en Navidad brings live salsa to The Ramp with J
+ ulio Bravo y su Orquesta Salsabor at 5 PM\, alongside DJ Antonio and DJ E
+ MC on the dance floor. Doors open at 4 PM under the warm\, cozy waterfron
+ t tent. Festive cocktails are available. Admission is $20 for the night a
+ nd is limited to guests 21 and older. Table reservations are available th
+ rough Eventbrite.
+END:VEVENT
+END:VCALENDAR

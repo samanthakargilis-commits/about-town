@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bc7a52f2a355@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261226T130000
+DTEND;TZID=America/Los_Angeles:20261226T150000
+SUMMARY:LGBTQ+ Singles Hike (Tilden Park)
+LOCATION:Lake Anza Parking Lot\, Lake Anza Rd\, Berkeley\, CA 94708\, USA\
+ , Berkeley\, CA Berkeley\, Berkeley
+URL:https://www.meetup.com/together-date-and-friends/events/317698839/
+DESCRIPTION:Gay / queer + Musical theatre · Berkeley\nhttps://www.meetup.
+ com/together-date-and-friends/events/317698839/\n\nJoin a chill hike to m
+ eet LGBTQ+ singles\, enjoy nature\, and maybe find your next adventure bu
+ ddy! A hike for LGBTQ+ Singles at Tilden Park. Come enjoy this free outdo
+ or hike. Meet some new people. ***Please use this Address to get to the p
+ arking spot: Lake Anza Parking Lot*** [https://www.alltrails.com/trail/us
+ /california/wildcat-gorge-meadows-canyon-and-curran-trail?fbclid=IwY2xjaw
+ SwVXhleHRuA2Flb
+END:VEVENT
+END:VCALENDAR

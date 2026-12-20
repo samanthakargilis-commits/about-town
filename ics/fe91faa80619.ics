@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fe91faa80619@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261222T000000
+DTEND;TZID=America/Los_Angeles:20261222T020000
+SUMMARY:Try Me Wheel Pottery Class
+LOCATION:Artillery AG Pottery Studio\, San Francisco
+URL:https://ma.to/event/try-me-wheel-pottery-class-22-dec-2026
+DESCRIPTION:Craft\nhttps://ma.to/event/try-me-wheel-pottery-class-22-dec-2
+ 026\n\nTry Me Wheel is Artillery AG's weekly pottery wheel class\, runnin
+ g every Tuesday until Christmas. This edition falls on Tuesday\, December
+  22. Solo attendees\, friends and family members are welcome to join. Adv
+ ance booking is available through the studio's website.
+END:VEVENT
+END:VCALENDAR

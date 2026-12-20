@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0262fcbe8961@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261220T110000
+DTEND;TZID=America/Los_Angeles:20261220T170000
+SUMMARY:Sucka Flea Lower Haight Holiday Market
+LOCATION:Peacock Lounge\, 552 Haight St\, San Francisco\, CA 94117\, San F
+ rancisco
+URL:https://sf.funcheap.com/sucka-flea-haight-holiday-market/
+DESCRIPTION:Fairs & festivals + Art\nhttps://sf.funcheap.com/sucka-flea-ha
+ ight-holiday-market/\n\nSucka Flea Lower Haight Holiday Market This Sunda
+ y\, Dec 20th\, inside the Peacock Lounge\, 11am -5pm Featuring Local Arti
+ sts\, Vendors\, Vintage\, Music and more Event is Free\, All Ages
+END:VEVENT
+END:VCALENDAR

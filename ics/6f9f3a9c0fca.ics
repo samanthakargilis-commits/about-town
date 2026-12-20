@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6f9f3a9c0fca@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+SUMMARY:NO BASIC
+LOCATION:Temple San Francisco\, 540 Howard St San Francisco\, San Francisc
+ o
+URL:https://partiful.com/e/WyUVMmUWUZtvxVtpqnM0
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/WyUVMmUWUZtvxVtpqnM0\
+ n\nNO BASIC NYE 2027 — THE ALL BLACK PARTY The biggest New Year’s Eve
+  celebration in the Bay. We’re taking over both floors of TEMPLE SF to 
+ close out 2026 and bring in 2027 the NO BASIC way. An ecosystem built on 
+ taste — fashion\, culture\, and the music everywhere else isn’t playi
+ ng. TWO FLOORS. TWO DISTINCT EXPERIENCES. MAIN ROOM — Hip Hop & R&B. Th
+ e full NO BASIC soundtrack. DOWNSTAIRS — Open format
+END:VEVENT
+END:VCALENDAR

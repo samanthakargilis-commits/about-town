@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0ed489862f0c@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261221T180000
+DTEND;TZID=America/Los_Angeles:20261221T210000
+SUMMARY:One Last Dance with Arc
+LOCATION:tiat\, 151 Powell St\, San Francisco\, San Francisco
+URL:https://ma.to/event/one-last-dance-with-arc-21-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/one-last-dance-with-arc-
+ 21-dec-2026\n\nThe San Francisco edition of One Last Dance with Arc gathe
+ rs Arc users and former users the night before Arc stops working. Attende
+ es can share what they will miss about Arc and get help moving their Spac
+ es\; bringing a laptop is optional. Kay Zeng (@kayzeng777) hosts\, and th
+ e RSVP link is in the host's bio.
+END:VEVENT
+END:VCALENDAR

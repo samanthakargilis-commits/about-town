@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9e759da0b045@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T000000
+DTEND;TZID=America/Los_Angeles:20261219T020000
+SUMMARY:Ugly Sweater Party
+LOCATION:510rootd\, 2241 Chestnut St\, SF\, San Francisco
+URL:https://ma.to/event/ugly-sweater-party-19-dec-2026-6
+DESCRIPTION:Craft\nhttps://ma.to/event/ugly-sweater-party-19-dec-2026-6\n\
+ nThe Ugly Sweater Party is a High Impact and Authentic Craft benefit held
+  at 510rootd\, with food\, vendors\, games\, crafts and more. Attendees a
+ re encouraged to bring socks or gloves to donate. Ugly\, interesting or s
+ tatement sweaters are all welcome.
+END:VEVENT
+END:VCALENDAR

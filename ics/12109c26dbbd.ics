@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:12109c26dbbd@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261225T190000
+DTEND;TZID=America/Los_Angeles:20261225T210000
+SUMMARY:👩Female Traveler Connection: Free Dinner\, BYOB\, Beer/Wine/Spi
+ rit Olympics
+LOCATION:Peter Macchiarini Steps\, Peter Macchiarini Steps\, San Francisco
+ \, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/the-north-beach-happy-hours-and-social-group/ev
+ ents/264262932/
+DESCRIPTION:New in your area\nhttps://www.meetup.com/the-north-beach-happy
+ -hours-and-social-group/events/264262932/\n\nNOTE: This is a recurring ev
+ ent that happens on FRIDAYS! The date will change on the meetup event inv
+ itation as it gets close to the event starting time\, but the event is st
+ ill happening this FRIDAY at 7PM and is NOT CANCELLED! IMPORTANT - FOLLOW
+  RSVP instructions at https://www.greentortoisesf.com/rsvp or you will NO
+ T be allowed into the building *********************** This event is orga
+ nized by
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4701e9135c34@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261228T173000
+DTEND;TZID=America/Los_Angeles:20261228T203000
+SUMMARY:holiday happy hour 🍷
+LOCATION:Bar Part Time\, 496 14th St San Francisco\, San Francisco
+URL:https://partiful.com/e/NHEme2wu4EDi0GIejixm
+DESCRIPTION:New in your area\nhttps://partiful.com/e/NHEme2wu4EDi0GIejixm\
+ n\nalright\, baddies. we're not letting the hotties get into the post-hol
+ iday funk!! put on something cute\, get out of your apartment\, & come ha
+ ve a drink with us 🪩🍷 the Crabby Baddies are teaming up with Girls 
+ Club for a special wine night at Bar Part Time! our friends at Oro\, sf's
+  only tinned fish company\, are joining the party too! we might even have
+  a few tins up for grabs for some lucky baddies 🐟
+END:VEVENT
+END:VCALENDAR

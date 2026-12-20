@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5ce70a976e85@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T190000
+DTEND;TZID=America/Los_Angeles:20261219T210000
+SUMMARY:Gonz Bday Bash: Dio Tribute
+LOCATION:The Quarter Note\, 1214 Apollo Way\, Sunnyvale\, CA\, Sunnyvale
+URL:https://ma.to/event/gonz-bday-bash-dio-tribute-19-dec-2026
+DESCRIPTION:Sunnyvale\nhttps://ma.to/event/gonz-bday-bash-dio-tribute-19-d
+ ec-2026\n\nThe Gonz Bday Bash returns to The Quarter Note in Sunnyvale on
+  Saturday\, December 19\, 2026. The night features a tribute to Ronnie Ja
+ mes Dio performed by a collective of Bay Area musicians\, including Nefva
+ rgas\, René Maranan\, Alfredo Gutiérrez\, Aaron Robitsch\, Efren Chavez
+ \, Eloy Lara\, Jennifer Johnson\, Jesse Lee\, Danny Vasquez\, Karla Kolle
+ r\, Felipe Gonzalez\, Max Song and Shawnicus. Also performing 
+END:VEVENT
+END:VCALENDAR

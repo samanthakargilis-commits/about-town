@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d8a8e61095df@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T193000
+DTEND;TZID=America/Los_Angeles:20261219T233000
+SUMMARY:The Baylights Band at Gerry's Grill
+LOCATION:Gerry's Grill Union City\, Union City
+URL:https://ma.to/event/the-baylights-band-at-gerrys-grill-19-dec-2026
+DESCRIPTION:Union City\nhttps://ma.to/event/the-baylights-band-at-gerrys-g
+ rill-19-dec-2026\n\nThe Baylights Band performs its last show of the year
+  at Gerry's Grill Union City on Saturday\, December 19\, from 7:30pm to 1
+ 1:30pm. The evening is a Christmas party at Gerry's with live cover-band 
+ music and sounds by Joey Gallon.
+END:VEVENT
+END:VCALENDAR

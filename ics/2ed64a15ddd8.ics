@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2ed64a15ddd8@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T113000
+DTEND;TZID=America/Los_Angeles:20261220T160000
+SUMMARY:Vinyl Record Pop Up Shop
+LOCATION:Victory Hall\, 360 Ritch St\, San Francisco\, CA 94107
+URL:https://partiful.com/e/1rW2iuWdvkWocojksuP4
+DESCRIPTION:New in your area\nhttps://partiful.com/e/1rW2iuWdvkWocojksuP4\
+ n\nThe Vinyl Record Pop Up Shop takes over the Parlor at Victory Hall for
+  a special holiday weekend edition. Shop independent record sellers with 
+ crates to buy\, sell\, and trade. Enjoy brunch from Little Skillet and li
+ ve vinyl sets by resident DJs including DJ Basta\, DJ Boom Bostic\, and s
+ pecial guest DJ Davey D. Featured participants include ASTIG Sound with m
+ erchandise and a special SP-404 set from D
+END:VEVENT
+END:VCALENDAR

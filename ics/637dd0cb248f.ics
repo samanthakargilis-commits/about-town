@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:637dd0cb248f@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261231T213000
+DTEND;TZID=America/Los_Angeles:20270101T003000
+SUMMARY:Snakehips | Live @ Audio SF\, San Francisco
+LOCATION:Audio SF\, 316 11th Street San Francisco\, San Francisco
+URL:https://partiful.com/e/WGV98XsfeSPCdAQKoTMU
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/WGV98XsfeSPCdAQKoTMU\
+ n\nSnakehips live at Audio SF in San Francisco on Thursday\, December 31.
+  🎶 Electronic · Indie · Pop 🏟️ 3\,500-capacity venue 🎟️ Yo
+ u need a ticket from EventBrite to get in. RSVP here to get a reminder be
+ fore the show and see who's going.
+END:VEVENT
+END:VCALENDAR

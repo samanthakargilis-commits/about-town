@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f06d01ddb6cd@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20261231T220000
+SUMMARY:Caltrain
+LOCATION:
+URL:https://www.caltrain.com/?active_tab=route_explorer_tab&service=weeken
+ d
+DESCRIPTION:Featured on Funcheap · Thursday evening\nhttps://www.caltrain
+ .com/?active_tab=route_explorer_tab&service=weekend\n\nConfirmed for 12/3
+ 1/26. Caltrain is offering free rides on New Year’s Eve to help reveler
+ s get home safely. All rides will be free starting at 8 p.m. on Thursday\
+ , December 31\, until the end of special late-night service. Thursday\, D
+ ecember 31 – New Year’s Eve Caltrain will operate a regular weekday s
+ chedule before the fireworks. In addition to regularly scheduled service\
+ , three additional southbou
+END:VEVENT
+END:VCALENDAR

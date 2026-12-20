@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c8e3019ac33f@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:SF Bay New Years Eve Fireworks Cruise w/ DJs + Free Drinks (Pier 4
+ 3 1/2)
+LOCATION:San Francisco Cruises (The Red and White Fleet)\, Pier 43 1/2\, F
+ isherman's Wharf\, San Francisco CA 94133\, San Francisco
+URL:https://sf.funcheap.com/sf-bay-years-eve-fireworks-cruise-djs-free-dri
+ nks-pier-43-12/
+DESCRIPTION:A yearly tradition\nhttps://sf.funcheap.com/sf-bay-years-eve-f
+ ireworks-cruise-djs-free-drinks-pier-43-12/\n\nGive 2026 a cheerful send-
+ off and welcome 2027 from San Francisco Bay! Join San Francisco Cruises
+ ’ annual New Year’s Eve Fireworks Cruise for good music\, great compa
+ ny\, and a skyline dressed for the occasion. Bring your favorite people a
+ nd kick things off with two complimentary drinks. ...
+END:VEVENT
+END:VCALENDAR

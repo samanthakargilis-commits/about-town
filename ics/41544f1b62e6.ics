@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:41544f1b62e6@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261221T183000
+DTEND;TZID=America/Los_Angeles:20261221T203000
+SUMMARY:Gather & Game SF: Board Game Night
+LOCATION:The Plough and the Stars\, San Francisco
+URL:https://ma.to/event/gather-game-sf-board-game-night-21-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/gather-game-sf-board-gam
+ e-night-21-dec-2026\n\nGather & Game SF is a free board game night held o
+ n the 1st and 3rd Monday of each month at The Plough and the Stars in San
+  Francisco's Inner Richmond. We offer a collection of 100+ games\, rangin
+ g from quick party games and social deduction to complex strategy titles.
+  Whether you are a newcomer or a seasoned gamer\, come solo\, with a frie
+ nd\, or as a group. No experience is needed\, and hosts are ava
+END:VEVENT
+END:VCALENDAR

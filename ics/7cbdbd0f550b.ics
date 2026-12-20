@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7cbdbd0f550b@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270109T110000
+DTEND;TZID=America/Los_Angeles:20270109T130000
+SUMMARY:Junbi Mountain View Matcha Omakase Experience
+LOCATION:450 San Antonio Rd ste k\, 450 San Antonio Rd ste k\, Mountain Vi
+ ew\, CA 94040\, USA\, Mountain View
+URL:https://luma.com/0rsh0b1b
+DESCRIPTION:Mountain View\nhttps://luma.com/0rsh0b1b\n\nDo you love matcha
+ ? This experience is made for you! This 2 hour experience includes a cura
+ ted 6-course menu of small drinks and small bites. Each drink is made usi
+ ng one of Junbi Matcha's three ceremonial matchas or hojicha\, and is spe
+ cifically crafted for this experience. Each course also includes a perfec
+ tly paired bite made by former Michelin star pastry chef\, Lance Nitta. T
+ his is our new Wint
+END:VEVENT
+END:VCALENDAR

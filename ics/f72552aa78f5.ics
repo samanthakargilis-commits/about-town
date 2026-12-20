@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f72552aa78f5@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T180000
+DTEND;TZID=America/Los_Angeles:20261220T200000
+SUMMARY:Los Panaderos – Fandango at the Sonic Runway
+LOCATION:San Jose City Hall\, 200 East Santa Clara St\, San Jose\, CA\, Sa
+ n Jose
+URL:https://sf.funcheap.com/los-panaderos-fandango-sonic-runway/
+DESCRIPTION:San Jose\nhttps://sf.funcheap.com/los-panaderos-fandango-sonic
+ -runway/\n\nNos vemos on Sun\, Dec 20\, 6-8pm at San José City Hall!!! 
+ ✨ Get ready for a night full of music\, dance\, and community! Meet us 
+ OUTSIDE\, under the Sonic Runway lights\, for an evening celebrating comu
+ nidad through Mexican music and dance! Enjoy live performances by ...
+END:VEVENT
+END:VCALENDAR

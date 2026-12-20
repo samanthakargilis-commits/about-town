@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:db8df990ef71@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;TZID=America/Los_Angeles:20270102T140000
+DTEND;TZID=America/Los_Angeles:20270102T160000
+SUMMARY:Strings of Tomorrow: Free Youth Guzheng Concert at Great Star Thea
+ ter
+LOCATION:The Great Star Theater\, 636 Jackson St\, San Francisco\, CA 9413
+ 3\, San Francisco
+URL:https://sf.funcheap.com/strings-tomorrow-free-youth-guzheng-concert-gr
+ eat-star-theater-sf/
+DESCRIPTION:Theatre + Concerts\nhttps://sf.funcheap.com/strings-tomorrow-f
+ ree-youth-guzheng-concert-great-star-theater-sf/\n\nYoung students of guz
+ heng educator Fang Yi share traditional Chinese music on the guzheng\, a 
+ plucked zither\, in this free community concert. Presented by Great Star 
+ Theater
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e1c727ceaae6@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261221T170000
+DTEND;TZID=America/Los_Angeles:20261221T190000
+SUMMARY:Lightscape
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, Golden Gate Park\
+ , San Francisco\, San Francisco
+URL:https://ma.to/event/lightscape-at-sf-botanical-garden-21-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/lightscape-at-sf-botanic
+ al-garden-21-dec-2026\n\nLightscape turns the 55-acre San Francisco Botan
+ ical Garden into a one-mile night trail illuminated by one million lights
+ . The self-paced route features over a dozen new light sculptures\, inclu
+ ding Winter Cathedral\, Floraison\, Voyage\, and Herbum Ora. Festive food
+ \, drinks\, and sweet treats are available along the trail. The event is 
+ open nightly through January 3\, closed December 24\; open on Christ
+END:VEVENT
+END:VCALENDAR

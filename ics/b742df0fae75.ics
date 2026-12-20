@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b742df0fae75@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20270115T183000
+DTEND;TZID=America/Los_Angeles:20270115T203000
+SUMMARY:In-Person Class: Italian Date Night: Hand-made Ravioli & Prosecco 
+ Tiramisu
+LOCATION:Chef Mark's Place\, 95 Red Rock Way\, San Francisco\, CA 94131 Sa
+ n Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/in-person-class-italian-date-night-hand-m
+ ade-ravioli-prosecco-tiramisu-tickets-2003746748464
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/in-person-class
+ -italian-date-night-hand-made-ravioli-prosecco-tiramisu-tickets-200374674
+ 8464\n\nItalian Date Night: Hand-made Ravioli & Prosecco Tiramisu
+END:VEVENT
+END:VCALENDAR

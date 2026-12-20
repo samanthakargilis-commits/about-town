@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c7efd21d3a60@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261224T194500
+DTEND;TZID=America/Los_Angeles:20261224T214500
+SUMMARY:Christmas Eve with a Good Laugh — Stand-Up Comedy in SF! (Union 
+ Square)
+LOCATION:533 Sutter St\, 533 Sutter St\, San Francisco\, CA San Francisco\
+ , San Francisco
+URL:https://www.meetup.com/i-wanna-do-it-but-not-alone/events/317766394/
+DESCRIPTION:Comedy + Theatre · Thursday evening\nhttps://www.meetup.com/i
+ -wanna-do-it-but-not-alone/events/317766394/\n\nWho says Christmas Eve ha
+ s to be traditional? Let's spend December 24 laughing together\, enjoying
+  great company\, and getting into the holiday spirit! The name of the sho
+ w already says it all — **[Cheaper Than Therapy!](https://cttcomedy.com
+ /)** The show takes place at the historic **Shelton Theater**\, right in 
+ the heart of Union Square in San Francisco\, beautifully decorated for th
+ e holiday season
+END:VEVENT
+END:VCALENDAR

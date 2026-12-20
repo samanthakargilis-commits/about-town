@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:12a03e62a2b8@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T000000
+DTEND;TZID=America/Los_Angeles:20261220T020000
+SUMMARY:Great Dickens Christmas Fair
+LOCATION:Dark Garden\, San Francisco
+URL:https://ma.to/event/great-dickens-christmas-fair-20-dec-2026-2
+DESCRIPTION:Fairs & festivals + Singing\nhttps://ma.to/event/great-dickens
+ -christmas-fair-20-dec-2026-2\n\nThe Great Dickens Christmas Fair returns
+  for its 2026 holiday season\, celebrating more than 56 years of traditio
+ n. The fair recreates the snowy streets of Victorian London across four a
+ cres\, featuring over 800 costumed characters\, including Charles Dickens
+  and figures from his novels. Enjoy live entertainment across seven stage
+ s\, including caroling\, dancing\, theatrical performances\, and rowdy fu
+ n 
+END:VEVENT
+END:VCALENDAR

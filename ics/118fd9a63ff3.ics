@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:118fd9a63ff3@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261219T190000
+DTEND;TZID=America/Los_Angeles:20261219T220000
+SUMMARY:Queen's Cup All Stars
+LOCATION:Temescal Brewing\, Temescal
+URL:https://ma.to/event/queens-cup-all-stars-19-dec-2026
+DESCRIPTION:Gay / queer + Camp & Halloween · Temescal\nhttps://ma.to/even
+ t/queens-cup-all-stars-19-dec-2026\n\nQueen's Cup All Stars is a 90s and 
+ early-2000s drag show and house party at Temescal Brewing in Oakland. Bee
+ f Cakes hosts\, DJ 80085 plays throwbacks\, and Sally Limon\, Mama Celest
+ e\, and Nicki Jizz perform drag\, with Anna Tuesday as floor whore. Local
+  vendors are on site\, and free beer pong and flip cup run between shows.
+  A $10 donation is suggested.
+END:VEVENT
+END:VCALENDAR

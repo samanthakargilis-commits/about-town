@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:51f3ee7e50c9@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;TZID=America/Los_Angeles:20270116T103000
+DTEND;TZID=America/Los_Angeles:20270116T120000
+SUMMARY:Free 2027 MLK Jr. Celebration w/ Youth Poetry Slam (San Leandro)
+LOCATION:Marina Community Center\, 15301 Wicks Boulevard\, San Leandro\, C
+ A\, San Leandro
+URL:https://sf.funcheap.com/free-2027-mlk-jr-celebration-youth-poetry-slam
+ -san-leandro/
+DESCRIPTION:Writing + Fairs & festivals · A yearly tradition · San Leand
+ ro\nhttps://sf.funcheap.com/free-2027-mlk-jr-celebration-youth-poetry-sla
+ m-san-leandro/\n\nCelebrate Dr. Martin Luther King\, Jr.’s legacy with 
+ live entertainment\, crafts\, and inspiring performances. San Leandro stu
+ dents in grades 3–12 are encouraged to participate in the Oratorical Fe
+ stival and Poetry Slam. Join us to honor Dr. King’s vision and be inspi
+ red by the powerful voices ...
+END:VEVENT
+END:VCALENDAR

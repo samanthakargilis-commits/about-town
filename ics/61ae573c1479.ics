@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:61ae573c1479@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20270120T180000
+DTEND;TZID=America/Los_Angeles:20270120T200000
+SUMMARY:Video Game Music Jam + Magic: The Gathering
+LOCATION:Savoy Tivoli\, 1434 Grant Ave\, San Francisco\, CA\, San Francisc
+ o
+URL:https://sf.funcheap.com/video-game-music-jam-magic-gathering-sf/
+DESCRIPTION:Theatre\nhttps://sf.funcheap.com/video-game-music-jam-magic-ga
+ thering-sf/\n\nPlay some music\, play some Magic. Music: The Gathering is
+  back at The Savoy Tivoli in North Beach for a night of video game tunes 
+ and Magic: The Gathering. In the main room: bring your instrument and hop
+  on stage with the house band to jam on ...
+END:VEVENT
+END:VCALENDAR

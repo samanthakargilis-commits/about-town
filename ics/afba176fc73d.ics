@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:afba176fc73d@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270101T103000
+DTEND;TZID=America/Los_Angeles:20270101T150000
+SUMMARY:11th Annual New Years Day Polar Plunge + World Naked Bike Ride & B
+ each Party (2027)
+LOCATION:Ocean Beach\,\, The Great Highway and Taraval Street\, San Franci
+ sco\, CA\, San Francisco
+URL:https://sf.funcheap.com/11th-annual-years-day-polar-plunge-world-naked
+ -bike-ride-beach-party-2027/
+DESCRIPTION:A yearly tradition\nhttps://sf.funcheap.com/11th-annual-years-
+ day-polar-plunge-world-naked-bike-ride-beach-party-2027/\n\nIt’s the 11
+ th Annual New Years Day Polar Plunge and World Naked Bike Ride-San Franci
+ sco\, Plunge & Beach Party. The high king tides and the Kelvin Wave have 
+ made our coastline very risky this year\, so the Polar Plunge will be con
+ tingent on the waves at ...
+END:VEVENT
+END:VCALENDAR

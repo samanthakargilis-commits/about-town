@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0a59eedf0faa@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T120000
+DTEND;TZID=America/Los_Angeles:20261220T200000
+SUMMARY:Very Merry Valencia: Free Snowy Holiday Weekend in the Mission
+LOCATION:Valencia Street Corridor (Very Snowy Wonderland at 17th & Valenci
+ a)\, 17th St & Valencia St\, San Francisco\, CA 94110\, San Francisco
+URL:https://sf.funcheap.com/very-merry-valencia-free-snowy-holiday-weekend
+ -in-the-mission-dec-19-20/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/very-merry-valencia-
+ free-snowy-holiday-weekend-in-the-mission-dec-19-20/\n\nYes\, snow. In th
+ e Mission. For one weekend only\, the corner of 17th & Valencia turns int
+ o a Very Snowy Wonderland\, with real falling snow\, twinkling lights and
+  holiday music from noon to 8 pm on Saturday\, Dec. 19 and Sunday\, Dec. 
+ 20\, 2026. Catch ...
+END:VEVENT
+END:VCALENDAR

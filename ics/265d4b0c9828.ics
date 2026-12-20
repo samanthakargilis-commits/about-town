@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:265d4b0c9828@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T120000
+DTEND;TZID=America/Los_Angeles:20261220T140000
+SUMMARY:Cybersentics Book Club
+LOCATION:Musée Mécanique\, Pier 45\, San Francisco\, CA 94133\, San Fran
+ cisco
+URL:https://ma.to/event/cybersentics-book-club-20-dec-2026
+DESCRIPTION:Reading + Museum exhibits\nhttps://ma.to/event/cybersentics-bo
+ ok-club-20-dec-2026\n\nThe Cybersentics Book Club discusses “Love Teste
+ r Machines\,” a history of devices that promised to predict romantic ma
+ tches. The meeting moves offsite to Musée Mécanique\, the largest museu
+ m of arcades in the US\, for a firsthand look at the machines and a tour 
+ of the collection. Participants may bring a friend or partner and test co
+ mpatibility with other book club regulars. The meeting runs 12–2 PM
+END:VEVENT
+END:VCALENDAR

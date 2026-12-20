@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eb001abf9c25@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270104T190000
+DTEND;TZID=America/Los_Angeles:20270104T200000
+SUMMARY:CA AAPI Swearing-In & Reception
+LOCATION:CA Railroad Museum\, 125 I Street\, Sacramento\, CA\, San Francis
+ co
+URL:https://ma.to/event/ca-aapi-swearing-in-reception-04-jan-2027
+DESCRIPTION:Museum exhibits\nhttps://ma.to/event/ca-aapi-swearing-in-recep
+ tion-04-jan-2027\n\nThe inauguration and general reception celebrate Cali
+ fornia’s AAPI Constitutional Officers\, including Lieutenant Governor F
+ iona Ma\, Attorney General Rob Bonta\, Insurance Commissioner Jane Kim an
+ d newly elected members of the California State Legislature. Stephanie Ng
+ uyen\, chair of the AAPI Legislative Caucus\, is also recognized. Hon. Wi
+ llie Brown administers the swearing-in. The event is hosted by
+END:VEVENT
+END:VCALENDAR

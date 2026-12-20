@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a5bdb81949e3@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261227T180000
+DTEND;TZID=America/Los_Angeles:20261227T210000
+SUMMARY:“Nights of Wonder” Rob Garza (Thievery Corporation) DJs at SF
+ ’s Free Holiday Market Under the Redwoods (Final Night of 2026)
+LOCATION:Transamerica Redwood Park\, Clay Street between Montgomery and Sa
+ nsome\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/nights-of-wonder-rob-garza-thievery-corporatio
+ n-djs-at-sfs-free-holiday-market-under-the-redwoods-final-night-of-2026/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/nights-of-wonder-rob
+ -garza-thievery-corporation-djs-at-sfs-free-holiday-market-under-the-redw
+ oods-final-night-of-2026/\n\nNights of Wonder: Pyramid of Light\, a free\
+ , 12-night holiday market in the redwood grove beneath the Transamerica P
+ yramid. Nights of Wonder: Pyramid of Light comes this December at one of 
+ San Francisco’s most iconic landmarks. The free 12-night market in Redw
+ ood Park presents performances ...
+END:VEVENT
+END:VCALENDAR

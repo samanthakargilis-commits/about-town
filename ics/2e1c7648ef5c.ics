@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2e1c7648ef5c@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fil Lorenz Orchestra at Nick’s in Pacifica
+LOCATION:Nick's Restaurant\, 100 Rockaway Beach Ave\, Pacifica\, CA 94044\
+ , Pacifica
+URL:https://sf.funcheap.com/fil-lorenz-orchestra-nicks-pacifica/
+DESCRIPTION:Concerts · Pacifica\nhttps://sf.funcheap.com/fil-lorenz-orche
+ stra-nicks-pacifica/\n\nFil Lorenz Orchestra featuring vocalist Jonathan 
+ Poretz We’re glad to back at Nick’s in Pacifica. Come join us for som
+ e swingin’ Sinatra\, Basie\, Harry James\, and Ellington sounds. Holida
+ y favorites too! The dancefloor is open. Tell a friend – help spread th
+ e word! https://go.airhorn.events/r/eRQnvD
+END:VEVENT
+END:VCALENDAR

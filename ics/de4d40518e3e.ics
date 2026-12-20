@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:de4d40518e3e@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+SUMMARY:Jamie xx | Live @ Pier 48’s Shed A\, San Francisco
+LOCATION:Pier 48’s Shed A\, 48 Pier 48 San Francisco\, San Francisco
+URL:https://partiful.com/e/fdIh3ZdS777JGqcZNnLe
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/fdIh3ZdS777JGqcZNnLe\
+ n\nJamie xx live at Pier 48’s Shed A in San Francisco on Thursday\, Dec
+ ember 31. With special guests Honey Dijon. 🎶 Electronic · Indie 🏟
+ ️ 5\,800-capacity venue 🎟️ You need a ticket from AXS to get in. R
+ SVP here to get a reminder before the show and see who's going.
+END:VEVENT
+END:VCALENDAR

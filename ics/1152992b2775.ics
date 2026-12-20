@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1152992b2775@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261220T130000
+DTEND;TZID=America/Los_Angeles:20261220T180000
+SUMMARY:Holiday Party with Monkey Safari at Via Hotel Rooftop.
+LOCATION:Hotel VIA\, 138 King Street\, San Francisco\, CA 94107 San Franci
+ sco\, San Francisco
+URL:https://www.eventbrite.com/e/holiday-party-with-monkey-safari-at-via-h
+ otel-rooftop-tickets-2005107087274
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/holiday-party-w
+ ith-monkey-safari-at-via-hotel-rooftop-tickets-2005107087274\n\nSafra & K
+ onnekted present: Holiday party with the incredibly talented Monkey Safar
+ i at Hotel Via Rooftop on December 20th!
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bd6a4d2aff14@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261225T173000
+DTEND;TZID=America/Los_Angeles:20261225T183000
+SUMMARY:SF Critical Mass (Christmas Day ride)
+LOCATION:Embarcadero Plaza\, 1 Market St San Francisco\, San Francisco
+URL:https://partiful.com/e/5aH8FdHGzyxtf3OVDVSV
+DESCRIPTION:New in your area\nhttps://partiful.com/e/5aH8FdHGzyxtf3OVDVSV\
+ n\nSpend Christmas Day on two wheels with SF Critical Mass\, the city's m
+ onthly group bike ride\, on Friday\, December 25. Riders meet at Embarcad
+ ero Plaza at 1 Market Street at 5:30 PM and roll out at 6:30 PM. The ride
+  is free and open to everyone\, following the group's regular last-Friday
+ -of-the-month route through the city. Bring a bike and lights\, and expec
+ t a big\, social crowd. This event is not ho
+END:VEVENT
+END:VCALENDAR

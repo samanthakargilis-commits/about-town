@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:60415c7b873b@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T190000
+DTEND;TZID=America/Los_Angeles:20261219T220000
+SUMMARY:Dan Arwady & Cassie Annunziata
+LOCATION:Bazaar Cafe\, 5927 California St\, SF\, San Francisco
+URL:https://ma.to/event/dan-arwady-cassie-annunziata-19-dec-2026
+DESCRIPTION:Theatre\nhttps://ma.to/event/dan-arwady-cassie-annunziata-19-d
+ ec-2026\n\nDan Arwady and Cassie Annunziata perform with Josh Beemish and
+  George Cothran at Bazaar Cafe. Josh Beemish and George Cothran play good
+  old wooden music before Dan Arwady and Cassie Annunziata take the helm. 
+ Music runs from 7pm to 10pm.
+END:VEVENT
+END:VCALENDAR

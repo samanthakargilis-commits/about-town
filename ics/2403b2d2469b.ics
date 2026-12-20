@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2403b2d2469b@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:2026 Macy’s Holiday Windows: SF’s Cutest Puppies & Kittens
+LOCATION:
+URL:http://www.sfspca.org/holiday
+DESCRIPTION:Animals · Featured on Funcheap\nhttp://www.sfspca.org/holiday
+ \n\nNovember 20 – December 31\, 2026 – San Francisco (Union Square) 
+ – FREE – This beloved San Francisco holiday tradition returns for its
+  40th year\, filling Macy’s Union Square windows with adorable\, adopta
+ ble puppies and kittens looking for their forever homes. Stop by to watch
+  the playful pups and kittens while supporting the SF SPCA’s mission to
+  help rescue animals find loving families. SPCA
+END:VEVENT
+END:VCALENDAR

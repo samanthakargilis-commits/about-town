@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d357d40697f1@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261219T163000
+DTEND;TZID=America/Los_Angeles:20261219T233000
+SUMMARY:Dodgeball in the Pit
+LOCATION:9 Lives\, Oakland\, Oakland
+URL:https://ma.to/event/dodgeball-in-the-pit-19-dec-2026
+DESCRIPTION:Concerts · Oakland\nhttps://ma.to/event/dodgeball-in-the-pit-
+ 19-dec-2026\n\nJelly Bones Booking presents Dodgeball in the Pit\, a live
+  music show at 9 Lives in Oakland. The bill features Arph\, Kwik N Conven
+ ient\, Misery Cult\, Darling I’m Dying\, Mugslug\, Panhandlers Union\, 
+ Madrona\, Loud Life and more. The show runs from 4:30 to 11:30pm. Admissi
+ on is $15\; all ages.
+END:VEVENT
+END:VCALENDAR

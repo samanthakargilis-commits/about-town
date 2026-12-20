@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20dc9df34da7@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261219T213000
+DTEND;TZID=America/Los_Angeles:20261219T233000
+SUMMARY:Drunk Theatre: A Very Drunk Holiday
+LOCATION:Eclectic Box\, 446 Valencia St\, San Francisco\, CA\, San Francis
+ co
+URL:https://ma.to/event/drunk-theatre-a-very-drunk-holiday-19-dec-2026
+DESCRIPTION:Theatre + Weird & unusual\nhttps://ma.to/event/drunk-theatre-a
+ -very-drunk-holiday-19-dec-2026\n\nDrunk Theatre's holiday edition\, A Ve
+ ry Drunk Holiday\, pairs a whiskey-spiked eggnog theme with the company's
+  five-shots-in-five-seconds format before an improvised play. The perform
+ ance is at Eclectic Box on Saturday\, December 19 at 9:30 PM. Tickets are
+  available.
+END:VEVENT
+END:VCALENDAR

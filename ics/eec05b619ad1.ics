@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eec05b619ad1@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Revolutions: Staxx of Wax
+LOCATION:Monarch\, 101 6th St.\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/revolutions-staxx-wax-4/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/revolutions-staxx-wa
+ x-4/\n\nRevolutions: Staxx of Wax is back Saturday Dec. 19th in the Monar
+ ch Lounge. Duserock and Friends drop the platters that matter. 9:30 – C
+ lose\, No Cover. https://www.facebook.com/revolutionsstaxxofwax
+END:VEVENT
+END:VCALENDAR

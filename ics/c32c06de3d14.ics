@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c32c06de3d14@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261219T233000
+DTEND;TZID=America/Los_Angeles:20261220T013000
+SUMMARY:No Basic & Friends at Privé San Francisco (SoMa)
+LOCATION:Privé San Francisco\, 1535 Folsom Street\, San Francisco\, San F
+ rancisco
+URL:https://sf.funcheap.com/basic-friends-priv-san-francisco-soma/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/basic-friends-priv-s
+ an-francisco-soma/\n\nNo Basic SF takes over Privé for the night\, with 
+ a Thank Me Later set worked into the party. No Basic is a Bay Area party 
+ brand built on taste: fashion\, culture\, and the records everywhere else
+  is not playing. Privé is the new nightclub at ...
+END:VEVENT
+END:VCALENDAR

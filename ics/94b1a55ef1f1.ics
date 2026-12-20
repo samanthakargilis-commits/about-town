@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:94b1a55ef1f1@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261220T000000
+DTEND;TZID=America/Los_Angeles:20261220T020000
+SUMMARY:S.F. Comedy Showcase
+LOCATION:The Punch Line\, San Francisco
+URL:https://ma.to/event/sf-comedy-showcase-20-dec-2026
+DESCRIPTION:Comedy + Theatre\nhttps://ma.to/event/sf-comedy-showcase-20-de
+ c-2026\n\nThe S.F. Comedy Showcase is a stand-up comedy showcase at The P
+ unch Line in San Francisco. Ali Wong\, W. Kamau Bell and Hasan Minhaj are
+  named among comics who have appeared at the showcase\, which has also be
+ en a stage for rising stars. Surprise drop-ins are possible. The Punch Li
+ ne has hosted comedy for more than 45 years. Tickets are available for Su
+ nday\, December 20.
+END:VEVENT
+END:VCALENDAR

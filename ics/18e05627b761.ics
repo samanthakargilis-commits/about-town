@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:18e05627b761@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T193000
+DTEND;TZID=America/Los_Angeles:20261219T213000
+SUMMARY:Festus Feasts & Friends Dinner
+LOCATION:Minnie Bell's Soul Movement\, San Francisco
+URL:https://ma.to/event/festus-feasts-friends-dinner-19-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/festus-feasts-friends-di
+ nner-19-dec-2026\n\nThe third edition of Festus Feasts & Friends Dinner b
+ rings Chef Renee of Minnie Bell’s Soul Movement and Chef Cicero of Chot
+ to Matte together for a collaborative dining experience. Tickets are near
+ ly sold out.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d75fbb3255e7@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Masqued by the Bay – New Year’s Eve Masquerade & Dance Party
+LOCATION:The Ameswell Hotel\, 800 Moffet Blvd.\, Mountain View\, CA 94043\
+ , Mountain View
+URL:https://sf.funcheap.com/masqued-bay-years-eve-masquerade-dance-party/
+DESCRIPTION:Dance nights · Mountain View\nhttps://sf.funcheap.com/masqued
+ -bay-years-eve-masquerade-dance-party/\n\nAn elegant New Year’s Eve cel
+ ebration for the 35+ crowd at the beautiful 5-star Ameswell Hotel in Moun
+ tain View. # A little mystery. A little glamour. A night of endless possi
+ bilities. This New Year’s Eve\, prepare to be Masqued by the Bay. Join 
+ us at the beautiful ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:461d254211f1@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261220T120000
+DTEND;TZID=America/Los_Angeles:20261220T180000
+SUMMARY:Wonderland Holiday Marketplace
+LOCATION:Drawing Room Annex\, 989 Valencia Street\, San Francisco
+URL:https://ma.to/event/wonderland-holiday-marketplace-20-dec-2026-1
+DESCRIPTION:Craft + Museum exhibits\nhttps://ma.to/event/wonderland-holida
+ y-marketplace-20-dec-2026-1\n\nThe Wonderland Holiday Marketplace is held
+  in conjunction with A Very Merry Valencia. Browse the Maker Marketplace 
+ for handmade ceramics\, candles\, jewelry\, upcycled clothing\, prints\, 
+ zines\, and more. Explore the group exhibition\, WONDERLAND\, featuring 1
+ 00 local artists and unique pieces for sale. Enjoy live music and Santa a
+ ppearances from noon to 6 PM for photos.
+END:VEVENT
+END:VCALENDAR

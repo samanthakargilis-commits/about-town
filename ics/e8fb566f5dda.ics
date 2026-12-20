@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e8fb566f5dda@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261226T170000
+DTEND;TZID=America/Los_Angeles:20261226T190000
+SUMMARY:FREE Metal Shop Open Hours
+LOCATION:Ace makerspace\, 6050 Lowell St.\, Ste. 214\, Oakland\, CA Oaklan
+ d\, Oakland
+URL:https://www.meetup.com/ace-makerspace/events/317274396/
+DESCRIPTION:Discourse · Oakland\nhttps://www.meetup.com/ace-makerspace/ev
+ ents/317274396/\n\nYOU MUST RSVP/PURCHASE TICKETS THROUGH THE ACE MAKERSP
+ ACE WEBSITE: [www.acemakerspace.org/calendar](https://www.acemakerspace.o
+ rg/calendar/) Bring your curiosity\, questions and metal projects to the 
+ Ace metal shop and talk with the metal team. Anyone is welcome! No Member
+ ship is required. New Guests must [sign up for a FREE Guest Account and s
+ ign their liability waiver](https://www.acemakerspace.o
+END:VEVENT
+END:VCALENDAR

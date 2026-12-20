@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6314ab67d179@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Artist & Curator Talk: Rael San Fratello
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
+ , CA\, San Francisco
+URL:https://sf.funcheap.com/artist-curator-talk-rael-san-fratello/
+DESCRIPTION:Art + Discourse\nhttps://sf.funcheap.com/artist-curator-talk-r
+ ael-san-fratello/\n\nJoin us for a talk with Ronald Rael and Virginia San
+  Fratello\, founders of the acclaimed design studio Rael San Fratello and
+  the artists featured in “Rael San Fratello: Prototypes and Provocation
+ s.” Following the talk\, exhibition curator René Morales will moderate
+  a conversation with Rael and ...
+END:VEVENT
+END:VCALENDAR

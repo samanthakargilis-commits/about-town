@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:83c87bb69bbd@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261219T160000
+DTEND;TZID=America/Los_Angeles:20261219T220000
+SUMMARY:Sweatercon “Ugly Sweater” Pub Crawl 2026
+LOCATION:Mayes Oyster House\, 1233 Polk St\, San Francisco\, CA
+URL:https://sf.funcheap.com/sweatercon-ugly-sweater-pub-crawl-2026-sf/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/sweatercon-ugly-swea
+ ter-pub-crawl-2026-sf/\n\nSWEATERCON is San Francisco’s annual ugly swe
+ ater pub crawl. It runs December 19 from 4 PM to 10 PM\, with check-in at
+  Maye’s Oyster House from 4 PM to 8 PM. Participating bars include El L
+ opo\, R Bar\, McTeague’s Saloon\, Maye’s Oyster House\, Wreck Room\, 
+ 620 Jones\, Lush Lounge\, Beso Mae\, Uni Pizzeria\, and Upcider. SF Sweat
+ erCon is BARTable\; attendees are encouraged to wear festive attire on BA
+ RT whil
+END:VEVENT
+END:VCALENDAR

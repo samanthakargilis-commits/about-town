@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00fb12daf179@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261229T160000
+DTEND;TZID=America/Los_Angeles:20261229T180000
+SUMMARY:🍜 Asian Background Social: Lounge Asia San Francisco (Easy Engl
+ ish) @6pm
+LOCATION:Iron Horse Cocktails\, 25 Maiden Ln\, San Francisco\, CA 94108\, 
+ USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/loungeasiaamericas/events/317583765/
+DESCRIPTION:Discourse\nhttps://www.meetup.com/loungeasiaamericas/events/31
+ 7583765/\n\n⏰6:00 to 9:00 pm SF time 🌏 Make new international friend
+ s in San Francisco. Come alone\, practise your English\, and enjoy a rela
+ xed social night. 😊 A friendly meetup for networking\, language exchan
+ ge\, and real conversation — open to everyone. Why People Love Lounge A
+ sia 🍜 **Asian-focused event** 🤝 Many guests come alone 💬 No need
+  for perfect English 🌏 No games or forced introductions — just enjoy
+  t
+END:VEVENT
+END:VCALENDAR

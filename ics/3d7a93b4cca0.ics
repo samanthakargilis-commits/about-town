@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3d7a93b4cca0@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T193000
+DTEND;TZID=America/Los_Angeles:20261220T213000
+SUMMARY:Batman Returns Movie & Dance Party
+LOCATION:DNA Lounge\, San Francisco
+URL:https://ma.to/event/batman-returns-movie-dance-party-20-dec-2026
+DESCRIPTION:Dance nights + Animals\nhttps://ma.to/event/batman-returns-mov
+ ie-dance-party-20-dec-2026\n\nA screening of Tim Burton's 1992 sequel Bat
+ man Returns followed by a gothic and industrial dance party. Catch Danny 
+ DeVito's Penguin\, Christopher Walken's Max Shreck\, and the chemistry be
+ tween Michael Keaton and Michelle Pfeiffer in what is arguably the best C
+ hristmas superhero movie.
+END:VEVENT
+END:VCALENDAR

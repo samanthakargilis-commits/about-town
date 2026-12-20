@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:016d500622a3@bay-events
+DTSTAMP:20261220T064426Z
+DTSTART;TZID=America/Los_Angeles:20261220T130000
+DTEND;TZID=America/Los_Angeles:20261220T150000
+SUMMARY:Sunday's a Drag Holiday Brunch
+LOCATION:Starlite\, San Francisco
+URL:https://ma.to/event/sundays-a-drag-holiday-brunch-20-dec-2026
+DESCRIPTION:Gay / queer + Camp & Halloween\nhttps://ma.to/event/sundays-a-
+ drag-holiday-brunch-20-dec-2026\n\nSunday's a Drag returns for a holiday 
+ brunch cohosted by Donna Sachet and Nicki Jizz. The afternoon features Me
+ rcedez Munro and Hera Wynn\, a special holiday brunch menu by chef Tucker
+  Ricchio\, and music by Subeaux. Doors open at noon\; the show starts at 
+ 1 PM. Admission is free\, with no cover. The event is at Starlite in San 
+ Francisco\; the venue is 21+.
+END:VEVENT
+END:VCALENDAR

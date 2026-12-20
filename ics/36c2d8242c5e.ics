@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:36c2d8242c5e@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Golden Gate Transit Bus
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/free-late-night-rides-home-years-ev
+ e/
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/free-
+ late-night-rides-home-years-eve/\n\nConfirmed for 12/31/26 New Year’s E
+ ve\, Thursday\, December 31\, 2026: Golden Gate Transit lists regular wee
+ kday service. No special free fares or additional late-night service have
+  been announced. On New Year’s Day\, Friday\, January 1\, Golden Gate T
+ ransit will operate on a weekend schedule.
+END:VEVENT
+END:VCALENDAR

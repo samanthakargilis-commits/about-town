@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:89f29fb8003c@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270102T130000
+DTEND;TZID=America/Los_Angeles:20270102T150000
+SUMMARY:FEMMES AND THEMS Cuddles - Cuddle Party in Oakland Hills! January 
+ 2nd 2027
+LOCATION:Private home\, Private home\, Oakland\, CA Oakland\, Oakland
+URL:https://www.meetup.com/cuddle-party-east-bay/events/317557019/
+DESCRIPTION:Gay / queer · Oakland\nhttps://www.meetup.com/cuddle-party-ea
+ st-bay/events/317557019/\n\n**Visit the [Eventbrite](https://OaklandHills
+ PlatonicTouch010227.eventbrite.com) listing to buy a ticket and get more 
+ info!** **Who is this event for?** This special femmes and thems event is
+  meant for all women\, both transgender and cisgender\, and all femme-of-
+ center nonbinary and gender expansive folks. This event is *not* for cisg
+ ender men. We will trust your self-identification and there will 
+END:VEVENT
+END:VCALENDAR

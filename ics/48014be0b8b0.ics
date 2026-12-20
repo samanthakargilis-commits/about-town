@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:48014be0b8b0@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T200000
+DTEND;TZID=America/Los_Angeles:20261219T220000
+SUMMARY:North Bay New Comic Showcase
+LOCATION:The Lost Church Santa Rosa\, 545 Mendocino Ave\, Santa Rosa\, CA 
+ 95401\, Santa Rosa
+URL:https://ma.to/event/north-bay-new-comic-showcase-19-dec-2026
+DESCRIPTION:Comedy · Santa Rosa\nhttps://ma.to/event/north-bay-new-comic-
+ showcase-19-dec-2026\n\nThe North Bay New Comic Showcase returns as a hol
+ iday edition at The Lost Church Santa Rosa. Produced by OK Good Comedy\, 
+ the show features Abby Smol\, Amanda Martin\, Carolyn Clayton\, Jeanne Br
+ oome\, Kaitlin Johnson\, Matthew Kennedy and Ashlí Patrrice\, with Noah 
+ Radke hosting. Tickets are available with a $3 off early bird option or $
+ 15 at the door.
+END:VEVENT
+END:VCALENDAR

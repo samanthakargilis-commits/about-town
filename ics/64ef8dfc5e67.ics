@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:64ef8dfc5e67@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261221T113000
+DTEND;TZID=America/Los_Angeles:20261221T150000
+SUMMARY:ICE Out of Our Skies SFO Protest
+LOCATION:SFO International Departures\, San Francisco
+URL:https://ma.to/event/ice-out-of-our-skies-sfo-protest-21-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/ice-out-of-our-skies-sfo
+ -protest-21-dec-2026\n\nA peaceful protest at SFO International Departure
+ s is part of the ICE Out of Our Skies national day of action\, with 20 lo
+ cal actions at airports on Monday\, December 21\, 2026. It runs from 11:3
+ 0 a.m. to 3:00 p.m. The action calls for an end to ICE operations at airp
+ orts\; an end to the Transportation Security Administration (TSA) and air
+ lines sharing passenger information with ICE for immigration en
+END:VEVENT
+END:VCALENDAR

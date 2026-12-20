@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fa871e73e155@bay-events
+DTSTAMP:20261220T064427Z
+DTSTART;TZID=America/Los_Angeles:20261219T220000
+DTEND;TZID=America/Los_Angeles:20261220T020000
+SUMMARY:SHAPES VOL 4 : mouthfeel
+LOCATION:142 10th St\, 142 10th St San Francisco\, San Francisco
+URL:https://partiful.com/e/19q4C5FjnmeCcnUyBcBV
+DESCRIPTION:Craft + Musical theatre\nhttps://partiful.com/e/19q4C5FjnmeCcn
+ UyBcBV\n\nDearest Shapes Makers\, We are drenched with excitement for SHA
+ PES VOL 4! This month we have local sensation\, mouthfeel\, taking contro
+ l of the journey. Known for his eclectic selections and vast musical know
+ ledge\, mouthfeel knows how to turn out a dance floor. mouthfeel is also 
+ part of the chicly clever and always unpredictable party\, Service. If yo
+ u haven’t been to one of these parties\, they are a
+END:VEVENT
+END:VCALENDAR

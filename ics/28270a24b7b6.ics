@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:28270a24b7b6@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261219T200000
+DTEND;TZID=America/Los_Angeles:20261219T220000
+SUMMARY:Change The Beat Release Party
+LOCATION:SPACE 1970\, San Francisco
+URL:https://ma.to/event/change-the-beat-release-party-19-dec-2026
+DESCRIPTION:Dance nights\nhttps://ma.to/event/change-the-beat-release-part
+ y-19-dec-2026\n\nChange The Beat presents a record release party for CTB 
+ Vol 4\, the 7-inch vinyl by UFO! & MOPHONO. The lineup features UFO! x MO
+ PHONO (live Skip On Beat jungle performance and all vinyl)\, SOENEIDO (li
+ ve Amiga performance)\, MIKE BEE (Vinyl Dreams and all vinyl)\, CITIZEN T
+ EN (all-vinyl CTB jungle set)\, DJPJ aka DHS (hybrid live VJ/DJ set) and 
+ SAIMAN (all-vinyl dark drum machine). Holofonic live proj
+END:VEVENT
+END:VCALENDAR

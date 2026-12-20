@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e916bda3a8d6@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20270101T000000
+SUMMARY:Le Youth | Live @ Hotel VIA\, San Francisco
+LOCATION:Hotel VIA\, 138 King Street San Francisco\, San Francisco
+URL:https://partiful.com/e/9ru8EKqOY3MNFjGukwyg
+DESCRIPTION:Thursday evening\nhttps://partiful.com/e/9ru8EKqOY3MNFjGukwyg\
+ n\nLe Youth live at Hotel VIA in San Francisco on Thursday\, December 31.
+  🎶 Electronic · Indie · Pop 🎤 225-capacity room 🎟️ You need 
+ a ticket from EventBrite to get in. RSVP here to get a reminder before th
+ e show and see who's going.
+END:VEVENT
+END:VCALENDAR

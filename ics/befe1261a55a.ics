@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:befe1261a55a@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270101T230000
+SUMMARY:Madeon | Live @ The Midway\, San Francisco
+LOCATION:The Midway\, 900 Marin St San Francisco\, San Francisco
+URL:https://partiful.com/e/dc09JD93h1c1pgVTYJoN
+DESCRIPTION:New in your area\nhttps://partiful.com/e/dc09JD93h1c1pgVTYJoN\
+ n\nMadeon live at The Midway in San Francisco on Friday\, January 1. With
+  special guests DJ_Dave. 🎶 Electronic · Pop 🏟️ 1\,700-capacity v
+ enue 🎟️ You need a ticket from Tixr to get in. RSVP here to get a re
+ minder before the show and see who's going.
+END:VEVENT
+END:VCALENDAR

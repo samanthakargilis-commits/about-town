@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:31742d664186@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20270101T020000
+SUMMARY:Y2K NYE Countdown at Emporium: DJs + 10 Free Video Game Tokens
+LOCATION:Emporium SF\, 616 Divisadero St San Francisco\, CA
+URL:https://sf.funcheap.com/y2k-nye-countdown-emporium-djs-10-free-video-g
+ ame-tokens-sf/
+DESCRIPTION:A yearly tradition · Thursday evening\nhttps://sf.funcheap.co
+ m/y2k-nye-countdown-emporium-djs-10-free-video-game-tokens-sf/\n\nThe fin
+ al countdown... to the end of the world! Come and party like it’s 1999 
+ at Emporium’s New Year’s Eve Party featuring DJ SpydaT.E.K. ! Emporiu
+ m’s always legendary NYE party offers: 10 free tokens at entry\, New Ye
+ ar’s YTK themed goodies to ease the pain ...
+END:VEVENT
+END:VCALENDAR

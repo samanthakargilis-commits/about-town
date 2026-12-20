@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:75f020cc6b04@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;TZID=America/Los_Angeles:20270125T180000
+DTEND;TZID=America/Los_Angeles:20270125T200000
+SUMMARY:Community Emergency Response Team (CERT) Academy - Winter 2027 Cam
+ pbell
+LOCATION:Campbell Community Center\, 1 West Campbell Avenue\, OCBH\, Campb
+ ell\, CA 95008 Campbell\, Campbell
+URL:https://www.eventbrite.com/e/community-emergency-response-team-cert-ac
+ ademy-winter-2027-campbell-tickets-2003375376681
+DESCRIPTION:Campbell\nhttps://www.eventbrite.com/e/community-emergency-res
+ ponse-team-cert-academy-winter-2027-campbell-tickets-2003375376681\n\nCER
+ T (Community Emergency Response Team) training academies are offered in t
+ he 8 communities served by the Santa Clara County Fire Dept.
+END:VEVENT
+END:VCALENDAR

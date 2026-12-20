@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eb509c6b4636@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20270101T000000
+SUMMARY:Daft Disko: NEW YEARS EVE [San Francisco]
+LOCATION:Bella\, 316 11th St.\, San Francisco\, CA 94103 San Francisco\, S
+ an Francisco
+URL:https://www.eventbrite.com/e/daft-disko-new-years-eve-san-francisco-ti
+ ckets-2003637686256
+DESCRIPTION:Dance nights · Thursday evening\nhttps://www.eventbrite.com/e
+ /daft-disko-new-years-eve-san-francisco-tickets-2003637686256\n\nBack in 
+ SAN FRANCISCO to ring in 2027! Orlove by Night Presents: Daft Disko: San 
+ Francisco A French House & Disco NEW YEARS EVE party inspired by the musi
+ c of: Daft Punk ⋅ Stardust ⋅ Breakbot ⋅ Justice ⋅ Cassius ⋅ Uff
+ ie ⋅ Giorgio Moroder ⋅ Chic ...
+END:VEVENT
+END:VCALENDAR

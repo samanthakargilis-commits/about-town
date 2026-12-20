@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:27e8fedbbbd2@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261223T190000
+DTEND;TZID=America/Los_Angeles:20261223T210000
+SUMMARY:Free Live Trivia: Chief Sullivan's
+LOCATION:Chief Sullivan's\, 622 Green St\, San Francisco
+URL:https://ma.to/event/free-live-trivia-chief-sullivans-23-dec-2026
+DESCRIPTION:New in your area\nhttps://ma.to/event/free-live-trivia-chief-s
+ ullivans-23-dec-2026\n\nFree live pub trivia at Chief Sullivan's every We
+ dnesday\, 7:00–9:00 PM\, with prizes for top teams and the best team na
+ me.
+END:VEVENT
+END:VCALENDAR

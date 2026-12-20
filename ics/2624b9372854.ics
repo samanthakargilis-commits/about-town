@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2624b9372854@bay-events
+DTSTAMP:20261220T064429Z
+DTSTART;TZID=America/Los_Angeles:20270109T120000
+DTEND;TZID=America/Los_Angeles:20270109T160000
+SUMMARY:Free 2027 Bot-Lympics: Robot Basketball Hockey + Racing (Santa Cla
+ ra)
+LOCATION:Central Park Library (Redwood Room)\, 2635 Homestead Road Santa C
+ lara\, California 95051
+URL:https://sf.funcheap.com/free-2027-botlympics-robot-basketball-hockey-r
+ acing-santa-clara/
+DESCRIPTION:Reading\nhttps://sf.funcheap.com/free-2027-botlympics-robot-ba
+ sketball-hockey-racing-santa-clara/\n\nRSVP NOW! FREE Central Park Librar
+ y x AstroBruins BOT-LYMPICS Event! Jan 9th\, 2027! Become an athlete in t
+ he first-ever global “Robotics As a Sport” movement. Compete in robot
+  sports challenges\, including basketball\, hockey\, boxing\, and racing.
+  Explore robots from FLL (K to Grade 8) and FTC ...
+END:VEVENT
+END:VCALENDAR

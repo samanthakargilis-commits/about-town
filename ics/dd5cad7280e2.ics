@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dd5cad7280e2@bay-events
+DTSTAMP:20261220T064430Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Finians Call’s Irish Christmas at Old Princeton Landing
+LOCATION:Old Princeton Landing\, 460 Capistrano Rd\, Half Moon Bay\, CA\, 
+ Half Moon Bay
+URL:https://sf.funcheap.com/finians-calls-irish-christmas-princeton-landin
+ g/
+DESCRIPTION:Half Moon Bay\nhttps://sf.funcheap.com/finians-calls-irish-chr
+ istmas-princeton-landing/\n\nJoin us for a night of Irish music\, celebra
+ ting the Pogues\, the Dubliners\, Irish traditional music and more. Don y
+ our Christmas sweaters and enjoy hot Irish music\, cold Guinness\, and go
+ od craic on tap. Get your tickets early and save $5! Spend it on a pint .
+ ..
+END:VEVENT
+END:VCALENDAR

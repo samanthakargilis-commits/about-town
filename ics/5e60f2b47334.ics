@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5e60f2b47334@bay-events
+DTSTAMP:20261220T064428Z
+DTSTART;TZID=America/Los_Angeles:20261220T110000
+DTEND;TZID=America/Los_Angeles:20261220T170000
+SUMMARY:Snowdin Days UTDR Fan Meet
+LOCATION:My Cup of Tea\, 2666 Ocean Ave\, San Francisco\, CA 94132\, San F
+ rancisco
+URL:https://ma.to/event/snowdin-days-20-dec-2026
+DESCRIPTION:Animals + Art\nhttps://ma.to/event/snowdin-days-20-dec-2026\n\
+ nSnowdin Days is an unofficial UTDR cupsleeve gathering at My Cup of Tea\
+ , open to all ages. Activities include raffle sessions at 12:30pm and 4:3
+ 0pm\, a freebie stamp station\, wooden ornament decorating\, and a goodie
+  bag decorating station. Attendees can complete an Event Mission Sheet to
+  earn sticker sheets and stickers. Buying\, selling\, trading\, and freeb
+ ies are allowed\; please be respectful and d
+END:VEVENT
+END:VCALENDAR
