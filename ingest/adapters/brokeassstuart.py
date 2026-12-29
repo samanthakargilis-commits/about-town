@@ -1,5 +1,5 @@
 """Broke-Ass Stuart: the weekly "Best Bay Area Events" roundup (this week and
-next), read from the site's RSS feed (brokeassstuart.com/feed, a beehiiv feed
+next), read from the site's RSS feed (brokeassstuart.com/feed redirects to a beehiiv feed
 with each post's full text). No AI needed: every listing is a paragraph like
 
   <p><a class="link" href="https://brokeassstuart.dothebay.com/events/2026/12/29/...">
@@ -20,7 +20,9 @@ from ..core import TZ, Event, clean, iso, now, short_hash
 from ..heuristics import price_from
 
 NAME, LABEL = "brokeassstuart", "Broke-Ass Stuart"
-FEED = "https://brokeassstuart.com/feed"
+# brokeassstuart.com refuses the daily job (403), but its /feed redirects to
+# this beehiiv feed, which serves the same posts
+FEEDS = ("https://rss.beehiiv.com/feeds/HJldsGW1WE.xml", "https://brokeassstuart.com/feed")
 ROUNDUP = re.compile(r"\bevents?\b", re.I)          # "Best Bay Area Events 12/29-1/11"
 MAX_AGE_DAYS = 16                                   # each roundup covers two weeks
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}encoded"
@@ -139,7 +141,15 @@ def parse_roundup(html: str, post_url: str, ref: dt.date) -> list[Event]:
 
 
 def fetch(f, start, end):
-    root = ET.fromstring(f.get(FEED).encode())
+    root, err = None, None
+    for url in FEEDS:
+        try:
+            root = ET.fromstring(f.get(url).encode())
+            break
+        except Exception as exc:
+            err = exc
+    if root is None:
+        raise err
     out, seen = [], set()
     for item in root.iter("item"):
         title = item.findtext("title") or ""
@@ -147,7 +157,7 @@ def fetch(f, start, end):
         if not ROUNDUP.search(title) or (now() - pub).days > MAX_AGE_DAYS:
             continue
         html = item.findtext(CONTENT) or item.findtext("description") or ""
-        for e in parse_roundup(html, item.findtext("link") or FEED, pub.astimezone(TZ).date()):
+        for e in parse_roundup(html, item.findtext("link") or FEEDS[0], pub.astimezone(TZ).date()):
             if e.id not in seen:       # the newest roundup wins over last week's
                 seen.add(e.id)
                 out.append(e)
