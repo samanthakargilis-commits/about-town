@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9de18726198c@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270111T193000
+DTEND;TZID=America/Los_Angeles:20270111T213000
+SUMMARY:Lewis Belt: Weekday Laughs
+LOCATION:Punch Line SF\, 444 Battery St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/11/lewis-belt-city-n
+ ights-tickets
+DESCRIPTION:Comedy + Writing\nhttps://brokeassstuart.dothebay.com/events/2
+ 027/1/11/lewis-belt-city-nights-tickets\n\nOakland-born and Bay Area-rais
+ ed\, Lewis Belt is a nationally touring stand-up comedian\, actor\, and p
+ roducer whose unapologetic humor\, high-energy delivery\, and authentic s
+ torytelling have earned him a growing audience across the country. Despit
+ e his national reach\, Oakland remains home. Through his monthly residenc
+ y at San Francisco's legendary Punch Line Comedy Club\, Lewis is bringing
+  his touring
+END:VEVENT
+END:VCALENDAR

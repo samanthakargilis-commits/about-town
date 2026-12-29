@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5b87375e533b@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270101T190000
+DTEND;TZID=America/Los_Angeles:20270101T210000
+SUMMARY:Jeremiah Watkins
+LOCATION:Cobb’s Comedy Club\, 915 Columbus Ave\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/1/jeremiah-watkins-t
+ ickets
+DESCRIPTION:Comedy · 2-drink minimum\nhttps://brokeassstuart.dothebay.com
+ /events/2027/1/1/jeremiah-watkins-tickets\n\nJeremiah Watkins is the voic
+ e of the iconic role of The Joker on DC Superhero Girls and you can see h
+ im weekly as the co-host of the Trailer Tales Podcast. His hit series Sta
+ nd-Up On The Spot continues to receive viral attention as well as his num
+ erous sketches online that he also directs and writes. Jeremiah's off-the
+ -cuff and physical standup style guarantee you a memorable show experienc
+ e like 
+END:VEVENT
+END:VCALENDAR

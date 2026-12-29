@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9bb0bbe523fb@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270103T143000
+DTEND;TZID=America/Los_Angeles:20270103T163000
+SUMMARY:Music to Drowse By
+LOCATION:Atelier Kromatica\, 182 Shipsley St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/3/music-to-drowse-by
+ -tickets
+DESCRIPTION:Meditation\nhttps://brokeassstuart.dothebay.com/events/2027/1/
+ 3/music-to-drowse-by-tickets\n\nPianist and composer Monica Chew brings a
+  communal rest experience to Atelier Kromatica. Yoga mats\, blankets\, an
+ d pillows are welcome - this will be a grounding experience with selectio
+ ns from unsent love letters by Elena Kats-Chernin and Patterns of Plants 
+ by Mamoru Fujieda. At a time when so many of us feel exhaustion\, experie
+ nce rest as resistance: come rest your eyes\, nap\, sit a spell\, drowse\
+ ,
+END:VEVENT
+END:VCALENDAR

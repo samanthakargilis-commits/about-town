@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5431192f67b1@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Comfort & Joy’s Afterglow
+LOCATION:Space 550
+URL:https://brokeassstuart.dothebay.com/events/2026/12/31/afterglow-new-ye
+ ar-2027-tickets
+DESCRIPTION:Gay / queer\nhttps://brokeassstuart.dothebay.com/events/2026/1
+ 2/31/afterglow-new-year-2027-tickets\n\nThis New Year’s Eve\, Comfort &
+  Joy invites you into our Afterglow\, a technicolor celebration of queer 
+ creativity\, chosen family\, music and movement intertwined with a health
+ y dose of exuberant queer excess to set the tone for ‘27. Wear the thin
+ g. Be the moment. Let’s dance into a queer New Year together.
+END:VEVENT
+END:VCALENDAR

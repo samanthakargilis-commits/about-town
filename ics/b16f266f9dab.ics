@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b16f266f9dab@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20261231T183000
+DTEND;TZID=America/Los_Angeles:20261231T203000
+SUMMARY:Greg Proops: Live Album Recording
+LOCATION:Punch Line SF\, 444 Battery St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2026/12/30/greg-proops-live
+ -album-recording-tickets
+DESCRIPTION:Comedy · Thursday evening\nhttps://brokeassstuart.dothebay.co
+ m/events/2026/12/30/greg-proops-live-album-recording-tickets\n\nGreg Proo
+ ps is a stand-up comic from San Francisco. He lives in Hollywood. It's no
+ t that bad. Really. Professor Proops has a hit Podcast called The Smartes
+ t Man in the World.
+END:VEVENT
+END:VCALENDAR

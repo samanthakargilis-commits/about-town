@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bc9683d7a236@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+SUMMARY:3rd Annual A Very Purple NYE! With Purple Rain And Sign "O" The Ti
+ mes!
+LOCATION:Vogue Theater\, 3290 Sacramento St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2026/12/31/3rd-annual-a-ver
+ y-purple-nye-with-purple-rain-and-sign-o-the-times-tickets
+DESCRIPTION:Theatre · Thursday evening\nhttps://brokeassstuart.dothebay.c
+ om/events/2026/12/31/3rd-annual-a-very-purple-nye-with-purple-rain-and-si
+ gn-o-the-times-tickets\n\nPurple Music Videos\, Before the Film! Purple R
+ ain Starting at 10:00pm. Midnight countdown with complimentary champagne 
+ toast! Then right into “Sign ☮️ The Times”. Keeping the party goi
+ ng!
+END:VEVENT
+END:VCALENDAR

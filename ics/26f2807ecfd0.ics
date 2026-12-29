@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:26f2807ecfd0@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270107T183000
+DTEND;TZID=America/Los_Angeles:20270107T203000
+SUMMARY:Sleepaway Camp: The Midnight Mass Experience
+LOCATION:The Castro Theatre\, 429 Castro St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/7/sleepaway-camp-the
+ -midnight-mass-experience-tickets
+DESCRIPTION:Gay / queer + Camp & Halloween · Thursday evening\nhttps://br
+ okeassstuart.dothebay.com/events/2027/1/7/sleepaway-camp-the-midnight-mas
+ s-experience-tickets\n\nJoin cult filmmaker and drag icon Peaches Christ\
+ , Sleepaway Camp star Felissa Rose\, and filmmaker and podcaster Michael 
+ Varrati for an unforgettable evening celebrating one of the most glorious
+ ly shocking horror films of all time! The event begins with a live pre-sh
+ ow featuring performances\, conversation\, behind-the-scenes stories\, au
+ dience participation\, and a 1980s Camp Costume Contest\, followed
+END:VEVENT
+END:VCALENDAR

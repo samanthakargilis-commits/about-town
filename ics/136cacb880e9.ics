@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:136cacb880e9@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+SUMMARY:MOANY New Years Eve 2027
+LOCATION:The Regency Ballroom\, 1300 Van Ness Ave\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2026/12/31/moany-new-years-
+ eve-2027-tickets
+DESCRIPTION:Theatre · Thursday evening\nhttps://brokeassstuart.dothebay.c
+ om/events/2026/12/31/moany-new-years-eve-2027-tickets\n\nFor over two dec
+ ades MOANY has set the standard for New Year's Eve in San Francisco. Mass
+ ive production. Elite talent. An unbeatable crowd. This year we're leveli
+ ng up again. 360° stage\, 5-hour premium open bar\, multiple room of mus
+ ic\, & more.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bdb9d43209e3@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270101T060000
+DTEND;TZID=America/Los_Angeles:20270101T080000
+SUMMARY:New Year's Day: Sunrise Street Fest 2027
+LOCATION:11th St\, 11th between Folsom & Harrison\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/1/new-year-s-day-sun
+ rise-street-festival-2027-tickets
+DESCRIPTION:Fairs & festivals + Museum exhibits\nhttps://brokeassstuart.do
+ thebay.com/events/2027/1/1/new-year-s-day-sunrise-street-festival-2027-ti
+ ckets\n\nThis New Year's Day \, San Francisco's nightlife community comes
+  together to create the first-ever block party and music festival on 11th
+  Street . For one day only\, the heart of the city's entertainment distri
+ ct transforms into a massive open-air celebration featuring 100+ DJs\, 8 
+ stages\, food trucks\, local vendors\, and thousands of music lovers welc
+ oming the first sunrise of the year together. Whet
+END:VEVENT
+END:VCALENDAR

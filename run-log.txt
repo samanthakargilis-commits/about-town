@@ -1,0 +1,12 @@
+Broke-Ass Stuart           79 events    1 requests  OK
+in window and area: 35 of 79 (0 sold out)
+after merging duplicates: 34
+places: {'pages_read': 0, 'placed': 0}
+in area once placed: 34
+detail pages read: 0
+map spots: {'lookups': 17, 'refused': 0, 'matched_now': 33, 'corners': 1, 'town_only': 0, 'with_spot': 33, 'total': 33}
+site icons: 0 of 1 sites (1 fetched)
+wrote 33 events to /home/runner/work/about-town/about-town/app/events.json
+your calendars: none linked (weekly routine only)
+calendar feeds: 12 top picks, 0 more (no taste sent from the app yet)
+weather: 16 days (2026-12-29 to 2027-01-13)

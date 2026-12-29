@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5e6c9d57cb5e@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270109T120000
+DTEND;TZID=America/Los_Angeles:20270109T140000
+SUMMARY:You’re Invited: 50 Years of Bay Area Art\, Community\, and Reinv
+ ention\,
+LOCATION:Fort Mason Center\, 2 Marina Blvd\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/9/you-re-invited-50-
+ years-of-bay-area-art-community-and-reinvention-a-fort-mason-center-50th-
+ anniversary-exhibition-tickets
+DESCRIPTION:Art + Craft\nhttps://brokeassstuart.dothebay.com/events/2027/1
+ /9/you-re-invited-50-years-of-bay-area-art-community-and-reinvention-a-fo
+ rt-mason-center-50th-anniversary-exhibition-tickets\n\nFor the first time
+ \, Fort Mason Center presents a look back at the artists\, makers\, neigh
+ bors\, and curious visitors who turned an abandoned Army port into San Fr
+ ancisco’s creative cultural hub on the northern waterfront.
+END:VEVENT
+END:VCALENDAR

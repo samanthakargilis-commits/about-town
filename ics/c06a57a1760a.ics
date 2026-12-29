@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c06a57a1760a@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+SUMMARY:New Bohemia NYE 2027
+LOCATION:The San Francisco Mint\, 88 5th St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2026/12/31/new-bohemia-nye-
+ 2027-tickets
+DESCRIPTION:Singing + Theatre · Thursday evening\nhttps://brokeassstuart.
+ dothebay.com/events/2026/12/31/new-bohemia-nye-2027-tickets\n\nCo-created
+  by the Vau de Vire Society & Opel Productions now in its 14th incarnatio
+ n. The historic Mint is transformed into a Playground for the senses. 23 
+ immersive environments to explore over 6.5 hours. 7 dance floors with Int
+ ernational Guest DJ’s and locals\, Shibari Lounge\, Live Music\, Variet
+ y and Sideshow stage\, Themed karaoke\, Cirque performances\, interactive
+  rooms\, Art Walls\, Chill Spaces\, 
+END:VEVENT
+END:VCALENDAR

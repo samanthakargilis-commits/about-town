@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9458c9b1229d@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270101T220000
+SUMMARY:RE:FRESH with Madeon (DJ Set)
+LOCATION:The Midway\, 900 Marin St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/1/re-fresh-with-made
+ on-dj-set-tickets
+DESCRIPTION:Dance nights\nhttps://brokeassstuart.dothebay.com/events/2027/
+ 1/1/re-fresh-with-madeon-dj-set-tickets\n\nRE:FRESH with Madeon is a spec
+ ial DJ set event featuring French DJ\, producer\, and musician Madeon (Hu
+ go Pierre Leclercq) alongside DJ_Dave.
+END:VEVENT
+END:VCALENDAR

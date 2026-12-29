@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9523fc9c24bc@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270102T100000
+DTEND;TZID=America/Los_Angeles:20270102T120000
+SUMMARY:Sketching with Sami: The Conservatory in Light & Shadow
+LOCATION:Conservatory of Flowers\, 100 JFK Dr\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/2/sketching-with-sam
+ i-the-conservatory-in-light-shadow-tickets
+DESCRIPTION:New in your area\nhttps://brokeassstuart.dothebay.com/events/2
+ 027/1/2/sketching-with-sami-the-conservatory-in-light-shadow-tickets\n\nI
+ f you’re a beginner who wants to learn about field sketching or an adva
+ nced illustrator who wants a reason to explore the Gardens of Golden Gate
+  Park\, join science illustrator Sami Chang inside the beautiful and hist
+ oric Conservatory of Flowers. You will learn some tips and tricks on how 
+ to get accurate sketches and try your hand at different methods of field 
+ sketching. This is a great opportunit
+END:VEVENT
+END:VCALENDAR

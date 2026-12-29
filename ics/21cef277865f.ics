@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:21cef277865f@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20261231T235900
+DTEND;TZID=America/Los_Angeles:20270101T015900
+SUMMARY:SF New Year’s Eve Fireworks
+LOCATION:Embarcadero Plaza\, Embarcadero between Mission & Folsom
+URL:https://brokeassstuart.dothebay.com/events/2026/12/31/new-year-s-eve-f
+ ireworks-tickets
+DESCRIPTION:Art\nhttps://brokeassstuart.dothebay.com/events/2026/12/31/new
+ -year-s-eve-fireworks-tickets\n\nRing in 2027 with San Francisco’s annu
+ al free New Year’s Eve fireworks show over the Bay! At the stroke of mi
+ dnight on December 31\, the San Francisco waterfront will come alive with
+  a spectacular fireworks display\, drawing thousands of spectators to the
+  Embarcadero. Gather with friends and family along the waterfront just so
+ uth of the Ferry Building for some of the best views of this beloved San 
+ F
+END:VEVENT
+END:VCALENDAR

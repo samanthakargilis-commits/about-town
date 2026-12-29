@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d86da3ef1bd4@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:It's A New DAY + BOC 2027 Block Party & Sunset Sound System After 
+ Party
+LOCATION:The Great Northern (New Day + BOC Entrance)
+URL:https://brokeassstuart.dothebay.com/events/2027/1/1/it-s-a-new-day-bre
+ akfast-of-champions-2027-block-party-tickets
+DESCRIPTION:Fairs & festivals + Art\nhttps://brokeassstuart.dothebay.com/e
+ vents/2027/1/1/it-s-a-new-day-breakfast-of-champions-2027-block-party-tic
+ kets\n\nStill in your NYE fit at 4 AM? You’re right on time. It’s a N
+ ew Day + Breakfast of Champions takes over Alameda & Vermont on New Year
+ ’s Day with 100+ artists\, including Horse Meat Disco\, Justin Martin a
+ nd DJ Minx. Come straight from the night before or meet us on the dance f
+ loor after breakfast.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:120645c4106d@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270110T200000
+DTEND;TZID=America/Los_Angeles:20270110T220000
+SUMMARY:Clue: Movie Screening + Dance Party
+LOCATION:DNA Lounge\, 375 11th St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/10/clue-movie-screen
+ ing-dance-party-tickets
+DESCRIPTION:Dance nights + Singing\nhttps://brokeassstuart.dothebay.com/ev
+ ents/2027/1/10/clue-movie-screening-dance-party-tickets\n\nJoin us for a 
+ screening of the 1985 screwball murder-mystery classic\, Clue! Starring t
+ he late great Tim Curry\, with a stacked cast including Madeline Kahn\, C
+ hristopher Lloyd\, Michael McKean\, Martin Mull\, Lesley Ann Warren and E
+ ileen Brennan. (And who can forget Jane Wiedlin of The Go-Go's as The Sin
+ ging Telegram Girl!) Which of the three endings will we show? I have no i
+ dea! Costume contest! Plumb
+END:VEVENT
+END:VCALENDAR

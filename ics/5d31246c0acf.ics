@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5d31246c0acf@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270102T210000
+DTEND;TZID=America/Los_Angeles:20270102T230000
+SUMMARY:NYE Do-Over: Bootie Mashup
+LOCATION:Cat Club\, 1190 Folsom St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/2/bootie-mashup-tick
+ ets
+DESCRIPTION:New in your area\nhttps://brokeassstuart.dothebay.com/events/2
+ 027/1/2/bootie-mashup-tickets\n\nRing in the New Year... again! Complete 
+ with midnight countdown & confetti! Since 2013\, Bootie Mashup has been g
+ iving San Francisco party-goers a second chance to ring in the New Year 
+ – but without the annoying "amateur night" crowds\, overpriced drinks\,
+  or ridiculous cover charges!
+END:VEVENT
+END:VCALENDAR

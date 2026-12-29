@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3c6e8ab9274c@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270104T191500
+DTEND;TZID=America/Los_Angeles:20270104T211500
+SUMMARY:Haight Laughsbury Comedy Show
+LOCATION:O'Reilly’s Pub\, 1840 Haight St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com//events/weekly/mon/let-em-cook-a-f
+ ully-improvised-standup-comedy-show-tickets
+DESCRIPTION:Comedy + Weird & unusual\nhttps://brokeassstuart.dothebay.com/
+ /events/weekly/mon/let-em-cook-a-fully-improvised-standup-comedy-show-tic
+ kets\n\nWelcome to Haight Laughsbury \, the weekly comedy show that keeps
+  the spirit of Haight-Ashbury weird\, funny\, and very much alive. Expect
+  bold stand-up\, fresh storytelling\, and that unfiltered creative energy
+  the neighborhood’s always been known for.
+END:VEVENT
+END:VCALENDAR

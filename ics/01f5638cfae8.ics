@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:01f5638cfae8@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+SUMMARY:Dancing Queen ABBA Glitter Disco NYE Extravaganza
+LOCATION:The Great Northern\, 119 Utah St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2026/12/31/dancing-queen-ab
+ ba-glitter-disco-nye-extravaganza-tickets
+DESCRIPTION:Dance nights · Thursday evening\nhttps://brokeassstuart.dothe
+ bay.com/events/2026/12/31/dancing-queen-abba-glitter-disco-nye-extravagan
+ za-tickets\n\nFor one fabulous night\, grab your favorite disco crew\, th
+ row on your most outrageous NYE look\, and step straight into a Studio 54
+  meets Mamma Mia disco dream. Expect glitter. Expect disco. Expect to scr
+ eam Gimme Gimme at midnight.
+END:VEVENT
+END:VCALENDAR

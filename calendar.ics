@@ -1,0 +1,198 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:About Town
+X-WR-CALDESC:One idea a day\, picked for you
+X-WR-TIMEZONE:America/Los_Angeles
+X-APPLE-CALENDAR-COLOR:#8E8E93
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7f15bf83ef10@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;TZID=America/Los_Angeles:20261231T120000
+DTEND;TZID=America/Los_Angeles:20261231T140000
+SUMMARY:SOULSTICE: San Francisco’s Immersive Holiday Festival in a Histo
+ ric Mansion
+LOCATION:Haas-Lilienthal House\, 2007 Franklin St\, SF\, SF
+DESCRIPTION:Putting the SOUL Back into Solstice! Celebrate the Holidays in
+ side San Francisco’s most vibrant 1886 Victorian landmark. SOULSTICE tr
+ ansforms three stories of this majestic Victorian into a glowing holiday 
+ sanctuary filled with live international variety acts\, illuminated light
+  art\, hands-on crafting\, culinary delights\, festive seasonal bar\, and
+  endless surprises.\n\nTickets / RSVP: https://brokeassstuart.dothebay.co
+ m/events/2026/12/12/soulstice-san-francisco-s-immersive-holiday-festival-
+ in-a-historic-mansion-tickets\n\nFairs & festivals + Theatre · $28.52 ·
+  1.2 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Haas-Lili
+ enthal House":geo:37.79328,-122.42499
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb9d43209e3@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;TZID=America/Los_Angeles:20270101T060000
+DTEND;TZID=America/Los_Angeles:20270101T080000
+SUMMARY:New Year's Day: Sunrise Street Fest 2027
+LOCATION:11th St\, 11th between Folsom & Harrison\, SF\, SF
+DESCRIPTION:This New Year's Day \, San Francisco's nightlife community com
+ es together to create the first-ever block party and music festival on 11
+ th Street . For one day only\, the heart of the city's entertainment dist
+ rict transforms into a massive open-air celebration featuring 100+ DJs\, 
+ 8 stages\, food trucks\, local vendors\, and thousands of music lovers we
+ lcoming the first sunrise of the year together.\n\nTickets / RSVP: https:
+ //brokeassstuart.dothebay.com/events/2027/1/1/new-year-s-day-sunrise-stre
+ et-festival-2027-tickets\n\nFairs & festivals + Museum exhibits · free 
+ · 2.1 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="11th St":
+ geo:37.77186,-122.41405
+END:VEVENT
+BEGIN:VEVENT
+UID:8f45f0090d6d@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;TZID=America/Los_Angeles:20270102T194500
+DTEND;TZID=America/Los_Angeles:20270102T214500
+SUMMARY:Secret Improv Society
+LOCATION:Shelton Theater\, 533 Sutter St\, SF\, SF
+DESCRIPTION:Laugh out loud with SF's longest running award-winning comedy 
+ show! Each performance is unique and interactive featuring fast-paced sce
+ nes and songs inspired by you\, the audience.\n\nTickets / RSVP: https://
+ brokeassstuart.dothebay.com//events/weekly/sat/secret-improv-comedy-show-
+ every-weekend-tickets\n\nComedy + Theatre · $25 · 2.1 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Shelton T
+ heater":geo:37.78897,-122.4091
+END:VEVENT
+BEGIN:VEVENT
+UID:a502035e5ad6@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;TZID=America/Los_Angeles:20270103T110000
+DTEND;TZID=America/Los_Angeles:20270103T130000
+SUMMARY:First Sundays
+LOCATION:Oakland Museum of California\, 1000 Oak St\, Oakland\, Oakland
+DESCRIPTION:Every first Sunday of the month\, General Admission to OMCA’
+ s Galleries of California Art\, History\, and Natural Sciences is free an
+ d tickets to Special Exhibitions in our Great Hall are offered at a disco
+ unted price of $6. In between exploring the galleries\, pick up some loca
+ lly made goods from our shop\, or relax outside in our updated garden.\n\
+ nTickets / RSVP: https://brokeassstuart.dothebay.com/events/2027/1/3/firs
+ t-sundays-tickets\n\nMuseum exhibits + Art · Oakland · free · 10.0 mi 
+ from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Oakland M
+ useum of California":geo:37.79861,-122.2636
+END:VEVENT
+BEGIN:VEVENT
+UID:3c6e8ab9274c@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;TZID=America/Los_Angeles:20270104T191500
+DTEND;TZID=America/Los_Angeles:20270104T211500
+SUMMARY:Haight Laughsbury Comedy Show
+LOCATION:O'Reilly’s Pub\, 1840 Haight St\, SF\, SF
+DESCRIPTION:Welcome to Haight Laughsbury \, the weekly comedy show that ke
+ eps the spirit of Haight-Ashbury weird\, funny\, and very much alive. Exp
+ ect bold stand-up\, fresh storytelling\, and that unfiltered creative ene
+ rgy the neighborhood’s always been known for.\n\nTickets / RSVP: https:
+ //brokeassstuart.dothebay.com//events/weekly/mon/let-em-cook-a-fully-impr
+ ovised-standup-comedy-show-tickets\n\nComedy + Weird & unusual · free ·
+  1.4 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="O'Reilly
+ ’s Pub":geo:37.76951,-122.45262
+END:VEVENT
+BEGIN:VEVENT
+UID:8568b4a68720@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;TZID=America/Los_Angeles:20270105T200000
+DTEND;TZID=America/Los_Angeles:20270105T220000
+SUMMARY:Comedy Confessional
+LOCATION:O’Reilly’s Pub\, 1840 Haight St\, SF\, SF
+DESCRIPTION:Come spill your funniest secrets and embarrassing moments at C
+ omedy Confessional\, where laughter will heal your sins!\n\nTickets / RSV
+ P: https://brokeassstuart.dothebay.com/events/weekly/tue/comedy-confessio
+ nal-tickets\n\nComedy · free · 1.4 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="O’Reill
+ y’s Pub":geo:37.76951,-122.45262
+END:VEVENT
+BEGIN:VEVENT
+UID:26f2807ecfd0@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;TZID=America/Los_Angeles:20270107T183000
+DTEND;TZID=America/Los_Angeles:20270107T203000
+SUMMARY:Sleepaway Camp: The Midnight Mass Experience
+LOCATION:The Castro Theatre\, 429 Castro St\, SF\, SF
+DESCRIPTION:Join cult filmmaker and drag icon Peaches Christ\, Sleepaway C
+ amp star Felissa Rose\, and filmmaker and podcaster Michael Varrati for a
+ n unforgettable evening celebrating one of the most gloriously shocking h
+ orror films of all time! The event begins with a live pre-show featuring 
+ performances\, conversation\, behind-the-scenes stories\, audience partic
+ ipation\, and a 1980s Camp Costume Contest\, followed by a screening of S
+ leepaway Camp.\n\nTickets / RSVP: https://brokeassstuart.dothebay.com/eve
+ nts/2027/1/7/sleepaway-camp-the-midnight-mass-experience-tickets\n\nGay /
+  queer + Camp & Halloween · Thursday evening · $27.75-$80 · 2.0 mi fro
+ m home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="The Castr
+ o Theatre":geo:37.76199,-122.43475
+END:VEVENT
+BEGIN:VEVENT
+UID:5e6c9d57cb5e@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:You’re Invited: 50 Years of Bay Area Art\, Community\, and Reinv
+ ention\, (through Mar 7)
+LOCATION:Fort Mason Center\, 2 Marina Blvd\, SF\, SF
+DESCRIPTION:For the first time\, Fort Mason Center presents a look back at
+  the artists\, makers\, neighbors\, and curious visitors who turned an ab
+ andoned Army port into San Francisco’s creative cultural hub on the nor
+ thern waterfront.\n\nTickets / RSVP: https://brokeassstuart.dothebay.com/
+ events/2027/1/9/you-re-invited-50-years-of-bay-area-art-community-and-rei
+ nvention-a-fort-mason-center-50th-anniversary-exhibition-tickets\n\nArt +
+  Craft · free · 1.5 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Fort Maso
+ n Center":geo:37.80689,-122.43221
+END:VEVENT
+BEGIN:VEVENT
+UID:120645c4106d@about-town
+DTSTAMP:20261229T233930Z
+DTSTART;TZID=America/Los_Angeles:20270110T200000
+DTEND;TZID=America/Los_Angeles:20270110T220000
+SUMMARY:Clue: Movie Screening + Dance Party
+LOCATION:DNA Lounge\, 375 11th St\, SF\, SF
+DESCRIPTION:Join us for a screening of the 1985 screwball murder-mystery c
+ lassic\, Clue! Starring the late great Tim Curry\, with a stacked cast in
+ cluding Madeline Kahn\, Christopher Lloyd\, Michael McKean\, Martin Mull\
+ , Lesley Ann Warren and Eileen Brennan. (And who can forget Jane Wiedlin 
+ of The Go-Go's as The Singing Telegram Girl!) Which of the three endings 
+ will we show? I have no idea! Costume contest! Plumbs\, Peacocks\, Mustar
+ ds\, Butlers: you know what to do.\n\nTickets / RSVP: https://brokeassstu
+ art.dothebay.com/events/2027/1/10/clue-movie-screening-dance-party-ticket
+ s\n\nDance nights + Singing · $15-$35 · 2.2 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="DNA Loung
+ e":geo:37.77109,-122.41261
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:db30f6c10ddf@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270101T182500
+DTEND;TZID=America/Los_Angeles:20270101T202500
+SUMMARY:2026 Sundance Film Festival Short Film Tour
+LOCATION:Roxie Theater\, 3117 16th St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2027/1/1/2026-sundance-film
+ -festival-short-film-tour-tickets
+DESCRIPTION:Fairs & festivals + Theatre\nhttps://brokeassstuart.dothebay.c
+ om/events/2027/1/1/2026-sundance-film-festival-short-film-tour-tickets\n\
+ nThe 2026 Sundance Film Festival Short Film Tour\, presented by Ketel One
+  Vodka\, is a curated collection of six standout short films from this ye
+ ar’s Festival\, including three Festival Award–winning titles. This 9
+ 9-minute program offers a mix of stories that highlight bold perspectives
+  and next-gen storytellers.
+END:VEVENT
+END:VCALENDAR

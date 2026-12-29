@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4dc0a7b79536@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270101T120000
+DTEND;TZID=America/Los_Angeles:20270101T140000
+SUMMARY:SOULSTICE: San Francisco’s Immersive Holiday Festival in a Histo
+ ric Mansion
+LOCATION:Haas-Lilienthal House\, 2007 Franklin St\, SF\, SF
+URL:https://brokeassstuart.dothebay.com/events/2026/12/12/soulstice-san-fr
+ ancisco-s-immersive-holiday-festival-in-a-historic-mansion-tickets
+DESCRIPTION:Fairs & festivals + Theatre\nhttps://brokeassstuart.dothebay.c
+ om/events/2026/12/12/soulstice-san-francisco-s-immersive-holiday-festival
+ -in-a-historic-mansion-tickets\n\nPutting the SOUL Back into Solstice! Ce
+ lebrate the Holidays inside San Francisco’s most vibrant 1886 Victorian
+  landmark. SOULSTICE transforms three stories of this majestic Victorian 
+ into a glowing holiday sanctuary filled with live international variety a
+ cts\, illuminated light art\, hands-on crafting\, culinary delights\, fes
+ tive seasonal bar\, and endless surprises.
+END:VEVENT
+END:VCALENDAR

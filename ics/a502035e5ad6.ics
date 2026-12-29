@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a502035e5ad6@bay-events
+DTSTAMP:20261229T233929Z
+DTSTART;TZID=America/Los_Angeles:20270103T110000
+DTEND;TZID=America/Los_Angeles:20270103T130000
+SUMMARY:First Sundays
+LOCATION:Oakland Museum of California\, 1000 Oak St\, Oakland\, Oakland
+URL:https://brokeassstuart.dothebay.com/events/2027/1/3/first-sundays-tick
+ ets
+DESCRIPTION:Museum exhibits + Art · Oakland\nhttps://brokeassstuart.dothe
+ bay.com/events/2027/1/3/first-sundays-tickets\n\nEvery first Sunday of th
+ e month\, General Admission to OMCA’s Galleries of California Art\, His
+ tory\, and Natural Sciences is free and tickets to Special Exhibitions in
+  our Great Hall are offered at a discounted price of $6. In between explo
+ ring the galleries\, pick up some locally made goods from our shop\, or r
+ elax outside in our updated garden.
+END:VEVENT
+END:VCALENDAR
