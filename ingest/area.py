@@ -34,7 +34,7 @@ OUT_OF_AREA += TRIP_EXTRA
 OUT_RE = re.compile(r"\b(" + "|".join(re.escape(x) for x in OUT_OF_AREA) + r")\b", re.I)
 # Sources whose listings are SF unless they say otherwise
 SF_DEFAULT = {"funcheap", "secretsf", "citylights", "greenapple", "broadwaysf", "partiful", "dothebay",
-              "dice", "luma", "sfgirlchronicle", "eddieslist", "sfpl", "jccsf"}
+              "dice", "luma", "sfgirlchronicle", "eddieslist", "sfpl", "jccsf", "brokeassstuart"}
 
 
 SF_RICHMOND = re.compile(r"\b(inner |outer |the )?richmond( district)?\b(?=.*\b(district|sf|san francisco)\b)|\b(inner|outer) richmond\b|\brichmond district\b", re.I)
