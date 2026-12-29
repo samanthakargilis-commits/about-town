@@ -16,6 +16,8 @@ def runs(html: str) -> dict:
         found = find_dates(dates.replace(" - ", " to "), now().date())
         if found:
             first, last = found[0][0], (found[-1][1] or found[-1][0])
+            if first > last:    # "Oct 13 - Nov 1, 2026": the year belongs to both ends
+                first = first.replace(year=last.year if first.replace(year=last.year) <= last else last.year - 1)
             out[title.lower()] = (first, last)
     return out
 
