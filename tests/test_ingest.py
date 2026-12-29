@@ -358,6 +358,8 @@ class NewSources(unittest.TestCase):
         from ingest.adapters import broadwaysf
         html = r'x\"title\":\"Oh, Mary!\",\"dates\":\"Tue, Oct 13 - Sun, Nov 1, 2026\",\"infoBarText\"'
         self.assertEqual(broadwaysf.runs(html), {"oh, mary!": (dt.date(2026, 10, 13), dt.date(2026, 11, 1))})
+        html = r'x\"title\":\"Wicked\",\"dates\":\"Wed, Dec 3 - Sun, Jan 11, 2027\",\"infoBarText\"'
+        self.assertEqual(broadwaysf.runs(html), {"wicked": (dt.date(2026, 12, 3), dt.date(2027, 1, 11))})
 
     def test_partiful_offer(self):
         from ingest.adapters import partiful
