@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:499ce34d5fcb@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270101T220000
+SUMMARY:New Year's Day Karaoke Party
+LOCATION:Pandora Karaoke & Bar\, 50 Mason St\, San Francisco\, CA 94102\, 
+ San Francisco
+URL:https://ma.to/event/new-years-day-karaoke-party-01-jan-2027
+DESCRIPTION:Singing\nhttps://ma.to/event/new-years-day-karaoke-party-01-ja
+ n-2027\n\nPandora Karaoke & Bar hosts an upstairs karaoke party at 8pm on
+  Friday\, January 1\, 2027\, bringing people together to start the new ye
+ ar. The venue is open for Friday night\, and a few private karaoke room r
+ eservations remain available to book.
+END:VEVENT
+END:VCALENDAR

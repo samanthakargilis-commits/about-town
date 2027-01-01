@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:54907ba548fa@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Live Classical Performance with Ensemble Humanité
+LOCATION:San Francisco Main Public Library\, 100 Larkin St\, San Francisco
+ \, CA 94102\, San Francisco
+URL:https://sf.funcheap.com/live-classical-performance-ensemble-humanit/
+DESCRIPTION:Musical theatre + Reading\nhttps://sf.funcheap.com/live-classi
+ cal-performance-ensemble-humanit/\n\nEnjoy an hour of music from classica
+ l duo Ensemble Humanité\, a collaboration between Ayaka Isono\, a blind 
+ pianist\, and Maki Ishii\, a sighted violinist. Ayaka Isono will briefly 
+ discuss the use of Braille musical notation. This is connected to the Hoo
+ ray For Braille event taking place ...
+END:VEVENT
+END:VCALENDAR

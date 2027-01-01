@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:335d52c5f432@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T210000
+DTEND;TZID=America/Los_Angeles:20270102T000000
+SUMMARY:JUST DANCE! - LADY GAGA DANCE PARTY
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA 94103 San Fran
+ cisco\, San Francisco
+URL:https://www.eventbrite.com/e/just-dance-lady-gaga-dance-party-tickets-
+ 2006022857367
+DESCRIPTION:Dance nights + Art\nhttps://www.eventbrite.com/e/just-dance-la
+ dy-gaga-dance-party-tickets-2006022857367\n\nDJ Daniel Sant provides the 
+ music for a Lady Gaga dance party\, featuring Lady Gaga along with simila
+ r artists and collaborators such as Bruno Mars\, Beyonce\, Ariana\, Sabri
+ na Carpenter\, Selena Gomez\, Raye\, Madonna\, Due Lipa\, Katy Perry\, Ri
+ hanna\, Miley Cyrus\, Britney\, The Weeknd\, Billie Eilish\, Shakira and 
+ more. Doors open at 9 PM. The event is 21+\, and tickets are available.
+END:VEVENT
+END:VCALENDAR

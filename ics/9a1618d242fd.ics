@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9a1618d242fd@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Patrick Tam Live at Graton Resort & Casino.
+LOCATION:Graton Resort & Casino\, 288 Golf Course Dr W\, Rohnert Park\, CA
+ \, Rohnert Park
+URL:https://sf.funcheap.com/patrick-tam-live-graton-resort-casino/
+DESCRIPTION:Concerts · Rohnert Park\nhttps://sf.funcheap.com/patrick-tam-
+ live-graton-resort-casino/\n\nPatrick Tam Live in The Event at Graton Res
+ ort & Casino. Doors Open at 7:00PM. Reserved Seating Only. Exclusive Bars
+  Available Inside Concert Venue. Tickets On Sale Now! TICKETS STARTING AT
+  $78 PLUS APPLICABLE FEES Open to all ages.
+END:VEVENT
+END:VCALENDAR

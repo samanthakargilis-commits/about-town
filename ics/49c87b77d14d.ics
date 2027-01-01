@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:49c87b77d14d@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270206T140000
+DTEND;TZID=America/Los_Angeles:20270206T160000
+SUMMARY:what love gave me
+LOCATION:Manny's\, 3092 16th St San Francisco\, San Francisco
+URL:https://partiful.com/e/v5xsA0nzzgCPmD0Bpko5
+DESCRIPTION:Meditation + Spirituality\nhttps://partiful.com/e/v5xsA0nzzgCP
+ mD0Bpko5\n\na cozy\, low-key afternoon to slow down and notice the love i
+ n your life. all of it. love isn't only romantic. it's the friend who sho
+ ws up\, the family who shaped you\, the coworker who believed in you\, th
+ e furry friend waiting at the door. come hang out\, make something with y
+ our hands\, and give all that love a little attention. what's happening 
+ ✦ build yourself a little bouquet to take home ✦ craft
+END:VEVENT
+END:VCALENDAR

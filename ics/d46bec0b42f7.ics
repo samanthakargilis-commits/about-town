@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d46bec0b42f7@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270116T110000
+DTEND;TZID=America/Los_Angeles:20270116T130000
+SUMMARY:Singles Gay\, Bi\, Trans & Queer+ Dog Speed Dating (20s -40s)
+LOCATION:Headlands Brewing - Berkeley\, 1280 Gilman St\, Berkeley\, CA 947
+ 02\, USA\, Berkeley\, CA Berkeley\, Berkeley
+URL:https://www.meetup.com/together-date-and-friends/events/317929089/
+DESCRIPTION:Gay / queer · Berkeley\nhttps://www.meetup.com/together-date-
+ and-friends/events/317929089/\n\nBring your pup and your charm for a fun\
+ , paced meet-and-greet with other gay\, bi\, queer\, and trans+ people. *
+ *🌈🐶**Are any Gay\, Bi\, Trans & Queer+ people looking for someone t
+ hat loves dogs?!? 🐶**🌈** *🎁 I am going to be giving away prize g
+ iveaways for this event!🎁* I am hosting an Gay\, Bi\, Trans & Queer+ D
+ og Speed Dating (age (Age 20's and 40s) event over at Headlands Brewing i
+ n Berkeley!! 🐕 Whethe
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e8722e38c33c@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270107T000000
+DTEND;TZID=America/Los_Angeles:20270107T020000
+SUMMARY:THAT DAY\, ON THE BEACH
+LOCATION:The Roxie Theater\, San Francisco
+URL:https://ma.to/event/that-day-on-the-beach-07-jan-2027
+DESCRIPTION:Theatre\nhttps://ma.to/event/that-day-on-the-beach-07-jan-2027
+ \n\nEdward Yang's 1983 debut feature\, starring Sylvia Chang and Terry Hu
+ \, is presented in a new 2K restoration. Often cited as the opening shot 
+ of the Taiwanese New Wave\, the film follows two friends who reunite afte
+ r thirteen years\, revisit their pasts\, and share their deepest secrets.
+  The film is part of TAIWAN IN MOTION\, a series celebrating the filmmake
+ rs who helped shape modern Taiwanese cinema. 
+END:VEVENT
+END:VCALENDAR

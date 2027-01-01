@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f6a8653a469d@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T235900
+DTEND;TZID=America/Los_Angeles:20270103T040000
+SUMMARY:Fresh Start 2027 Official Afters
+LOCATION:888 Garage\, 888 Marin St\, San Francisco\, San Francisco
+URL:https://ma.to/event/fresh-start-afters-02-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/fresh-start-afters-02-ja
+ n-2027\n\nFresh Start's official afters run from midnight to 4 AM on Sund
+ ay\, January 3\, at 888 Garage. The lineup features Rios (12–1:15 AM)\,
+  Eli Brown (1:15–2:45 AM)\, and Ueberrest (2:45–4 AM). Tickets are av
+ ailable via The Midway SF\; fewer than 150 tickets remain. Admission is 2
+ 1+ with valid government-issued photo ID. No re-entry and the clear bag p
+ olicy apply.
+END:VEVENT
+END:VCALENDAR

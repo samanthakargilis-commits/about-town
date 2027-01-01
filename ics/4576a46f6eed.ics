@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4576a46f6eed@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270113T083000
+DTEND;TZID=America/Los_Angeles:20270113T100000
+SUMMARY:EF & Friends: JPM Breakfast + Basecamp
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/tvqp78oo
+DESCRIPTION:New in your area\nhttps://luma.com/tvqp78oo\n\nJPM Week in SF 
+ is upon us! This year\, Entrepreneurs First is opening its doors to make 
+ the week a little easier for our community. Join current/former EF founde
+ rs and friends of EF for breakfast. You'll see who's in town\, learn who'
+ s building what\, and connect with cool people building some transformati
+ ve things. Afterwards\, stay as long as you like. Once breakfast ends\, t
+ he space becomes a place 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3ee0626c8d8a@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270113T180000
+DTEND;TZID=America/Los_Angeles:20270113T194500
+SUMMARY:Get Stuff Done at Admin Night
+LOCATION:The Beer Hall\, 34 Mason St San Francisco\, San Francisco
+URL:https://partiful.com/e/v6CbUhVFOSZkvmQtyXoA
+DESCRIPTION:Reading\nhttps://partiful.com/e/v6CbUhVFOSZkvmQtyXoA\n\nDon't 
+ let that list of to-dos keep piling up\; get stuff done in the company of
+  others at admin night. Invite a friend or meet someone new and we'll mot
+ ivate each other to accomplish those small or big chores we've been putti
+ ng off. Bring a phone or laptop and organize your inbox\, pay bills\, cle
+ an your calendar\, plan that trip or delete those unattractive selfies. G
+ et a new library card or renew yo
+END:VEVENT
+END:VCALENDAR

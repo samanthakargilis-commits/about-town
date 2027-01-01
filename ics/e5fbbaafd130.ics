@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e5fbbaafd130@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T040000
+DTEND;TZID=America/Los_Angeles:20270101T060000
+SUMMARY:SF’s “Breakfast Of Champions” Block Party & Afterparty 2027
+LOCATION:The Great Northern\, 119 Utah St.\, San Francisco\, CA\, San Fran
+ cisco
+URL:https://sf.funcheap.com/day-breakfast-champions-block-party-sf/
+DESCRIPTION:Fairs & festivals + Dance nights · A yearly tradition\nhttps:
+ //sf.funcheap.com/day-breakfast-champions-block-party-sf/\n\nNot quite re
+ ady to call it a night? Or maybe you’re already thinking about your fir
+ st party of 2027. Either way\, Breakfast of Champions is back to kick off
+  the new year with an all-day dance party that starts at a very ambitious
+  4 AM. On ...
+END:VEVENT
+END:VCALENDAR

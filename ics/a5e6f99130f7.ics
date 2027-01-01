@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a5e6f99130f7@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270116T210000
+DTEND;TZID=America/Los_Angeles:20270117T020000
+SUMMARY:SET with Spencer Brown Open to Close Global Underground nubreed to
+ ur SF
+LOCATION:Public Works SF\, 161 Erie St\, san francisco\, CA 94103 san fran
+ cisco\, san francisco
+URL:https://www.eventbrite.com/e/set-with-spencer-brown-open-to-close-glob
+ al-underground-nubreed-tour-sf-tickets-2004978057342
+DESCRIPTION:Weird & unusual\nhttps://www.eventbrite.com/e/set-with-spencer
+ -brown-open-to-close-global-underground-nubreed-tour-sf-tickets-200497805
+ 7342\n\nSpencer Brown plays Public Works open to close. No openers\, no h
+ andoffs. Just him\, first track to last. Saturday January 16 for GU Nubre
+ ed.
+END:VEVENT
+END:VCALENDAR

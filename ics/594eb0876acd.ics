@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:594eb0876acd@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Free Hands-On CPR + AED Class for All Ages (South SF)
+LOCATION:EMS University Training Center\, 395 Oyster Point Blvd\, Suite 12
+ 6\, South San Francisco\, CA 94080\, South San Francisco
+URL:https://sf.funcheap.com/free-handson-cpr-aed-class-ages-south-sf/
+DESCRIPTION:South San Francisco\nhttps://sf.funcheap.com/free-handson-cpr-
+ aed-class-ages-south-sf/\n\nFREE Hands-On Community CPR & AED Class — S
+ an Francisco / South SF\, CA When: Wednesday\, February 3\, 2027 · 6:00 
+ PM – 8:00 PM (1st Wednesday Monthly) Where: EMS University Training Cen
+ ter\, 395 Oyster Point Blvd\, Suite 126\, South San Francisco\, CA 94080 
+ Cost: $0.00 FREE Hands-On Adult\, ...
+END:VEVENT
+END:VCALENDAR

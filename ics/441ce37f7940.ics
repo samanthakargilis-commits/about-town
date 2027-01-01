@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:441ce37f7940@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T110000
+DTEND;TZID=America/Los_Angeles:20270101T150000
+SUMMARY:Free New Year’s Day 2027 Huge Sand Art-Making at Ocean Beach
+LOCATION:Ocean Beach (Below Cliff House)\, 1090 Point Lobos Ave\, San Fran
+ cisco\, CA 94121\, San Francisco
+URL:https://sf.funcheap.com/years-day-artmaking-ocean-beach/
+DESCRIPTION:Art · A yearly tradition\nhttps://sf.funcheap.com/years-day-a
+ rtmaking-ocean-beach/\n\nKick off 2027 with a little creativity\, fresh a
+ ir and monumental beach art! Join local artist Andrés Amador on New Year
+ ’s Day for a free\, collaborative gathering where you’ll help transfo
+ rm the sand into an enormous\, temporary work of art. Working together\, 
+ participants will create ...
+END:VEVENT
+END:VCALENDAR

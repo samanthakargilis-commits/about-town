@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:79c7e778aba6@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T210000
+DTEND;TZID=America/Los_Angeles:20270101T230000
+SUMMARY:NYD Sun-Down Get-Down 2027
+LOCATION:F8\, 1192 Folsom St.\, San Francisco\, CA\, San Francisco
+URL:https://ma.to/event/nyd-sun-down-get-down-2027-01-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/nyd-sun-down-get-down-20
+ 27-01-jan-2027\n\nNYD Sun-Down Get-Down 2027 is a two-room house-music ev
+ ent at F8 on Friday\, January 1. Room 1 features Wet Velvet and Mike Kerr
+ igan\, with support from Yango and Santino. Room 2 presents Mostash\, Col
+ ibri and Angel de Jesus. The event runs from 9 PM until late. Tickets are
+  available via Eventbrite and RA.
+END:VEVENT
+END:VCALENDAR

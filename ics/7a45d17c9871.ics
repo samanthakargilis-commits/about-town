@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7a45d17c9871@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T173000
+DTEND;TZID=America/Los_Angeles:20270101T193000
+SUMMARY:Garden of D’Lights: Disco Night
+LOCATION:The Ruth Bancroft Garden\, 1552 Bancroft Rd\, Walnut Creek\, Waln
+ ut Creek
+URL:https://ma.to/event/garden-of-dlights-disco-night-01-jan-2027
+DESCRIPTION:Dance nights + Museum exhibits · Walnut Creek\nhttps://ma.to/
+ event/garden-of-dlights-disco-night-01-jan-2027\n\nGarden of D’Lights i
+ s a self-guided after-dark walk through three acres of giant cacti and su
+ cculents illuminated with thousands of lights and lasers. The theme is De
+ sert Nights\, with glowing plant silhouettes and light-up art by local ar
+ tists. Disco Night takes place on January 1. The walk takes about an hour
+ . Timed entry starts at 5:30 PM\, and the show runs on select nights thro
+ ugh January 10. F
+END:VEVENT
+END:VCALENDAR

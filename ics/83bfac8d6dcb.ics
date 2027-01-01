@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:83bfac8d6dcb@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T000000
+DTEND;TZID=America/Los_Angeles:20270101T020000
+SUMMARY:DIY Cookie Cutters
+LOCATION:The Tech Interactive\, 201 S Market St\, San Jose\, California 95
+ 113\, San Jose
+URL:https://ma.to/event/diy-cookie-cutters-01-jan-2027
+DESCRIPTION:Craft · San Jose\nhttps://ma.to/event/diy-cookie-cutters-01-j
+ an-2027\n\nDIY Cookie Cutters is a hands-on making activity in the Tech S
+ tudio at The Tech Interactive. Participants design and make custom cookie
+ -cutter shapes for holiday baking\, whether classic\, quirky\, or one-of-
+ a-kind. The activity runs weekends (Sat/Sun) Dec. 12–20 and daily Dec. 
+ 22–Jan. 3. Children under 8 must partner with an adult.
+END:VEVENT
+END:VCALENDAR

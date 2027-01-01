@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:543681575d38@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270207T140000
+DTEND;TZID=America/Los_Angeles:20270207T153000
+SUMMARY:Shrek The Musical for Young Audiences
+LOCATION:The Presidio\, San Francisco
+URL:https://presidio.gov/explore/events/shrek-the-musical-for-young-audien
+ ces/2027-02-07/
+DESCRIPTION:Musical theatre + Theatre\nhttps://presidio.gov/explore/events
+ /shrek-the-musical-for-young-audiences/2027-02-07/\n\nPresented by the Ch
+ ildren’s Theatre Association of San Francisco\, this delightful musical
+  adventure brings everyone’s favorite ogre and a colorful cast of fairy
+ -tale characters to the stage. Based on the beloved DreamWorks animated f
+ ilm and Broadway musical\, Shrek The Musical for Young Audiences celebrat
+ es friendship\, individuality and acceptance in a fun-filled production f
+ or the whole family.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1596477bee63@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270102T140000
+DTEND;TZID=America/Los_Angeles:20270102T160000
+SUMMARY:Dear San Francisco
+LOCATION:
+URL:https://dearsf.clubfugazisf.com/
+DESCRIPTION:New in your area\nhttps://dearsf.clubfugazisf.com/\n\nDear San
+  Francisco at Club Fugazi Dear San Francisco is a beautiful tribute to th
+ e city\, exploring the history and culture of SF with a captivating perfo
+ rmance that includes aerialists\, acrobatics\, and more. Plus\, you can g
+ et food and drinks during the 90-minute show in one of SF’s most histor
+ ic venues. Dear San Francisco | A Love Letter to San Francisco - 4.9529 
+ · 85 reviews January 2\, 2027 2:00 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7dd406af521a@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T120000
+DTEND;TZID=America/Los_Angeles:20270101T180000
+SUMMARY:SOULSTICE at Haas-Lilienthal
+LOCATION:Haas-Lilienthal House\, 2007 Franklin Street\, San Francisco\, Sa
+ n Francisco
+URL:https://ma.to/event/soulstice-at-haas-lilienthal-01-jan-2027
+DESCRIPTION:Theatre + Museum exhibits\nhttps://ma.to/event/soulstice-at-ha
+ as-lilienthal-01-jan-2027\n\nSOULSTICE fills the historic Haas-Lilienthal
+  House with an immersive holiday experience across its rooms\, combining 
+ live music\, performers\, immersive art\, dancing\, variety acts\, storyt
+ elling\, festive treats\, and an indoor Aurora Borealis. Community Access
+  tickets are $25\, subsidized by The Gregangelo Museum\; regular admissio
+ n is $85–$150. Availability is limited. Advance tickets only.
+END:VEVENT
+END:VCALENDAR

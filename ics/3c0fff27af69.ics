@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3c0fff27af69@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270102T000000
+DTEND;TZID=America/Los_Angeles:20270102T020000
+SUMMARY:Latte Art Class at Jiaren Café
+LOCATION:Jiaren Café\, Santa Clara\, Santa Clara
+URL:https://ma.to/event/latte-art-class-at-jiaren-cafe-02-jan-2027
+DESCRIPTION:Art · Santa Clara\nhttps://ma.to/event/latte-art-class-at-jia
+ ren-cafe-02-jan-2027\n\nA weekly in-person latte art class at Jiaren Caf
+ é in Santa Clara\, presented with Parttime Artists. Participants practic
+ e milk pouring and latte art technique with instruction. Booking is avail
+ able.
+END:VEVENT
+END:VCALENDAR

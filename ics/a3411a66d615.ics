@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a3411a66d615@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270116T160000
+DTEND;TZID=America/Los_Angeles:20270116T180000
+SUMMARY:Golden Hour Photoshoot at the Palace of Fine Arts
+LOCATION:3601 Lyon St Palace of Fine Arts\, 3601 Lyon St\, San Francisco\,
+  CA San Francisco\, San Francisco
+URL:https://www.meetup.com/bay-area-millennials-and-gen-z-meetup-group/eve
+ nts/317798179/
+DESCRIPTION:Fairs & festivals\nhttps://www.meetup.com/bay-area-millennials
+ -and-gen-z-meetup-group/events/317798179/\n\nA golden hour photoshoot at 
+ one of San Francisco's most beautiful spots. The Palace of Fine Arts rotu
+ nda was built for a single fair in 1915 and somehow became a permanent la
+ ndmark\, and at golden hour the light through the columns and across the 
+ lagoon is unreal. We will meet under the rotunda at 4:00 PM\, shoot throu
+ gh golden hour into blue hour\, and wrap around 6:00 PM. All levels welco
+ me\, phone 
+END:VEVENT
+END:VCALENDAR

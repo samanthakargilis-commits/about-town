@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d5a6a70837b5@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270103T070000
+DTEND;TZID=America/Los_Angeles:20270103T140000
+SUMMARY:Asian Art Museum Free First Sunday
+LOCATION:Asian Art Museum\, 200 Larkin St San Francisco\, San Francisco
+URL:https://partiful.com/e/qdmzjZ0HDEY5KK0QGLeY
+DESCRIPTION:Museum exhibits + Art · Featured on Funcheap\nhttps://partifu
+ l.com/e/qdmzjZ0HDEY5KK0QGLeY\n\nFREE First Sundays One of the largest mus
+ eums in the Western world devoted exclusively to Asian art with a collect
+ ion of over 18\,000 artworks spanning 6\,000 years of history. Free admis
+ sion to the permanent galleries every first Sunday (except for holidays) 
+ from 10am to 5pm. Special collection surcharges may apply\, but are typic
+ ally discounted to $10. – 200 Larkin Street\, San Francisco – BART: C
+ iv
+END:VEVENT
+END:VCALENDAR

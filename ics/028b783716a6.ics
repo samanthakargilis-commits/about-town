@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:028b783716a6@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270110T180000
+DTEND;TZID=America/Los_Angeles:20270110T200000
+SUMMARY:After Hours Part III
+LOCATION:Madrone Art Bar\, 500 Divisadero St San Francisco\, San Francisco
+URL:https://partiful.com/e/HSbn2NSGqu3T8PC7dlcN
+DESCRIPTION:Art\nhttps://partiful.com/e/HSbn2NSGqu3T8PC7dlcN\n\nWe know yo
+ u’ve missed us\, but don’t worry... we’re back! Come join us at Mad
+ rone’s on January 10th as we ring in the new year 🥳 with music from 
+ local artists - is there a better way to start the new year?! If you’re
+  a performer\, sign-ups are available now\; don’t worry though — if s
+ lots are filled before you can sign up\, we’ll have 7 day-of slots for 
+ our walk-in performers! As always\, these tickets
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:780f9a40f54d@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Free Art Workshop: Shadow Puppets
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
+ , CA\, San Francisco
+URL:https://sf.funcheap.com/free-art-workshop-shadow-puppets/
+DESCRIPTION:Art + Museum exhibits\nhttps://sf.funcheap.com/free-art-worksh
+ op-shadow-puppets/\n\nCreate art inspired by our programming at this drop
+ -in art workshop! All ages welcome\, all materials provided. Focusing on 
+ community\, family\, friendship\, and reunion\, participants will explore
+  personal storytelling through shadow puppets by creating silhouette sten
+ cils.
+END:VEVENT
+END:VCALENDAR

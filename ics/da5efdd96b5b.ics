@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:da5efdd96b5b@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270116T123000
+DTEND;TZID=America/Los_Angeles:20270116T153000
+SUMMARY:Community Movie: Artificial
+LOCATION:AMC Metreon 16\, 135 4th St San Francisco\, San Francisco
+URL:https://partiful.com/e/R29y7Eie9GnKWCdsy6Vq
+DESCRIPTION:Theatre\nhttps://partiful.com/e/R29y7Eie9GnKWCdsy6Vq\n\nHello 
+ friends 👋 We live where it all happens! Let’s watch Artificial at AM
+ C Metreon 16 then grab a late lunch and compare notes on what Hollywood g
+ ot right about our city! Andrew Garfield and Yura Borisov play OpenAI co-
+ founders Sam Altman and Ilya Sutskever. Director Luca Guadagnino follows 
+ their partnership from OpenAI’s early days to the 2023 board vote to fi
+ re Altman. See if you can spot Dolor
+END:VEVENT
+END:VCALENDAR

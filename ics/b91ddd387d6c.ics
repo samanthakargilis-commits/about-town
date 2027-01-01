@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b91ddd387d6c@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Hands-On Yoruba Drumming: Oya’s Song (Berkeley)
+LOCATION:Gamelan Sekar Jaya\, Gamelan Sekar Jaya 3023 Shattuck Avenue Berk
+ eley\, CA 94705
+URL:https://sf.funcheap.com/handson-yoruba-drumming-oyas-song-berkeley/
+DESCRIPTION:Theatre\nhttps://sf.funcheap.com/handson-yoruba-drumming-oyas-
+ song-berkeley/\n\nTravel the world through the beat of the drums! Join DR
+ UMMM® founder Jeni Swerdlow\, MA-ATR\, for four Sundays of hands-on drum
+ ming. Each week we’ll explore a different rhythm and its cultural roots
+ \, build hand drumming skills\, and play interlocking drum and percussion
+  parts as an ...
+END:VEVENT
+END:VCALENDAR

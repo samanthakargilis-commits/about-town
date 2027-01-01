@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:514a0f1de213@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270103T140000
+DTEND;TZID=America/Los_Angeles:20270103T160000
+SUMMARY:Sampler Improv Class For Beginners
+LOCATION:2550 Telegraph Avenue\, 2550 Telegraph Ave\, Oakland\, CA 94612\,
+  USA\, Oakland\, CA Oakland\, Oakland
+URL:https://www.meetup.com/east-bay-improv-theater-classes/events/31799976
+ 2/
+DESCRIPTION:Comedy + Theatre · Oakland\nhttps://www.meetup.com/east-bay-i
+ mprov-theater-classes/events/317999762/\n\n## **Try Improv. Be Supported.
+  Have Fun. Shy People Welcome. It's Inviting For All!** [REGISTER HERE](h
+ ttps://www.alloutcomedytheater.com/sampler-improv-class-for-beginners) Ar
+ e you interested in improv but want a chance to dip your toe in the water
+  before jumping all the way in? Take a drop in class. This is a great opp
+ ortunity to preview an All Out Comedy class before the next session begin
+ s. Th
+END:VEVENT
+END:VCALENDAR

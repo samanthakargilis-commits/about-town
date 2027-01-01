@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4c6083808abe@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270102T170000
+DTEND;TZID=America/Los_Angeles:20270102T190000
+SUMMARY:Lightscape
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, Golden Gate Park\
+ , San Francisco\, San Francisco
+URL:https://ma.to/event/lightscape-at-sf-botanical-garden-02-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/lightscape-at-sf-botanic
+ al-garden-02-jan-2027\n\nLightscape turns the 55-acre San Francisco Botan
+ ical Garden into a one-mile night trail illuminated by one million lights
+ . The self-paced route features 15 light sculptures\, including Winter Ca
+ thedral\, Floraison\, Voyage\, and Herbum Ora. Seasonal food and drinks l
+ ike hot chocolate and snacks are sold along the trail. Timed entry is ava
+ ilable every 15 minutes from 5 to 8:15 PM. The event runs throug
+END:VEVENT
+END:VCALENDAR

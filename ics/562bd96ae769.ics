@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:562bd96ae769@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270102T190000
+DTEND;TZID=America/Los_Angeles:20270102T210000
+SUMMARY:Pacific Mambo Orchestra Plays Sting at Yoshi’s
+LOCATION:Yoshi’s Oakland\, 510 Embarcadero West\, Oakland\, CA 94607\, O
+ akland
+URL:https://sf.funcheap.com/pacific-mambo-orchestra-plays-sting-yoshis/
+DESCRIPTION:Concerts · Oakland\nhttps://sf.funcheap.com/pacific-mambo-orc
+ hestra-plays-sting-yoshis/\n\nGRAMMY®-winning Pacific Mambo Orchestra br
+ ings PMO Plays Sting to Yoshi’s Oakland on January 2–3\, 2027\, plus 
+ the music of Earth\, Wind & Fire\, Stevie Wonder\, Chaka Khan and more\, 
+ reimagined with PMO’s Latin big-band sound. A night out for Latin music
+  and jazz lovers\, friends\, ...
+END:VEVENT
+END:VCALENDAR

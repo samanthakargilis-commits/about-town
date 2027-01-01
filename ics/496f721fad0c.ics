@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:496f721fad0c@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270102T020000
+SUMMARY:Official Afterparty at Butter
+LOCATION:Butter\, 11th Street between Folsom & Harrison\, San Francisco\, 
+ San Francisco
+URL:https://ma.to/event/sunrise-street-fest-afterparty-01-jan-2027
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/sunrise-street-fest-aft
+ erparty-01-jan-2027\n\nDonald Glaude and Jeff Straw perform back-to-back 
+ at Butter for the official Sunrise Street Fest afterparty\, running 8pm-2
+ am. Admission is free for attendees already at the street festival\; othe
+ rwise entry is $20 at the door.
+END:VEVENT
+END:VCALENDAR

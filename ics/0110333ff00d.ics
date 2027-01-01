@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0110333ff00d@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270106T210000
+DTEND;TZID=America/Los_Angeles:20270106T230000
+SUMMARY:PLAYLAND: Play\, Mingle & Dance
+LOCATION:Cat Club\, 1190 Folsom St\, SF\, San Francisco
+URL:https://ma.to/event/playland-play-mingle-dance-06-jan-2027
+DESCRIPTION:Theatre\nhttps://ma.to/event/playland-play-mingle-dance-06-jan
+ -2027\n\nPLAYLAND is a night of play\, mingling and dancing with DJs Melt
+ ing Girl and Joe Radio. The music runs from classic to current goth\, ind
+ ustrial\, darkwave and dark electro to guilty pleasures. The night also i
+ ncludes an open go-go stage night. Admission is $10–$20\, and attendees
+  must be 21 or older.
+END:VEVENT
+END:VCALENDAR

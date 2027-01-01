@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1c9a0cab9ede@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270228T191500
+DTEND;TZID=America/Los_Angeles:20270228T211500
+SUMMARY:The Jazz Room
+LOCATION:
+URL:https://feverup.com/m/310190/reviews/
+DESCRIPTION:Musical theatre + Theatre\nhttps://feverup.com/m/310190/review
+ s/\n\nThe Jazz Room The Palace Theatre in San Francisco hosts a live musi
+ cal journey through the history of jazz\, combining iconic classics with 
+ inventive improvisation performed by talented musicians and vocalists. Th
+ e Jazz Room: A Journey to the Heart of New Orleans - 4.6923 · 273 review
+ s February 28\, 2027 7:15 PM The Palace Theater From $57.24 Buy tickets
+END:VEVENT
+END:VCALENDAR

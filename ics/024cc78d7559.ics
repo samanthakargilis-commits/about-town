@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:024cc78d7559@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270102T120000
+DTEND;TZID=America/Los_Angeles:20270102T160000
+SUMMARY:Solar Van Saturdays Anniversary
+LOCATION:Point Emery\, Frontage Road\, Emeryville\, Emeryville
+URL:https://ma.to/event/solar-van-saturdays-6th-anniversary-02-jan-2027
+DESCRIPTION:Concerts · Emeryville\nhttps://ma.to/event/solar-van-saturday
+ s-6th-anniversary-02-jan-2027\n\nBang the Bay presents the 6th Anniversar
+ y of Solar Van Saturdays\, an outdoor live music show from a solar-powere
+ d van on the Bay at Point Emery. Live music runs from noon to 4:00 p.m.\,
+  featuring Dirty Brown Napkins\, Sacripolitical\, Killer Fish\, Elegant T
+ rash\, Caravan Dust\, Jeff Desira\, and Johnny Mitro. Alert The Globe pro
+ vides a worldwide live broadcast. Free food is available at noon. Admissi
+ on 
+END:VEVENT
+END:VCALENDAR

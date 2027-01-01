@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2a6463ae6970@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T160000
+DTEND;TZID=America/Los_Angeles:20270101T200000
+SUMMARY:S.O.S. Singles New Year's Day Party
+LOCATION:Hella Bee’s\, 2340 Harrison St.\, Oakland\, Oakland
+URL:https://ma.to/event/sos-singles-new-years-day-party-01-jan-2027
+DESCRIPTION:Theatre + Weird & unusual · Oakland\nhttps://ma.to/event/sos-
+ singles-new-years-day-party-01-jan-2027\n\nS.O.S. is the first Singles On
+ ly Socials gathering of 2027: a singles-only New Year's Day party for adu
+ lts seeking romance or friendship. The event features live DJs and dancin
+ g\, signature cocktails and light bites\, Play Date game activities\, int
+ eractive icebreakers\, and immersive activities. Curated for the 30+ and 
+ 40+ crowd\, the gathering has no speed dating and focuses on organic conn
+ ections\; a
+END:VEVENT
+END:VCALENDAR

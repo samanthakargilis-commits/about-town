@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:281ffec5e30a@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T100000
+DTEND;TZID=America/Los_Angeles:20270101T200000
+SUMMARY:Free New Year’s Day 2027 Trivia Race in Downtown SF Park
+LOCATION:Sue Bierman Park\, Drumm St. and Washington St.\, San Francisco\,
+  CA\, San Francisco
+URL:https://sf.funcheap.com/free-new-years-day-2027-trivia-race-in-downtow
+ n-sf-park-dec-31-jan-3/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/free-new-years-day-2
+ 027-trivia-race-in-downtown-sf-park-dec-31-jan-3/\n\nJoin The Midnight Co
+ untdown: This Past Year in Trivia\, a GPS-powered GeoRace outdoor challen
+ ge at Sue Bierman Park in San Francisco\, California. The race opens Thur
+ sday\, December 31 at 10:00 AM local time. Reach the checkpoints and answ
+ er the same featured questions as racers in ...
+END:VEVENT
+END:VCALENDAR

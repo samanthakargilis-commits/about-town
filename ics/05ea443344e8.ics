@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:05ea443344e8@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270113T190000
+DTEND;TZID=America/Los_Angeles:20270113T210000
+SUMMARY:Analog Evening: Cozy Cubs in Cozy Pubs
+LOCATION:Yancy's Saloon\, 734 Irving St San Francisco\, San Francisco
+URL:https://partiful.com/e/tNQGVMQXMXLzA6rI9tgz
+DESCRIPTION:New in your area\nhttps://partiful.com/e/tNQGVMQXMXLzA6rI9tgz\
+ n\nJoin us for an evening of word games and chill. Bring a friend\, make 
+ a friend. One plus one\, you're in the club. Hosted by Sunset neighbor Sa
+ ge Kitamorn\, creator of Cozy Cubs Puzzle Club — a monthly series of ca
+ sual games for consenting adults. We meet once a month. Sage brings copie
+ s of the new issue. You bring your friends. We have Analog Fun. This is a
+  free event. Yancy's is 21+ (sorry kids). R
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d59006d14eda@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270109T121500
+DTEND;TZID=America/Los_Angeles:20270109T141500
+SUMMARY:"Demian" by Hermann Hesse
+LOCATION:Café La Bohème\, 3318 24th St\, San Francisco\, CA 94110\, USA\
+ , San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/classic-literature-and-cafes/events/316954876/
+DESCRIPTION:Reading + Theatre\nhttps://www.meetup.com/classic-literature-a
+ nd-cafes/events/316954876/\n\n"The main character of this classic novel\,
+  Emil Sinclair\, is a young boy raised in a bourgeois home\, amidst what 
+ is described as a Scheinwelt\, a play on words that means "world of light
+ " as well as "world of illusion". Emil's entire existence can be summariz
+ ed as a struggle between two worlds: the show world of illusion (related 
+ to the Hindu concept of maya) and the real world\, the world of spirit
+END:VEVENT
+END:VCALENDAR

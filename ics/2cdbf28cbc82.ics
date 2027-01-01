@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2cdbf28cbc82@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T210000
+DTEND;TZID=America/Los_Angeles:20270101T230000
+SUMMARY:The GoodStuff: New Year's Day
+LOCATION:Boom Boom Room\, 1601 Fillmore St\, San Francisco\, San Francisco
+URL:https://ma.to/event/the-goodstuff-new-years-funk-01-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/the-goodstuff-new-years-
+ funk-01-jan-2027\n\nThe GoodStuff bring a high-energy fusion of funk\, ro
+ ck and soul-jazz jams to the Boom Boom Room on New Year’s Day 2027. The
+  band's live show features Andrew Balmat on vocals and guitar\, Bdubs on 
+ guitar and backing vocals\, Shelton Chess on bass\, Nasser Addi on drums\
+ , and Dr. C Stefan Cohen on sax. Doors open at 8 PM and the show starts a
+ t 9 PM. Tickets are on sale.
+END:VEVENT
+END:VCALENDAR

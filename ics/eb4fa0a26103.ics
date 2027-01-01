@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eb4fa0a26103@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270228T120000
+DTEND;TZID=America/Los_Angeles:20270228T180000
+SUMMARY:Game Market West: Spring 2027
+LOCATION:Guildhouse\, Guildhouse\, 420 First St\, San Jose\, CA 95113\, US
+ A\, San Jose
+URL:https://luma.com/i7inubxd
+DESCRIPTION:Theatre · San Jose\nhttps://luma.com/i7inubxd\n\nGame Market 
+ West is a tabletop game market where independent designers show off and s
+ ell their newest tabletop games. Featuring 35+ designers and specialty ve
+ ndors\, this is one of the biggest indie game markets in the country! We 
+ were also on ABC7 News. Free and open to the public to attend\, accepting
+  designers/vendors until Feb 1. Special guest of honor is Cole Wehrle: de
+ signer of games such as R
+END:VEVENT
+END:VCALENDAR

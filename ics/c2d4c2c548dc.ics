@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c2d4c2c548dc@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270112T173000
+DTEND;TZID=America/Los_Angeles:20270112T190000
+SUMMARY:Silent Book Club + Reading Resolutions
+LOCATION:Sol Botanica\, 1355 Market St San Francisco\, San Francisco
+URL:https://partiful.com/e/8ZOfeA0lSJO07OujR43r
+DESCRIPTION:Reading + Comedy\nhttps://partiful.com/e/8ZOfeA0lSJO07OujR43r\
+ n\nRead and discuss books at Sol Botanica. Bring your current read\, grab
+  some food and a drink and connect with fellow book lovers. 📚 New Year
+ \, New Reads! Start the year with a reading resolution. Share a reading g
+ oal for 2027\, whether it's reading more\, exploring a new genre\, tackli
+ ng your TBR pile or discovering new authors. Get inspired by fellow reade
+ rs and start the year with a fresh stack of bo
+END:VEVENT
+END:VCALENDAR

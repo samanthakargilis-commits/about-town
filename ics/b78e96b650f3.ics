@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b78e96b650f3@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270124T140000
+DTEND;TZID=America/Los_Angeles:20270124T180000
+SUMMARY:A Toast to the Coast | California Wine Tasting
+LOCATION:Bacchus Wine Bar\, 1954 Hyde St San Francisco\, San Francisco
+URL:https://partiful.com/e/ziVWkVCV0RHn2otIVUxJ
+DESCRIPTION:New in your area\nhttps://partiful.com/e/ziVWkVCV0RHn2otIVUxJ\
+ n\nJoin Wine Club SF and Bacchus Wine Bar for A Toast to the Coast\, a 90
+ -minute\, self-guided tasting of five California wines\, featuring specia
+ l appearances by two of the winemakers behind the bottles! Two tasting se
+ ssions to choose from: 2:00–3:30 PM 4:30–6:00 PM Limited to 25 guests
+  per session. We're welcoming the new year by exploring California's coas
+ tal wine regions\, discovering new producers\, 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ffad89e0d72c@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270103T180000
+DTEND;TZID=America/Los_Angeles:20270103T200000
+SUMMARY:Sunday Trivia at Scopo Divino
+LOCATION:Scopo Divino\, 2800 California St #101\, San Francisco
+URL:https://ma.to/event/sunday-trivia-at-scopo-divino-03-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/sunday-trivia-at-scopo-d
+ ivino-03-jan-2027\n\nScopo Divino hosts a weekly team trivia night every 
+ Sunday from 6 to 8 pm. Prizes are awarded to the top teams and for the be
+ st team name. An RSVP link is offered. The venue is at 2800 California St
+  #101 near Divisadero.
+END:VEVENT
+END:VCALENDAR

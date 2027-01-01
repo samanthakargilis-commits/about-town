@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fe6002a0f90c@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270117T120000
+DTEND;TZID=America/Los_Angeles:20270117T140000
+SUMMARY:Special Event for The End of Everything @ Southern Pacific Brewing
+LOCATION:Southern Pacific Brewing\, 620 Treat Ave.\, San Francisco\, CA Sa
+ n Francisco\, San Francisco
+URL:https://www.meetup.com/san-francisco-fantasy-book-club/events/31760055
+ 8/
+DESCRIPTION:Reading + Discourse\nhttps://www.meetup.com/san-francisco-fant
+ asy-book-club/events/317600558/\n\nJoin us for a special January meetup a
+ s we discuss The End of Everything by M. John Harrison\, the 2026 Booker 
+ Prize winner and the first science-fiction novel to win! We’ll meet ove
+ r Sunday brunch at Southern Pacific Brewing to share our thoughts and deb
+ ate the book. Hope to see you there!
+END:VEVENT
+END:VCALENDAR

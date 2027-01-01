@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ae480542fb30@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270117T180000
+DTEND;TZID=America/Los_Angeles:20270117T200000
+SUMMARY:Media Meltdown Movie Madhouse presents: Hobitit
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+URL:https://ticketing.uswest.veezi.com/purchase/20889?siteToken=d2atbcege5
+ knqsavntt91g1250
+DESCRIPTION:New in your area\nhttps://ticketing.uswest.veezi.com/purchase/
+ 20889?siteToken=d2atbcege5knqsavntt91g1250\n\nHOBITIT (1993) Tired of “
+ The Lord of the Rings" being in the hands of corporate overlords and A.I.
+  slop machines? Step into a decidedly hand-made vision of Middle Earth wi
+ th the 1993 Finnish miniseries “Hobitit” (or “The Hobbits”). Adap
+ ted from a stage production\, the miniseries spans nine episodes across 3
+ .5 hours telling the story of J.R.R. Tolkien's epic tale from the perspec
+ tive of the Hobbits
+END:VEVENT
+END:VCALENDAR

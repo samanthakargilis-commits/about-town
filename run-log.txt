@@ -1,0 +1,129 @@
+  funcheap guides: 20 read, 183 events, featuring []
+SF Funcheap               333 events   58 requests  OK
+Secret San Francisco       14 events    7 requests  OK
+Luma                       59 events    3 requests  OK
+SF Public Library (Presidio)   47 events    3 requests  OK
+  jccsf prices: 29 pages read, 28 of 29 priced
+JCC San Francisco          29 events   30 requests  OK
+Traceback (most recent call last):
+  File "/home/runner/work/about-town/about-town/ingest/__main__.py", line 237, in main
+    events = mod.fetch(fetcher, start, end)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/adapters/citylights.py", line 10, in fetch
+    events, soup = listing_page(f, URL, NAME, lambda u: bool(re.match(r"https://citylights\.com/events/[^/]+/?$", u)) and u.rstrip("/") != URL.rstrip("/"),
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/heuristics.py", line 238, in listing_page
+    soup = f.soup(url)
+           ^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/core.py", line 229, in soup
+    return BeautifulSoup(self.get(url, **kw), "lxml")
+                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/core.py", line 222, in get
+    resp.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://citylights.com/events/
+City Lights                 0 events    1 requests  FAIL: HTTPError: 403 Client Error: Forbidden for url: https://citylights.com/events/
+Traceback (most recent call last):
+  File "/home/runner/work/about-town/about-town/ingest/__main__.py", line 237, in main
+    events = mod.fetch(fetcher, start, end)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/adapters/greenapple.py", line 20, in fetch
+    events, _ = listing_page(f, page, NAME, lambda u: bool(EVENT.match(u)), city="San Francisco",
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/heuristics.py", line 238, in listing_page
+    soup = f.soup(url)
+           ^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/core.py", line 229, in soup
+    return BeautifulSoup(self.get(url, **kw), "lxml")
+                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/core.py", line 222, in get
+    resp.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://greenapplebooks.com/events
+Green Apple Books           0 events    1 requests  FAIL: HTTPError: 403 Client Error: Forbidden for url: https://greenapplebooks.com/events
+Kepler's Books             20 events    1 requests  OK
+Traceback (most recent call last):
+  File "/home/runner/work/about-town/about-town/ingest/__main__.py", line 237, in main
+    events = mod.fetch(fetcher, start, end)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/adapters/broadwaysf.py", line 35, in fetch
+    events, soup = listing_page(f, URL, NAME,
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/heuristics.py", line 238, in listing_page
+    soup = f.soup(url)
+           ^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/core.py", line 229, in soup
+    return BeautifulSoup(self.get(url, **kw), "lxml")
+                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/core.py", line 222, in get
+    resp.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://us.atgtickets.com/whats-on/san-francisco/
+BroadwaySF                  0 events    1 requests  FAIL: HTTPError: 403 Client Error: Forbidden for url: https://us.atgtickets.com/whats-on/san-francisco/
+Traceback (most recent call last):
+  File "/home/runner/work/about-town/about-town/ingest/__main__.py", line 237, in main
+    events = mod.fetch(fetcher, start, end)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/adapters/dothebay.py", line 17, in fetch
+    events, _ = listing_page(f, url, NAME, lambda u: bool(EVENT.match(u)), ref=day,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/heuristics.py", line 238, in listing_page
+    soup = f.soup(url)
+           ^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/core.py", line 229, in soup
+    return BeautifulSoup(self.get(url, **kw), "lxml")
+                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/core.py", line 222, in get
+    resp.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://dothebay.com/events/2027/1/1
+DoTheBay                    0 events    1 requests  FAIL: HTTPError: 403 Client Error: Forbidden for url: https://dothebay.com/events/2027/1/1
+  eventbrite: 91 listed, 76 event pages read
+Eventbrite                 76 events  104 requests  OK
+Meetup                    146 events    8 requests  OK
+Dice                       30 events    2 requests  OK
+  partiful offers: 90 pages read, 80 priced, 12 sold out, of 96
+Partiful Explore           98 events   91 requests  OK
+Destination Palo Alto      12 events    1 requests  OK
+Filoli                     23 events   29 requests  OK
+Traceback (most recent call last):
+  File "/home/runner/work/about-town/about-town/ingest/__main__.py", line 237, in main
+    events = mod.fetch(fetcher, start, end)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/adapters/comedyclubs.py", line 31, in fetch
+    raise RuntimeError("neither club page had show data")
+RuntimeError: neither club page had show data
+  Cobb's Comedy Club: 429 Client Error: Too Many Requests for url: https://www.cobbscomedy.com/
+  Punch Line Comedy Club: 429 Client Error: Too Many Requests for url: https://www.punchlinecomedyclub.com/
+Cobb's & Punch Line         0 events    2 requests  FAIL: RuntimeError: neither club page had show data
+SF Fleet Week               0 events    1 requests  FAIL: returned zero events
+Neck of the Woods          24 events    2 requests  OK
+4 Star Theater             30 events    1 requests  OK
+Presidio Theatre           11 events    1 requests  OK
+The Presidio              108 events    4 requests  OK
+  mato: 351 listed, 200 event pages read
+Mato                      200 events  214 requests  OK
+Traceback (most recent call last):
+  File "/home/runner/work/about-town/about-town/ingest/__main__.py", line 237, in main
+    events = mod.fetch(fetcher, start, end)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/about-town/about-town/ingest/adapters/substack.py", line 24, in fetch
+    raise RuntimeError("needs AI extraction (no ANTHROPIC_API_KEY set)")
+RuntimeError: needs AI extraction (no ANTHROPIC_API_KEY set)
+Newsletters                 0 events    0 requests  FAIL: RuntimeError: needs AI extraction (no ANTHROPIC_API_KEY set)
+in window and area: 1109 of 1260 (16 sold out)
+after merging duplicates: 952
+places: {'pages_read': 56, 'placed': 406}
+in area once placed: 941
+detail pages read: 160
+map spots: {'lookups': 48, 'refused': 0, 'matched_now': 749, 'corners': 23, 'town_only': 15, 'with_spot': 816, 'total': 891}
+site icons: 17 of 17 sites (1 fetched)
+wrote 888 events to /home/runner/work/about-town/about-town/app/events.json
+your calendars: none linked (weekly routine only)
+calendar feeds: 61 top picks, 97 more (no taste sent from the app yet)
+weather: 16 days (2027-01-01 to 2027-01-16)
+::warning::Sources with zero events or errors: City Lights, Green Apple Books, BroadwaySF, DoTheBay, Cobb's & Punch Line, SF Fleet Week, Newsletters

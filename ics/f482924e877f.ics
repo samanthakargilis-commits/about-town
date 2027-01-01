@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f482924e877f@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270212T120000
+DTEND;TZID=America/Los_Angeles:20270212T140000
+SUMMARY:Love Notes & Paper Hearts
+LOCATION:The Well\, 1200 N Center St Stockton\, Stockton
+URL:https://partiful.com/e/UAEMvyazaIjP2ijtC0Mr
+DESCRIPTION:Stockton\nhttps://partiful.com/e/UAEMvyazaIjP2ijtC0Mr\n\n💌 
+ Love Notes & Paper Hearts: A Valentine Tag Workshop A little paper\, a li
+ ttle love\, and lots of handmade charm! Join us for a sweet afternoon of 
+ creativity at The Well as we celebrate all things Valentine! This month\,
+  we’re creating beautiful Valentine-inspired tags that are anything but
+  ordinary. We’ll be dressing up our tags with pretty embellishments\, s
+ parkling gems\, charms\, ribbons\, and all t
+END:VEVENT
+END:VCALENDAR

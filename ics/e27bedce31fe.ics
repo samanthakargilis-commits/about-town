@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e27bedce31fe@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270223T130000
+DTEND;TZID=America/Los_Angeles:20270223T140000
+SUMMARY:Living Longer: Staying Independent & Planning Your Future
+LOCATION:JCCSF\, 3200 California Street\, San Francisco
+URL:https://www.jccsf.org/event/living-longer-staying-independent-planning
+ -your-future/
+DESCRIPTION:New in your area\nhttps://www.jccsf.org/event/living-longer-st
+ aying-independent-planning-your-future/\n\nExplore practical ways to stay
+  healthy\, live independently\, make confident choices and plan for your 
+ future care.
+END:VEVENT
+END:VCALENDAR

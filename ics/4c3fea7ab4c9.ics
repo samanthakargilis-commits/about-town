@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4c3fea7ab4c9@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270103T180000
+DTEND;TZID=America/Los_Angeles:20270103T200000
+SUMMARY:CAGE CUTS: Adaption
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco\, CA 94121\, San
+  Francisco
+URL:https://ma.to/event/cage-cuts-adaption-03-jan-2027
+DESCRIPTION:Theatre\nhttps://ma.to/event/cage-cuts-adaption-03-jan-2027\n\
+ nJan 3 · 4 Star Theater\, San Francisco. Adaption screens as part of CAG
+ E CUTS at 6:00 pm. When Sunday\, 3 January 18:00 · America/Los_Angeles A
+ dd to Calendar Add to Calendar About Adaption screens as part of CAGE CUT
+ S at 6:00 pm. See more info about this event Organizers and promoters 4 S
+ tar Theater Where 4 Star Theater \, San Francisco 2200 Clement St\, San F
+ rancisco\, CA 94121 Open in Google Maps
+END:VEVENT
+END:VCALENDAR

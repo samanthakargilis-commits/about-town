@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2e00a7f3d914@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Drawing From Film: The Holy Mountain
+LOCATION:San Francisco Main Public Library\, 100 Larkin St\, San Francisco
+ \, CA 94102\, San Francisco
+URL:https://sf.funcheap.com/drawing-film-holy-mountain/
+DESCRIPTION:Art + Reading\nhttps://sf.funcheap.com/drawing-film-holy-mount
+ ain/\n\nWe’ll be pausing Jodorowsky’s surrealist film\, The Holy Moun
+ tain\, to draw striking frames. Prepare to draw odd images and surprising
+  colors. Basic materials (pencils\, paper\, erasers) will be provided. Yo
+ u may bring your own materials\, but please no fume-creating paint or pai
+ nt pens. Watercolor\, ink and ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d9a8451f0722@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270105T183000
+DTEND;TZID=America/Los_Angeles:20270105T203000
+SUMMARY:Bar Bingo at The Connecticut Yankee
+LOCATION:The Connecticut Yankee\, San Francisco
+URL:https://ma.to/event/bar-bingo-at-the-connecticut-yankee-05-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/bar-bingo-at-the-connect
+ icut-yankee-05-jan-2027\n\nBar Bingo is free every Tuesday from 6:30 to 8
+ :30 pm at The Connecticut Yankee in Potrero Hill. @jeffknox38 hosts\, and
+  each round offers free drinks\, swag\, and more to win.
+END:VEVENT
+END:VCALENDAR

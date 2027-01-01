@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b4563eedfd0c@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270115T190000
+DTEND;TZID=America/Los_Angeles:20270115T230000
+SUMMARY:Analog Union All Night Long
+LOCATION:Franko & Friends\, 2055 Union St San Francisco\, San Francisco
+URL:https://partiful.com/e/pVam3cT2L5mwIdOMo9S6
+DESCRIPTION:Theatre\nhttps://partiful.com/e/pVam3cT2L5mwIdOMo9S6\n\nHope e
+ veryone’s having a lovely holiday season. Gav and I would love to bring
+  you all together for our first set of the year at Franko & Friends on Ja
+ nuary 15th. Had the chance to play here last week\, and there’s somethi
+ ng special about the intimacy of this space that I’d love to share with
+  you all. A night to get lost in the music\, find ourselves in good compa
+ ny\, and welcome another year of momen
+END:VEVENT
+END:VCALENDAR

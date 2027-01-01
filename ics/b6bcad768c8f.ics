@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b6bcad768c8f@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270110T090000
+DTEND;TZID=America/Los_Angeles:20270110T110000
+SUMMARY:SF’s Lake Merced 4.5-Mile Race
+LOCATION:Lake Merced Main Parking Lot\, Lake Merced & Sunset Blvds. San Fr
+ ancisco
+URL:https://sf.funcheap.com/sf-lake-merced-4-5-mile-race-jan-10/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/sf-lake-merced-4-5-m
+ ile-race-jan-10/\n\nKick off 2027 with a friendly\, timed 5K race in Gold
+ en Gate Park. One flat\, friendly loop around Lake Merced. 4.5 miles on t
+ he paved path all the way around the lake\, with no hills worth complaini
+ ng about. DSE Runners is a San Francisco running club that ...
+END:VEVENT
+END:VCALENDAR

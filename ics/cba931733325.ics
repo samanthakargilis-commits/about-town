@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cba931733325@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270102T210000
+DTEND;TZID=America/Los_Angeles:20270103T020000
+SUMMARY:NYE Do-Over: Bootie Mashup
+LOCATION:The Cat Club\, 1190 Folsom @ 8th\, San Francisco
+URL:https://sf.funcheap.com/nye-doover-bootie-mashup/
+DESCRIPTION:Gay / queer + Camp & Halloween · A yearly tradition\nhttps://
+ sf.funcheap.com/nye-doover-bootie-mashup/\n\nBootie Mashup's NYE Do-Over 
+ brings two rooms of dancing to the best mashups at Cat Club. Main Room DJ
+ s: DJ Tyme and DJ Airsun\; Front Room DJs: DJ Dada and J Graham Ruby\, wi
+ th live guitar mashups. The Monster Show presents pop-up drag and burlesq
+ ue\, featuring songs from the Best of Bootie Mashup 2026 mixtape. The mid
+ night countdown includes confetti\, free tiaras and noisemakers. 21+\, ad
+ vance ticket
+END:VEVENT
+END:VCALENDAR

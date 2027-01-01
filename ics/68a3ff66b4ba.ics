@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:68a3ff66b4ba@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270101T110000
+DTEND;TZID=America/Los_Angeles:20270101T210000
+SUMMARY:San Francisco New Year’s Day Brunch Cruise
+LOCATION:Beach Chalet\, Pier 3\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/san-francisco-years-day-brunch-cruise/
+DESCRIPTION:Concerts\nhttps://sf.funcheap.com/san-francisco-years-day-brun
+ ch-cruise/\n\nBeach Chalet's New Year's Day Jazzy Brunch runs from 11 AM 
+ to 9 PM. All-day brunching\, wave watching\, seafood towers\, Champagne\,
+  and mimosas are part of the occasion\, and the Jennifer Murphy Trio perf
+ orms live jazz from 1 to 4 PM. This brunch is part of the venue's 30th An
+ niversary Weekend Celebration. Reservations are available on OpenTable.
+END:VEVENT
+END:VCALENDAR

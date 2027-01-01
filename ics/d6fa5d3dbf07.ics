@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d6fa5d3dbf07@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270101T120000
+DTEND;TZID=America/Los_Angeles:20270101T180000
+SUMMARY:Soulstice: San Francisco’s Immersive Holiday Festival in a Histo
+ ric Mansion
+LOCATION:Haas-Lilienthal House\, 2007 Franklin Street\, San Francisco\, CA
+  94109\, San Francisco
+URL:https://sf.funcheap.com/soulstice-san-franciscos-immersive-holiday-fes
+ tival-historic-mansion/
+DESCRIPTION:Fairs & festivals + Theatre\nhttps://sf.funcheap.com/soulstice
+ -san-franciscos-immersive-holiday-festival-historic-mansion/\n\nSOULSTICE
+  is an immersive holiday festival at the Haas-Lilienthal House\, where vi
+ sitors can explore three stories of the 1886 Victorian mansion at their o
+ wn pace. The experience includes rotating live music and international va
+ riety performances\, an indoor Aurora Borealis light installation\, roami
+ ng winter characters\, craft ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:596f0a9b8720@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:San Francisco Giants 2026 FanFest Tour
+LOCATION:San Jose\, San Ramon\, Sac & SF
+URL:https://sf.funcheap.com/city-guide/san-francisco-january-festivals-str
+ eet-fairs/
+DESCRIPTION:Discourse · Featured on Funcheap · San Jose\, San Ramon\, Sa
+ c & SF\nhttps://sf.funcheap.com/city-guide/san-francisco-january-festival
+ s-street-fairs/\n\n2026: January 17 (San Jose)\; January 24 (San Ramon)\;
+  January 31 (Sac)\; March 14 (SF) – San Jose\, San Ramon\, Sac & SF –
+  FREE – Current and former Giants players\, coaches\, broadcasters and 
+ Lou Seal caravan to meet fans in their local communities to sign autograp
+ hs\, participate in Q&A sessions\, and more. The tour will conclude with 
+ an Open House at Oracle Park on Saturday\, March 14\, 2026 \, providing 
+END:VEVENT
+END:VCALENDAR

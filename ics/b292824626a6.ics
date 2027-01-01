@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b292824626a6@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270101T220000
+SUMMARY:Re:Fresh New Year's Day 2027
+LOCATION:The Midway\, San Francisco
+URL:https://ma.to/event/refresh-new-years-day-2027-01-jan-2027
+DESCRIPTION:Dance nights\nhttps://ma.to/event/refresh-new-years-day-2027-0
+ 1-jan-2027\n\nThe New Year's Day edition of Re:Fresh at The Midway in San
+  Francisco takes place January 1\, 2027. The lineup features Madeon (DJ S
+ et)\, DJ_DAVE\, Two Shell\, Ryan Case\, and Norae. Gods & Monsters is pre
+ sented by @closessions and features Synova B2B Orno\, Jedwill\, Kasa Ma B
+ 2B Burner Bby\, Devyn B2B Yx2\, and Kwohla. Presale begins Monday\, Decem
+ ber 14 at 10 AM\, with general sale at 12 PM.
+END:VEVENT
+END:VCALENDAR

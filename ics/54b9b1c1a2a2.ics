@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:54b9b1c1a2a2@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bank of America Free Days
+LOCATION:
+URL:https://about.bankofamerica.com/en/making-an-impact/museums-on-us-part
+ ners
+DESCRIPTION:Museum exhibits + Art · Featured on Funcheap\nhttps://about.b
+ ankofamerica.com/en/making-an-impact/museums-on-us-partners\n\nFree Weeke
+ nds at 7 Bay Area museums for cardholders Bank of America\, Merrill and B
+ ank of America Private Bank credit and debit cardholders receive one free
+  general admission to participating museums during the first full weekend
+  of each month. The current Bay Area roster includes the Legion of Honor\
+ , de Young Museum\, Oakland Museum of California\, San José Museum of Ar
+ t\, The Tech Interactive\, Napa 
+END:VEVENT
+END:VCALENDAR

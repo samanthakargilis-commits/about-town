@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1639da727292@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270112T183000
+DTEND;TZID=America/Los_Angeles:20270112T213000
+SUMMARY:New Year\, New Wine Bars! | Wine Bar Crawl
+LOCATION:San Francisco\, CA\, San Francisco\, San Francisco
+URL:https://partiful.com/e/YFO5vLSptEQK5DUsUSmH
+DESCRIPTION:New in your area\nhttps://partiful.com/e/YFO5vLSptEQK5DUsUSmH\
+ n\nNew year\, new wine bars! 🍷✨ Let's kick off 2027 with good wine\,
+  new friends\, and a few new places to add to your list! Join Wine Club S
+ F as we continue exploring San Francisco one wine bar at a time. We’ll 
+ visit two local wine bars\, with a glass of wine included at each stop fo
+ r Wine Crawl Pass holders. Come solo\, bring a friend\, meet someone new\
+ , and discover a few spots worth coming back to. Par
+END:VEVENT
+END:VCALENDAR

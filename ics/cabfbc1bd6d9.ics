@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cabfbc1bd6d9@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270116T210000
+DTEND;TZID=America/Los_Angeles:20270117T000000
+SUMMARY:Spencer Brown | Live @ Public Works (Main Room)\, San Francisco
+LOCATION:Public Works (Main Room)\, 161 Erie St. San Francisco\, San Franc
+ isco
+URL:https://partiful.com/e/gJzxhCJniKQHTB1DsZam
+DESCRIPTION:New in your area\nhttps://partiful.com/e/gJzxhCJniKQHTB1DsZam\
+ n\nSpencer Brown live at Public Works (Main Room) in San Francisco on Sat
+ urday\, January 16. 🎶 Electronic 🏟️ 1\,200-capacity venue 🎟️
+  You need a ticket from EventBrite to get in. RSVP here to get a reminder
+  before the show and see who's going.
+END:VEVENT
+END:VCALENDAR

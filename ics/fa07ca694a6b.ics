@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fa07ca694a6b@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270115T200000
+DTEND;TZID=America/Los_Angeles:20270115T230000
+SUMMARY:Pepper | Live @ The UC Theatre\, Berkeley
+LOCATION:The UC Theatre\, 2036 University Avenue Berkeley\, Berkeley
+URL:https://partiful.com/e/6h8GLpQFp00BgSBBJ74o
+DESCRIPTION:Theatre · Berkeley\nhttps://partiful.com/e/6h8GLpQFp00BgSBBJ7
+ 4o\n\nPepper live at The UC Theatre in Berkeley on Friday\, January 15. W
+ ith special guests Bumpin Uglies. 🎶 Reggae 🏟️ 1\,400-capacity ven
+ ue 🎟️ You need a ticket from OpenDate to get in. RSVP here to get a 
+ reminder before the show and see who's going.
+END:VEVENT
+END:VCALENDAR

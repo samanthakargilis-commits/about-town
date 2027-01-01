@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f37fe48ce44b@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Harlem Globetrotters: Rivalry Tour at Chase Center
+LOCATION:Chase Center\, 1 Warriors Way\, San Francisco\, CA 94158\, San Fr
+ ancisco
+URL:https://sf.funcheap.com/harlem-globetrotters-rivalry-tour-chase-center
+ -sf/
+DESCRIPTION:Theatre\nhttps://sf.funcheap.com/harlem-globetrotters-rivalry-
+ tour-chase-center-sf/\n\nThe Harlem Globetrotters are returning to Chase 
+ Center with the Rivalry Tour! Leaders in breaking barriers and making his
+ tory\, the world-famous Harlem GlobetrottersTM announced that San Francis
+ co will be a key stop on the Harlem Globetrotters: Rivalry Tour\, present
+ ed by Sprite\, is set to play at ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0e3246213457@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270128T180000
+DTEND;TZID=America/Los_Angeles:20270128T203000
+SUMMARY:A Heartful Dinner Conversation for Asha: Break Bread\, Build a Cla
+ ssroom
+LOCATION:The Dean Apartments\, 458 San Antonio Road\, Mountain View\, CA 9
+ 4040 Mountain View\, Mountain View
+URL:https://www.eventbrite.com/e/a-heartful-dinner-conversation-for-asha-b
+ reak-bread-build-a-classroom-tickets-2004488794945
+DESCRIPTION:Discourse · Thursday evening · Mountain View\nhttps://www.ev
+ entbrite.com/e/a-heartful-dinner-conversation-for-asha-break-bread-build-
+ a-classroom-tickets-2004488794945\n\nAn intimate vegan dinner of real con
+ versation\, benefiting Asha for Education.
+END:VEVENT
+END:VCALENDAR

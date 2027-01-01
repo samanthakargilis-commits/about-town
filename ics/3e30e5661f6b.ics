@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3e30e5661f6b@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270130T110000
+DTEND;TZID=America/Los_Angeles:20270130T160000
+SUMMARY:Vietcollective ESB x Pickleball City: 2027 Tết Market
+LOCATION:Pickleball City\, 39161 Farwell Dr Fremont\, Fremont
+URL:https://partiful.com/e/rs9TTw75g9TcCAfz6QVf
+DESCRIPTION:Cultural festivals · Fremont\nhttps://partiful.com/e/rs9TTw75
+ g9TcCAfz6QVf\n\n🧧 Save the date: the 2027 Tết Market is coming to Pi
+ ckleball City! 🧧 We're teaming up with @vietcollective.esb to ring in 
+ the Lunar New Year with a day of food\, culture\, and pickleball 🏓✨ 
+ 🍜 Food & Drinks 🦁 Lion Dance 🎨 Arts & Crafts 🏓 $15 Pickleball
+  Day Pass 📅 Saturday\, January 30 ⏰ 11 AM – 4 PM 📍 Pickleball C
+ ity\, 39161 Farwell Dr\, Fremont Bring your friends and family\, celebrat
+ e the new year with
+END:VEVENT
+END:VCALENDAR

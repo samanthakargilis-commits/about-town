@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ac3e82e8fb28@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T190000
+DTEND;TZID=America/Los_Angeles:20270102T230000
+SUMMARY:SF Monthly Social
+LOCATION:The Detour\, 2200A Market St\, San Francisco\, San Francisco
+URL:https://ma.to/event/sf-monthly-social-02-jan-2027
+DESCRIPTION:Gay / queer\nhttps://ma.to/event/sf-monthly-social-02-jan-2027
+ \n\nSF Gaymers hosts its Bay Area LGBTQ+ gamer hangout at The Detour in S
+ an Francisco's Castro District. The gathering includes arcade games\, boa
+ rd games brought by SF Gaymers and a Switch. Attendees are welcome to bri
+ ng their own games as well. Food and themed drinks are available for purc
+ hase. The event is 21+. Attendees can drop by anytime between 7 and 11 p.
+ m. and gather at the table marked by the
+END:VEVENT
+END:VCALENDAR

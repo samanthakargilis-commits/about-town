@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:67148c5033d8@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270106T000000
+DTEND;TZID=America/Los_Angeles:20270106T020000
+SUMMARY:Kim Stanley Robinson Book Talk
+LOCATION:Grace Cathedral\, San Francisco
+URL:https://ma.to/event/kim-stanley-robinson-book-talk-06-jan-2027
+DESCRIPTION:Discourse + Reading\nhttps://ma.to/event/kim-stanley-robinson-
+ book-talk-06-jan-2027\n\nKim Stanley Robinson discusses The Best Journey 
+ in the World: An Antarctic Story\, which interweaves memoir with an old-f
+ ashioned Antarctic ice adventure. The event is co-presented with Grace Ca
+ thedral’s The Forum at Grace Cathedral.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5e3e4dbfb3ed@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270129T210000
+DTEND;TZID=America/Los_Angeles:20270129T230000
+SUMMARY:SLEEPYHEAD PRESENTS RECESSION INDICATOR
+LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco
+URL:https://www.ticketweb.com/event/sleepyhead-presents-recession-indicato
+ r-neck-of-the-woods-tickets/15138913?theme=nwoods&REFID=clientsitewp
+DESCRIPTION:New in your area\nhttps://www.ticketweb.com/event/sleepyhead-p
+ resents-recession-indicator-neck-of-the-woods-tickets/15138913?theme=nwoo
+ ds&REFID=clientsitewp\n\nLineup: Sleepyhead DJs 9pm-1:30am Tired of livin
+ g through historic events? Recession Indicator\, Sleepyhead’s glitterpo
+ p & divacore little sister is here to revive your millennial optimism Rea
+ d More
+END:VEVENT
+END:VCALENDAR

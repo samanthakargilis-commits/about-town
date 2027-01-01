@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c00c39949f21@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270207T130000
+DTEND;TZID=America/Los_Angeles:20270207T150000
+SUMMARY:February @sfbakeclub Meetup
+LOCATION:Lafayette Park\, Gough and Washington Street San Francisco\, San 
+ Francisco
+URL:https://partiful.com/e/oYZzi6eFG3N0HKZh7Af9
+DESCRIPTION:New in your area\nhttps://partiful.com/e/oYZzi6eFG3N0HKZh7Af9\
+ n\n💌 it’s love at first bite SF Bake Club Valentine’s Day Bake Exc
+ hange 🎀 Join @sfbakeclub for a Valentine’s Day-themed dessert exchan
+ ge! We’re bringing together our love for baking\, pretty desserts\, and
+  meeting new people for an afternoon filled with homemade sweets. ♡ THE
+  BAKE EXCHANGE RULES To make sure everyone gets to participate and enjoy 
+ the exchange\, please read the following: 1. Tickets are 
+END:VEVENT
+END:VCALENDAR

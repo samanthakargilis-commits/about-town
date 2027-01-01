@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:16b7632311c2@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270116T190000
+DTEND;TZID=America/Los_Angeles:20270116T210000
+SUMMARY:CODA/SWITCH by SF Sketchfest
+LOCATION:215 Jackson Street\, 215 Jackson St\, San Francisco\, CA 94111\, 
+ USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/san-francisco-bay-area-asl-space/events/3179720
+ 88/
+DESCRIPTION:Comedy + Theatre\nhttps://www.meetup.com/san-francisco-bay-are
+ a-asl-space/events/317972088/\n\nSpreading the word! See below for how to
+  get tickets. CODA/SWITCH is a one-person show about growing up CODA\, fe
+ aturing Emmy Award-winning comedian and bestselling author Moshe Kasher. 
+ In Coda/Switch\, Emmy award winning comedian and bestselling author Moshe
+  Kasher presents an hour of stand up about life as a hearing kid raised i
+ n an entirely deaf family and his years spent as an ASL interpreter. F
+END:VEVENT
+END:VCALENDAR

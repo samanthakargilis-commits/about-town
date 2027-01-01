@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:599b34e3bd61@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270219T220000
+DTEND;TZID=America/Los_Angeles:20270220T040000
+SUMMARY:ZORZA
+LOCATION:Halcyon SF\, 314 11th St\, San Francisco\, CA 94103\, USA San Fra
+ ncisco\, San Francisco
+URL:https://dice.fm/event/6ae2bad9be58e90001b117f0
+DESCRIPTION:Art\nhttps://dice.fm/event/6ae2bad9be58e90001b117f0\n\nZORZA t
+ he Canadian artist blending hard-hitting\, percussive techno and trance w
+ ith nostalgic basslines and pop-leaning vocals makes her SF debut with he
+ r Internet Niche Fame Tour! CAT LIU + ELA MENTAL support the DJ and produ
+ cer shaping the modern wave of hyper-techno\, trance\, hard dance\, and h
+ yperpop!
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6efae8034bba@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270105T000000
+DTEND;TZID=America/Los_Angeles:20270105T020000
+SUMMARY:Merideth Grierson Artist Reception
+LOCATION:Professor Seagull's Smartshop\, North Beach\, San Francisco\, San
+  Francisco
+URL:https://ma.to/event/merideth-grierson-artist-reception-05-jan-2027
+DESCRIPTION:Art + Craft\nhttps://ma.to/event/merideth-grierson-artist-rece
+ ption-05-jan-2027\n\nProfessor Seagull's Smartshop holds its first artist
+  reception of 2027\, honoring Merideth Grierson and celebrating a photogr
+ aphic retrospective of her work. The reception forms part of the shop's N
+ orth Beach art programme. The shop presented six exhibitions in 2026\, sp
+ anning photography\, painting\, collage and acrylics and featuring emergi
+ ng and established artists.
+END:VEVENT
+END:VCALENDAR

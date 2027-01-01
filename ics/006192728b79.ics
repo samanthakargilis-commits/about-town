@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:006192728b79@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Museum of Craft and Design
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/monthly-free-museum-days/
+DESCRIPTION:Craft + Museum exhibits · Featured on Funcheap\nhttps://sf.fu
+ ncheap.com/city-guide/monthly-free-museum-days/\n\nFREE Every First Thurs
+ day Rather than featuring paintings or traditional sculpture\, the museum
+  showcases other types of artwork that range from furniture\, kinetic scu
+ lptures\, and jewelry. – 2569 Third Street\, San Francisco – confirme
+ d 12/27/26 2027 Free First Thursday Dates January 7\, 2027 February 4\, 2
+ 027 March 4\, 2027 April 1\, 2027 May 6\, 2027 June 3\, 2027 July 1\, 202
+ 7 August 5\, 2027 September 2
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:177140ea15a3@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270119T190000
+DTEND;TZID=America/Los_Angeles:20270119T210000
+SUMMARY:SF CogSci #36: Can Only Meat Machines Be Conscious?
+LOCATION:Frontier Tower 🧑‍🚀\, 995 Market St\, San Francisco\, CA 9
+ 4103\, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/san-francisco-cognitive-science-meetup-group/ev
+ ents/318010776/
+DESCRIPTION:Reading + Discourse\nhttps://www.meetup.com/san-francisco-cogn
+ itive-science-meetup-group/events/318010776/\n\nThis is our monthly readi
+ ng-group discussion — members discussing the text together. Reading: Ca
+ n Only Meat Machines Be Conscious? by Ned Block (2025). Read it [here](ht
+ tps://drive.google.com/file/d/1VBshcGIZRsYAdm2nvX_GU_k57rz0UTf6/view?usp=
+ share_link). You'll also need to register on Luma here to get into the bu
+ ilding — Meetup RSVP alone won't get you in. (Luma registration link co
+ ming soon — we
+END:VEVENT
+END:VCALENDAR

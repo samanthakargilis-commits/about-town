@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4275097062bb@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270103T090000
+DTEND;TZID=America/Los_Angeles:20270103T140000
+SUMMARY:Outer Sunset Farmers Market
+LOCATION:37th Ave & Pacheco St\, 37th Ave between Ortega and Quintara St\,
+  San Francisco\, CA\, San Francisco
+URL:https://ma.to/event/outer-sunset-farmers-market-03-jan-2027
+DESCRIPTION:Meditation + Theatre\nhttps://ma.to/event/outer-sunset-farmers
+ -market-03-jan-2027\n\nThe Outer Sunset Farmers Market & Mercantile runs 
+ every Sunday from 9am to 2pm on 37th Ave between Ortega and Quintara St. 
+ Visitors can shop local growers and businesses\, enjoy a market stamp car
+ d\, and participate in rotating activities like open-play mahjong\, cultu
+ ral celebrations\, and yoga on the greenway (scheduled for January 3rd an
+ d 17th). The January 3rd event features live music on two stag
+END:VEVENT
+END:VCALENDAR

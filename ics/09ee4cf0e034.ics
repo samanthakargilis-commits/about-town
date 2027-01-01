@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:09ee4cf0e034@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:The Bay Area Pun Off at SF Sketchfest
+LOCATION:Cobb’s Comedy Club\, 915 Columbus Ave\, San Francisco\, CA 9413
+ 3\, San Francisco
+URL:https://sf.funcheap.com/bay-area-pun-sf-sketchfest/
+DESCRIPTION:Comedy · 2-drink minimum\nhttps://sf.funcheap.com/bay-area-pu
+ n-sf-sketchfest/\n\nThe Bay Area Pun Off was born in a living room in Oak
+ land in 2016 and grew organically to serve the wordplay/nerdplay communit
+ y. We’re thirlled to be back at Sketchfest after selling out Cobb’s l
+ ast year – and we can’t wait to meet more new ...
+END:VEVENT
+END:VCALENDAR

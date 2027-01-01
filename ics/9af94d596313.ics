@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9af94d596313@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270102T140000
+DTEND;TZID=America/Los_Angeles:20270102T200000
+SUMMARY:2027 Day-to-Night Market
+LOCATION:City Station\, 701 Valencia Street\, San Francisco\, San Francisc
+ o
+URL:https://ma.to/event/2027-day-to-night-market-02-jan-2027
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/2027-day-to-night-marke
+ t-02-jan-2027\n\nThe 2027 Day-to-Night Market takes place at City Station
+ \, 701 Valencia Street\, from 2 PM to 8 PM. The market features local bus
+ inesses and vintage finds from the community\, live DJs\, and a free New 
+ Years bingo activity.
+END:VEVENT
+END:VCALENDAR

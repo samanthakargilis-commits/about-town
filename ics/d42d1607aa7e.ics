@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d42d1607aa7e@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270107T000000
+DTEND;TZID=America/Los_Angeles:20270107T020000
+SUMMARY:Grease Auditions
+LOCATION:American Conservatory Theater\, San Francisco
+URL:https://ma.to/event/grease-auditions-07-jan-2027
+DESCRIPTION:Theatre\nhttps://ma.to/event/grease-auditions-07-jan-2027\n\nA
+ uditions for Grease\, presented by A.C.T. and the ACT Young Conservatory\
+ , run January 6–9\, 2027. Performers ages 14–19 may apply through the
+  organization's website. Audition applications close January 4\, 2027.
+END:VEVENT
+END:VCALENDAR

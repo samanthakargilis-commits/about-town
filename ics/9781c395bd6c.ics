@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9781c395bd6c@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270116T200000
+DTEND;TZID=America/Los_Angeles:20270116T220000
+SUMMARY:Yerba Buena Center for the Arts
+LOCATION:
+URL:https://ybca.org/event/san-francisco-art-week-2027/
+DESCRIPTION:Museum exhibits + Art · Featured on Funcheap\nhttps://ybca.or
+ g/event/san-francisco-art-week-2027/\n\nFREE Wednesdays This multidiscipl
+ inary arts center features exhibitions\, performances\, film and video\, 
+ with a focus on contemporary and emerging artists from the Bay Area and b
+ eyond. Entry to YBCA galleries is free every Wednesday for everyone\, and
+  there’s even more reason to visit in 2027: the museum has expanded its
+  Wednesday hours until 8 pm\, with free evening programming that can incl
+ ude hands
+END:VEVENT
+END:VCALENDAR

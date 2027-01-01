@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5f0d20eba1a5@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Film Noir Meets Classical: Hollywood Exiles in Concert (Oakland)
+LOCATION:Piedmont Piano Company\, 1728 San Pablo Ave\, Oakland\, CA 94612\
+ , Oakland
+URL:https://sf.funcheap.com/film-noir-meets-classical-hollywood-exiles-con
+ cert-oakland/
+DESCRIPTION:Concerts · Oakland\nhttps://sf.funcheap.com/film-noir-meets-c
+ lassical-hollywood-exiles-concert-oakland/\n\nFilm noir meets E4TT’s mu
+ ch-loved “Emigres & Exiles in Hollywood” series! Featuring new tribut
+ es to film noir by modern movie mavens Germaine Franco (Encanto)and Lars 
+ Deutsch (The Passenger)\, paired with music by mid-century Hollywood emig
+ re composers: Schoenberg’s stunning Verklaerte Nacht arr. for piano tri
+ o\, plus ...
+END:VEVENT
+END:VCALENDAR

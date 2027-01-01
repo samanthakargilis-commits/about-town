@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d1c0445b331e@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270108T170000
+DTEND;TZID=America/Los_Angeles:20270108T200000
+SUMMARY:“In The Mix” Live Music + Dance Night w/ DJs (Lower Haight)
+LOCATION:The Faight Collective\, 473A Haight St\, San Francisco\, CA 94117
+ \, San Francisco
+URL:https://sf.funcheap.com/mix-live-music-dance-night-djs-haight/
+DESCRIPTION:Concerts + Dance nights\nhttps://sf.funcheap.com/mix-live-musi
+ c-dance-night-djs-haight/\n\n​Anchor is back in SF\, and we’re taking
+  over The Faight for our biggest event yet. ​On Friday\, January 8\, we
+ ’re bringing people together in the Lower Haight for In the Mix\, a nig
+ ht of live music\, dance and new friends. ​We’ve got bands\, singers\
+ , dancers and ...
+END:VEVENT
+END:VCALENDAR

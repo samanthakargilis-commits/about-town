@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c8c4d06e4518@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270116T200000
+DTEND;TZID=America/Los_Angeles:20270116T230000
+SUMMARY:KR3TURE | Live @ Felton Music Hall\, Felton
+LOCATION:Felton Music Hall\, 6275 Highway 9 Felton\, Felton
+URL:https://partiful.com/e/VWV8MzxvYqxlN8jpKOhS
+DESCRIPTION:Felton\nhttps://partiful.com/e/VWV8MzxvYqxlN8jpKOhS\n\nKR3TURE
+  live at Felton Music Hall in Felton on Saturday\, January 16. 🎶 Elect
+ ronic · Hip-hop · Jam band 🎤 400-capacity room 🎟️ You need a ti
+ cket from Prekindle to get in. RSVP here to get a reminder before the sho
+ w and see who's going.
+END:VEVENT
+END:VCALENDAR

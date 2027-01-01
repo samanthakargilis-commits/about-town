@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:484dbac5b09c@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270101T163000
+DTEND;TZID=America/Los_Angeles:20270101T183000
+SUMMARY:Last Chance: Holiday Attractions Still Open on January 1
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/new-years-day/
+DESCRIPTION:Animals + Theatre · Featured on Funcheap\nhttps://sf.funcheap
+ .com/city-guide/new-years-day/\n\nCatch the seasonal sparkle before it di
+ sappears. FREE 10a-8p SF's 12-Foot-Tall Sugar Castle at the Westin St. Fr
+ ancis Westin St. Francis One last chance to see this elaborate edible mas
+ terpiece before it disappears for another year. The nearly 12-foot-tall\,
+  1\,000-pound sugar castle features more than 20 towers\, illuminated roo
+ ms and a running train. It's free to visit. Full event details → FROM $
+ 2
+END:VEVENT
+END:VCALENDAR

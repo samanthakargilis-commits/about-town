@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:85ae91b52951@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270101T190000
+DTEND;TZID=America/Los_Angeles:20270101T210000
+SUMMARY:Top Funcheap Picks for New Year’s Eve 2026/27
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/years-eve-party-guide-2/
+DESCRIPTION:Craft + Comedy · Featured on Funcheap\nhttps://sf.funcheap.co
+ m/city-guide/years-eve-party-guide-2/\n\nThe spectacular\, the free\, and
+  the nights you will actually remember. FREE SF Fireworks at Midnight Mid
+ night\, Ferry Building / Pier 14 The classic SF midnight\, free from the 
+ Embarcadero. FREE 7P Free 7pm Comedy at The Function 7pm\, 1414 Market St
+ . Start free\, laugh early\, still make midnight anywhere. FREE 15+ No Co
+ ver Bars All night\, SF + Oakland Bars like Wild Side West in Bernal\, DJ
+ s and toasts
+END:VEVENT
+END:VCALENDAR

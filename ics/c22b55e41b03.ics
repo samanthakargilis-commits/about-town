@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c22b55e41b03@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270131T140000
+DTEND;TZID=America/Los_Angeles:20270131T150000
+SUMMARY:Free Live Afro-Cuban Music + Stories w/ Maikel Garcia
+LOCATION:African American Center - 3rd Fl\, 100 Larkin Street San Francisc
+ o\, CA 94102
+URL:https://sf.funcheap.com/free-live-afrocuban-music-stories-maikel-garci
+ a-sf/
+DESCRIPTION:Concerts\nhttps://sf.funcheap.com/free-live-afrocuban-music-st
+ ories-maikel-garcia-sf/\n\nExperience live music and stories with Cuban c
+ omposer and saxophonist Maikel Garcia as he shares his life journey from 
+ Cuba to California. Rooted in Afro-Cuban rhythm\, his sound blends Latin\
+ , funk and Afro-Cuban influences. Through music\, personal reflections an
+ d opportunities to join in the rhythm\, ...
+END:VEVENT
+END:VCALENDAR

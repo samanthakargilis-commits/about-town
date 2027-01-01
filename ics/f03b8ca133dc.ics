@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f03b8ca133dc@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270116T140000
+DTEND;TZID=America/Los_Angeles:20270116T180000
+SUMMARY:SF Art Week Kickoff at YBCA
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission St San Francisco\, 
+ San Francisco
+URL:https://partiful.com/e/7XNSVOusQYpNDOV4MfOU
+DESCRIPTION:Museum exhibits + Art\nhttps://partiful.com/e/7XNSVOusQYpNDOV4
+ MfOU\n\nSF Art Week opens with a free kickoff party at YBCA\, launching t
+ he first posthumous institutional exhibition of SF-born artist-designer B
+ arbara Stauffacher Solomon. It is the official start of a week when YBCA'
+ s galleries and programs are free. The party runs Saturday\, January 16\,
+  from 5:00 to 9:00 PM at 701 Mission Street. Admission is free with an RS
+ VP\, and YBCA galleries stay free all Art Week\,
+END:VEVENT
+END:VCALENDAR

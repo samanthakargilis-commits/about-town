@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:10a0f555984e@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270124T183000
+DTEND;TZID=America/Los_Angeles:20270124T200000
+SUMMARY:LPL Bedazzling Night
+LOCATION:The Love Potion Library - Books\, Tea\, Wine\, The Love Potion Li
+ brary - Books\, Tea\, Wine\, 284 Noe St\, San Francisco\, CA 94114\, USA\
+ , San Francisco
+URL:https://luma.com/gk98g8hc
+DESCRIPTION:Reading\nhttps://luma.com/gk98g8hc\n\nCome get glittery with u
+ s! Whether you're bedazzling a favorite book you already have or picking 
+ a new one from our shelves\, this is a relaxing activity and you get to w
+ alk away with a new shelf trophy. We'll have all of the supplies you need
+  and someone to help anyone new to bedazzling get going!
+END:VEVENT
+END:VCALENDAR

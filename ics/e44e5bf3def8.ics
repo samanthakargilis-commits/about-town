@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e44e5bf3def8@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270121T193000
+DTEND;TZID=America/Los_Angeles:20270121T210000
+SUMMARY:Heated Rivalry: The Musical Parody
+LOCATION:Marines' Memorial Theatre\, 609 Sutter Street\, San Francisco\, C
+ A 94102 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/heated-rivalry-the-musical-parody-tickets
+ -2005054289354
+DESCRIPTION:Musical theatre + Comedy · Thursday evening\nhttps://www.even
+ tbrite.com/e/heated-rivalry-the-musical-parody-tickets-2005054289354\n\nS
+ F Sketchfest: The San Francisco Comedy Festival presents 3 weeks of non-s
+ top live sketch\, improv\, stand-up\, podcasts\, reunions\, and more!
+END:VEVENT
+END:VCALENDAR

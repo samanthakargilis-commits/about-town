@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:90d62a5e2517@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270116T213000
+DTEND;TZID=America/Los_Angeles:20270116T230000
+SUMMARY:Denouement: An Improvised Murder Mystery
+LOCATION:Marines' Memorial Theatre\, 609 Sutter Street\, San Francisco\, C
+ A 94102 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/denouement-an-improvised-murder-mystery-t
+ ickets-2004966966168
+DESCRIPTION:Comedy + Fairs & festivals\nhttps://www.eventbrite.com/e/denou
+ ement-an-improvised-murder-mystery-tickets-2004966966168\n\nSF Sketchfest
+ : The San Francisco Comedy Festival presents 3 weeks of non-stop live ske
+ tch\, improv\, stand-up\, podcasts\, reunions\, and more!
+END:VEVENT
+END:VCALENDAR

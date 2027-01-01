@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:829b605e02a8@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270109T153000
+DTEND;TZID=America/Los_Angeles:20270109T170000
+SUMMARY:Brush Painting Intro Class
+LOCATION:85 Saratoga Ave suite 210\, 85 Saratoga Avenue\, #suite 210\, San
+ ta Clara\, CA 95051 Santa Clara\, Santa Clara
+URL:https://www.eventbrite.com/e/brush-painting-intro-class-tickets-200231
+ 7287909
+DESCRIPTION:Art · Santa Clara\nhttps://www.eventbrite.com/e/brush-paintin
+ g-intro-class-tickets-2002317287909\n\nTry traditional Chinese brush pain
+ ting on Xuan rice paper at our Santa Clara studio! Beginner-friendly\, al
+ l supplies & frame included.
+END:VEVENT
+END:VCALENDAR

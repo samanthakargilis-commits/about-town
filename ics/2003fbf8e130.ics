@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2003fbf8e130@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270105T180000
+DTEND;TZID=America/Los_Angeles:20270105T200000
+SUMMARY:Soapbox SF: Loke Tamba & PASiCH
+LOCATION:The Nosh Box\, San Francisco\, CA\, San Francisco
+URL:https://ma.to/event/soapbox-sf-loke-tamba-pasich-05-jan-2027
+DESCRIPTION:Craft + Concerts\nhttps://ma.to/event/soapbox-sf-loke-tamba-pa
+ sich-05-jan-2027\n\nSoapbox SF's 2027 debut\, Concert for a More Connecte
+ d San Francisco\, takes place at The Nosh Box on January 5. The evening f
+ eatures live music from Bay Area artists Loke Tamba and PASiCH\, a plant-
+ based dinner from a local chef\, collage activities\, and a discussion ab
+ out building community resilience in San Francisco in light of the El Ni
+ ño year. The gathering is an all-ages space. Advance registra
+END:VEVENT
+END:VCALENDAR

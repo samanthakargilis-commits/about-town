@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dfadd98d5e8b@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Oakland Museum of California
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/monthly-free-museum-days/
+DESCRIPTION:Museum exhibits + Art · Featured on Funcheap\nhttps://sf.func
+ heap.com/city-guide/monthly-free-museum-days/\n\nFREE First Sundays Cover
+ ing four city blocks in Oakland\, the Oakland Museum of California (OMCA)
+  brings together collections of art\, history and natural science to tell
+  the story of California. General admission\, including special exhibitio
+ ns\, is free on the first Sunday of each month. Visitors are encouraged t
+ o reserve tickets online in advance\, though walk-up tickets are availabl
+ e at the admissi
+END:VEVENT
+END:VCALENDAR

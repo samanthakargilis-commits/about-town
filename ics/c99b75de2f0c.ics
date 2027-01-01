@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c99b75de2f0c@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270130T120000
+DTEND;TZID=America/Los_Angeles:20270130T150000
+SUMMARY:Calistoga Wine Experience | San Francisco 2027
+LOCATION:Press Club\, 20 Yerba Buena Lane\, San Francisco\, CA 94103 San F
+ rancisco\, San Francisco
+URL:https://www.eventbrite.com/e/calistoga-wine-experience-san-francisco-2
+ 027-tickets-1998896185299
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/calistoga-wine-
+ experience-san-francisco-2027-tickets-1998896185299\n\nTreat yourself to 
+ 60+ world-class wines from Calistoga's finest wineries\, plus\, savor gou
+ rmet small bites in San Francisco!
+END:VEVENT
+END:VCALENDAR

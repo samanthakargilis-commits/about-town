@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8065df8d8597@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270107T180000
+DTEND;TZID=America/Los_Angeles:20270107T220000
+SUMMARY:Exploratorium After Dark
+LOCATION:Exploratorium\, Pier 15\, San Francisco\, San Francisco
+URL:https://ma.to/event/glow-at-exploratorium-after-dark-07-jan-2027
+DESCRIPTION:Museum exhibits · Thursday evening\nhttps://ma.to/event/glow-
+ at-exploratorium-after-dark-07-jan-2027\n\nAfter Dark is the Exploratoriu
+ m's evening programme for adults\, running on Thursday nights with scienc
+ e and cocktails. Attendance is limited to guests 18 and over. This evenin
+ g features the museum's Glow light experience\, offering glowing drinks\,
+  DJ music\, interactive exhibits\, and performances. Glow includes lumino
+ us artworks such as Hidden Beacon\, The Gateway\, Inner Horizons\, and Go
+ od Vibrations
+END:VEVENT
+END:VCALENDAR

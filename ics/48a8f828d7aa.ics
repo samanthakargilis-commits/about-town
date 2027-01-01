@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:48a8f828d7aa@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T210000
+DTEND;TZID=America/Los_Angeles:20270102T010000
+SUMMARY:First Fridays: Matthew Holt & Nicky D
+LOCATION:Harlan Records\, 18 Harlan Pl\, San Francisco\, San Francisco
+URL:https://ma.to/event/first-fridays-matthew-holt-nicky-d-harlan-records-
+ 01-jan-2027
+DESCRIPTION:Dance nights\nhttps://ma.to/event/first-fridays-matthew-holt-n
+ icky-d-harlan-records-01-jan-2027\n\nMatthew Holt kicks off the 2027 road
+ map for his First Fridays residency at Harlan Records. Nicky D joins him 
+ for an all-vinyl selection of funk\, boogie\, disco\, and italo. No cover
+ \, no requests\, no creeps. Just good momentum on the floor.
+END:VEVENT
+END:VCALENDAR

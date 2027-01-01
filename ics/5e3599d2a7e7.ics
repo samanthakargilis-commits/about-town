@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5e3599d2a7e7@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270123T120000
+DTEND;TZID=America/Los_Angeles:20270123T133000
+SUMMARY:CONTEMPLATIVE SYSTEMS presented by tiat and bitforms gallery: Arti
+ st Talks
+LOCATION:tiat\, tiat\, 151 Powell St\, San Francisco\, CA 94102\, USA\, Sa
+ n Francisco
+URL:https://luma.com/contemplative
+DESCRIPTION:Meditation + Art\nhttps://luma.com/contemplative\n\nJoin us fo
+ r a special lineup of artists talks from Jim Campbell\, Scott Snibbe\, an
+ d Ahna Girshick on their works in Contemplative Systems. With opening rem
+ arks from Steven Sacks of bitforms gallery. 12:00 PM doors 12:15 Talks Co
+ ntemplative Systems Presented by bitforms gallery and TIAT\, Contemplativ
+ e Systems brings together Jim Campbell\, Scott Snibbe\, and Ahna Girshick
+  to explore how images become 
+END:VEVENT
+END:VCALENDAR

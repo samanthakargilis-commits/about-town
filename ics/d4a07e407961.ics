@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d4a07e407961@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270217T190000
+DTEND;TZID=America/Los_Angeles:20270217T200000
+SUMMARY:Robin Sharma
+LOCATION:Kepler's Books\, 1010 El Camino Real Menlo Park\, CA\, 94025\, Me
+ nlo Park
+URL:https://www.keplers.org/upcoming-events-internal/sharma
+DESCRIPTION:Reading + Discourse · Menlo Park\nhttps://www.keplers.org/upc
+ oming-events-internal/sharma\n\nThe #1 bestselling author of The Monk Who
+  Sold His Ferrari joins us to talk about The Robot and the Gardener: Bein
+ g Fully Human in an Artificial Age: A Parable\, his profoundly moving sto
+ ry about becoming fully human in our technology-filled\, status-driven wo
+ rld.
+END:VEVENT
+END:VCALENDAR

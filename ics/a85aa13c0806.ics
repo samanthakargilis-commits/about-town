@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a85aa13c0806@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270127T190000
+DTEND;TZID=America/Los_Angeles:20270127T210000
+SUMMARY:What Happens in Your Brain When You Zone Out? The Neuroscience of 
+ Attention
+LOCATION:473A Haight St\, 473A Haight St\, San Francisco\, CA 94117\, USA\
+ , San Francisco
+URL:https://luma.com/o8byiep0
+DESCRIPTION:Reading + Discourse\nhttps://luma.com/o8byiep0\n\n🧠 You've 
+ been zoning out while reading this sentence. Probably more than once. Mos
+ t of us know the feeling of drifting off mid-page or mid-conversation\, b
+ ut few realize how often it happens. Attention lapses are estimated to ea
+ t up anywhere from 20 to 80 percent of the time we spend reading or liste
+ ning. In this lecture\, Dr. Megan Boudewyn\, Associate Professor of Psych
+ ology at the University of Ca
+END:VEVENT
+END:VCALENDAR

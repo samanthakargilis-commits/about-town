@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e61498e26559@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270116T170000
+DTEND;TZID=America/Los_Angeles:20270116T180000
+SUMMARY:SF Art Week: Gabriela Silva Myers-Lipton | Signals Carried
+LOCATION:tiat\, tiat\, 151 Powell St\, San Francisco\, CA 94102\, USA\, Sa
+ n Francisco
+URL:https://luma.com/signalscarried
+DESCRIPTION:Art + Theatre\nhttps://luma.com/signalscarried\n\nFor SF Art W
+ eek\, we're pleased to present an artist talk with Gabriela Silva Myers-L
+ ipton for her first solo show\, Signals Carried at TIAT. About the Artist
+  Gabriela Silva Myers-Lipton (b. 2001\, San Jose) is a painter based in S
+ an Francisco. Her practice is rooted in a fascination with the body’s i
+ nternal systems and their ability to route information and energy. Myers-
+ Lipton utilizes pixels as a 
+END:VEVENT
+END:VCALENDAR

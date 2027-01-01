@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d00c0b474baf@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270108T180000
+DTEND;TZID=America/Los_Angeles:20270108T213000
+SUMMARY:The Dollmaker ENCORE Show + Party feat. DJ Clavae
+LOCATION:The Oakland Grove\, The Oakland Grove\, 3630 Telegraph Ave\, Oakl
+ and\, CA 94609\, USA\, Oakland
+URL:https://luma.com/1gq9ar38
+DESCRIPTION:Musical theatre + Singing · Oakland\nhttps://luma.com/1gq9ar3
+ 8\n\nExtended by popular demand! Encore show + post-show party featuring 
+ DJ Clavae! We need volunteers! Grab your free volunteer ticket above\, th
+ en check your email to pick your shift. Thank you! About the show: An obs
+ essive Dollmaker spills his glue\, goes on a fume-induced trip\, and beco
+ mes one of his own pull-string dolls. He wanders a handmade world of doll
+ s\, searching for a way back to the family h
+END:VEVENT
+END:VCALENDAR

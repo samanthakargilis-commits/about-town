@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bc0e552afeae@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270214T174500
+DTEND;TZID=America/Los_Angeles:20270214T194500
+SUMMARY:SF Valentine's Day Pillow Fight
+LOCATION:Embarcadero Plaza\, 1 Market St San Francisco\, San Francisco
+URL:https://partiful.com/e/TnyJFi2LDI9qjlnjMvHC
+DESCRIPTION:Weird & unusual\nhttps://partiful.com/e/TnyJFi2LDI9qjlnjMvHC\n
+ \nCome beat your friends with love! The SF Valentine's Day Pillow Fight i
+ s a decades old tradition that is being revived back to its full\, fluffl
+ y glory! Bring your friends\, bring a synthetic pillow (no feathers)\, br
+ ing a costume\, and come get lovingly smacked!! Stretch circle at 5:45\, 
+ countdown for the battle at 6pm sharp! See the article from last year for
+  inspo: https://www.thebolditalic.com/the-
+END:VEVENT
+END:VCALENDAR

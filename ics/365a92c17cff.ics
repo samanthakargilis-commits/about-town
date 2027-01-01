@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:365a92c17cff@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270224T090000
+DTEND;TZID=America/Los_Angeles:20270224T183000
+SUMMARY:PlatformCon Live Day - San Francisco
+LOCATION:Convene 100 Stockton\, Convene 100 Stockton\, 40 O'Farrell St\, S
+ an Francisco\, CA 94108\, USA\, San Francisco
+URL:https://luma.com/platformcon-sf27
+DESCRIPTION:New in your area\nhttps://luma.com/platformcon-sf27\n\nPlatfor
+ mCon is coming to San Francisco! Every year we celebrate platform enginee
+ ring in London\, New York and Sydney. And every time we’re in NYC\, you
+  ask us when are you coming to the West Coast? So here we are\, San Franc
+ isco! With TWO full days of platform engineering in your city in 2027 20+
+  live sessions\, 20+ speakers\, 300+ attendees Day 1: PlatformCon. For pl
+ atform teams building the Agentic E
+END:VEVENT
+END:VCALENDAR

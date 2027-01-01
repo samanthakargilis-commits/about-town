@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:66016be8f587@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Costumed Figure Drawing with Sketchboard
+LOCATION:San Francisco Main Public Library\, 100 Larkin St\, San Francisco
+ \, CA 94102\, San Francisco
+URL:https://sf.funcheap.com/costumed-figure-drawing-sketchboard/
+DESCRIPTION:Art + Reading\nhttps://sf.funcheap.com/costumed-figure-drawing
+ -sketchboard/\n\nCome draw from a live costumed model and get feedback fr
+ om a Sketchboard instructor to improve your drawings. Every skill level a
+ nd style is welcome. We will do very short poses (1-2 minutes)\, then med
+ ium and long poses. Basic materials will be provided. You may also use ..
+ .
+END:VEVENT
+END:VCALENDAR

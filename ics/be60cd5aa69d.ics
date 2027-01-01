@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:be60cd5aa69d@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270130T160000
+DTEND;TZID=America/Los_Angeles:20270130T173000
+SUMMARY:The Improvised Shakespeare Company
+LOCATION:Marines' Memorial Theatre\, 609 Sutter Street\, San Francisco\, C
+ A 94102 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/the-improvised-shakespeare-company-ticket
+ s-2004680920598
+DESCRIPTION:Theatre + Comedy\nhttps://www.eventbrite.com/e/the-improvised-
+ shakespeare-company-tickets-2004680920598\n\nSF Sketchfest: The San Franc
+ isco Comedy Festival presents 3 weeks of non-stop live sketch\, improv\, 
+ stand-up\, podcasts\, reunions\, and more!
+END:VEVENT
+END:VCALENDAR

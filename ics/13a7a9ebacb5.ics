@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:13a7a9ebacb5@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270124T130000
+DTEND;TZID=America/Los_Angeles:20270124T160000
+SUMMARY:Nut Up!
+LOCATION:Dolores Park\, 566 Dolores St San Francisco\, San Francisco
+URL:https://partiful.com/e/srE0z8sRL5LeOmVMrA42
+DESCRIPTION:New in your area\nhttps://partiful.com/e/srE0z8sRL5LeOmVMrA42\
+ n\nFresh off the successes of Citrus Up and Squash Up (and inspired by th
+ e Bean Up)\, we’re kicking off the new year with Nut Up! As Pitbull say
+ s\, aren't we all just squirrels looking for a nut? Let's get nutty!
+END:VEVENT
+END:VCALENDAR

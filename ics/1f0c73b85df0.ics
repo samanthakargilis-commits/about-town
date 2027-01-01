@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1f0c73b85df0@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270106T000000
+DTEND;TZID=America/Los_Angeles:20270106T020000
+SUMMARY:Fog City Jam
+LOCATION:Muddy Waters Cafe\, 521 Valencia at 16th\, San Francisco\, San Fr
+ ancisco
+URL:https://ma.to/event/fog-city-jam-06-jan-2027
+DESCRIPTION:Singing + Writing\nhttps://ma.to/event/fog-city-jam-06-jan-202
+ 7\n\nFog City Jam is a monthly open mic with music and poetry performed b
+ ack to back in one room. It takes place at Muddy Waters Cafe\, 521 Valenc
+ ia at 16th\, on the first Wednesday of every month. Attendees can bring s
+ omething to read or simply listen\; seating is available.
+END:VEVENT
+END:VCALENDAR

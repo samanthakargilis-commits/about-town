@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9314eed085c0@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T210000
+DTEND;TZID=America/Los_Angeles:20270101T230000
+SUMMARY:Music for the Masses
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, San Francisco
+URL:https://ma.to/event/music-for-the-masses-01-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/music-for-the-masses-01-
+ jan-2027\n\nDJ Omar spins all the dark 80s new wave tunes by Depeche Mode
+ \, New Order\, Joy Division\, The Cure\, Sisters Of Mercy\, Bowie\, The S
+ miths\, Nitzer Ebb\, Siouxsie & The Banshees\, Orchestral Manoeuvers In T
+ he Dark\, Duran Duran\, Echo & The Bunnymen\, Front 242 and more. Doors o
+ pen at 9 PM. The event is 21+\, and tickets are available.
+END:VEVENT
+END:VCALENDAR

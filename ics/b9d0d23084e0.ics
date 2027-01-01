@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b9d0d23084e0@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T120000
+DTEND;TZID=America/Los_Angeles:20270102T235900
+SUMMARY:Out of the Fog Vol 1
+LOCATION:Winters\, Pacifica\, Pacifica
+URL:https://ma.to/event/out-of-the-fog-vol-1-02-jan-2027
+DESCRIPTION:Concerts · Pacifica\nhttps://ma.to/event/out-of-the-fog-vol-1
+ -02-jan-2027\n\nOut of the Fog Volume 1 (also known as Fox Fest and Max F
+ ox Bday) is a live music event featuring performances by Televised Corrup
+ tion\, The Creepy Crawlies\, Since We Were Kids\, Hell Bound Pound\, The 
+ Boneless Ones\, N.F.G.\, Step Up\, Guns For Sick Children\, and Violent H
+ andjob. The event also features flash tattoos by Vampiro and DJ sets by R
+ adio Valencia. 21+ only. Event runs from Noon to Midnight.
+END:VEVENT
+END:VCALENDAR

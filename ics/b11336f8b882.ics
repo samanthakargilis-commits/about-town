@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b11336f8b882@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270203T180000
+DTEND;TZID=America/Los_Angeles:20270203T200000
+SUMMARY:Daytona Compute
+LOCATION:Chase Center\, Chase Center\, 1 Warriors Wy\, San Francisco\, CA 
+ 94158\, USA\, San Francisco
+URL:https://luma.com/daytona-compute
+DESCRIPTION:New in your area\nhttps://luma.com/daytona-compute\n\nCOMPUTE 
+ is the conference dedicated to the new infrastructure layer powering AI\,
+  agents\, and the next generation of cloud computing. Bringing together i
+ ndustry leaders\, founders\, and builders shaping the future of AI infras
+ tructure. Announced Speakers Ivan Burazin — Co-founder & CEO of Daytona
+  Patrick Collison — Co-founder & CEO of Stripe Andrew Feldman\, Co-foun
+ der & CEO of Cerebras Olivier Pomel 
+END:VEVENT
+END:VCALENDAR

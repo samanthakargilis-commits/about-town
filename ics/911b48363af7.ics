@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:911b48363af7@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270108T170000
+DTEND;TZID=America/Los_Angeles:20270108T200000
+SUMMARY:In the Mix at The Faight
+LOCATION:The Faight\, 475 Haight St San Francisco\, San Francisco
+URL:https://partiful.com/e/81u9ReKJEWITnFqpC7I3
+DESCRIPTION:Concerts\nhttps://partiful.com/e/81u9ReKJEWITnFqpC7I3\n\nAncho
+ r's In the Mix is a free evening of live music at The Faight in the Lower
+  Haight\, with sets by April Day and The Phases Live\, Nafeesisboujee\, A
+ mrutha\, RPC\, and Sayam. It is a small-room show built around discovery\
+ , so come ready to hear someone new. Admission is free for approved guest
+ s\, Friday\, January 8\, from 5:00 to 8:00 PM at 475 Haight Street. RSVP 
+ in advance through Luma\; each guest is 
+END:VEVENT
+END:VCALENDAR

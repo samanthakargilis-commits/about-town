@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:42008ddd3d14@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T214500
+DTEND;TZID=America/Los_Angeles:20270102T020000
+SUMMARY:New Year's R&B & Bay Area Hip-Hop
+LOCATION:ZOË BAR\, 579 Howard St\, San Francisco\, San Francisco
+URL:https://ma.to/event/new-years-day-agila-kymi-jerkz-01-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/new-years-day-agila-kymi
+ -jerkz-01-jan-2027\n\nBack 2 The Booth presents a New Year's night of R&B
+  and Bay Area hip-hop at ZOË BAR in San Francisco\, featuring performanc
+ es by AGILA\, KYMI and JERKZ. MAK and DAY DAY will host the event. The al
+ bum release performance is at 11:30 PM. The event runs from 9:45 PM to 2 
+ AM. Admission is 21 and older.
+END:VEVENT
+END:VCALENDAR

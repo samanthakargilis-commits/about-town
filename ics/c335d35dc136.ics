@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c335d35dc136@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270130T163000
+DTEND;TZID=America/Los_Angeles:20270130T210000
+SUMMARY:For Public - 2027年 第72回 北加日本商工会議所(JCCNC)
+ 新年会/ JCCNC 72nd New Year's Party
+LOCATION:The Westin St. Francis San Francisco on Union Square\, 335 Powell
+  Street\, San Francisco\, CA 94102 San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/for-public-2027-72-jccnc-jccnc-72nd-new-y
+ ears-party-tickets-2005170570153
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/for-public-2027
+ -72-jccnc-jccnc-72nd-new-years-party-tickets-2005170570153\n\nJoin us as 
+ we celebrate the start of 2027 at JCCNC's largest annual event.
+END:VEVENT
+END:VCALENDAR

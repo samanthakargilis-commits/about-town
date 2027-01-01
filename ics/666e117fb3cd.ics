@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:666e117fb3cd@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270127T180000
+DTEND;TZID=America/Los_Angeles:20270127T200000
+SUMMARY:“Holofiction”: Free Wordless Film Montage of 3\,000+ Works
+LOCATION:Goethe-Institut San Francisco\, 657 Howard Street San Francisco\,
+  CA 94105
+URL:https://sf.funcheap.com/holofiction-free-wordless-film-montage-3000-wo
+ rks-sf/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/holofiction-free-wor
+ dless-film-montage-3000-works-sf/\n\nOn January 27\, 1945\, Auschwitz-Bir
+ kenau was liberated. 82 years later\, on International Holocaust Remembra
+ nce Day\, the Goethe-Institut San Francisco presents Holofiction\, a film
+  about how cinema has shaped the way we picture the Holocaust. From 1938 
+ to today\, thousands of fictional films and TV series have ...
+END:VEVENT
+END:VCALENDAR

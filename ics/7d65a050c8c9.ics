@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7d65a050c8c9@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270109T100000
+DTEND;TZID=America/Los_Angeles:20270109T120000
+SUMMARY:Teen Improv Classes
+LOCATION:All Out Comedy Theater-Improv Classes and Comedy Shows\, 2550 Tel
+ egraph Ave\, Oakland\, CA 94612\, USA\, Oakland\, CA Oakland\, Oakland
+URL:https://www.meetup.com/east-bay-improv-theater-classes/events/31801066
+ 4/
+DESCRIPTION:Comedy + Theatre · Oakland\nhttps://www.meetup.com/east-bay-i
+ mprov-theater-classes/events/318010664/\n\n## **Teen Improv Classes(Ages 
+ 13-17) - 6 Week Session** [REGISTER HERE](https://events.humanitix.com/te
+ en-improv-ages-13-17-y7kq82zm) Learn the joy of improv in a fun and suppo
+ rtive space. All our exercises are tailored to support the theory of impr
+ ov\, YES\, And! Your choice is right\, and as a group we will support it.
+  Using silly games you will learn how to listen to others with empathy\, 
+ use your 
+END:VEVENT
+END:VCALENDAR

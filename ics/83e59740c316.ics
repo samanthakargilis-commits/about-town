@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:83e59740c316@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:SF’s Newest 95-Foot-Tall Light Show Debuts
+LOCATION:SoMa
+URL:https://sf.funcheap.com/city-guide/san-francisco-january-festivals-str
+ eet-fairs/
+DESCRIPTION:Museum exhibits + Art · Featured on Funcheap · SoMa\nhttps:/
+ /sf.funcheap.com/city-guide/san-francisco-january-festivals-street-fairs/
+ \n\nJanuary 16-April 16\, 2027 – SoMa – FREE – Yerba Buena Illumina
+ ted debuts a new digital artwork by Anna Luisa Petrisko\, projected night
+ ly onto the 95-foot-tall facade of the historic Humboldt Bank Building on
+  Market Street. Part of a year-round public art series featuring rotating
+  installations curated by SFMOMA\, YBCA and MoAD.
+END:VEVENT
+END:VCALENDAR

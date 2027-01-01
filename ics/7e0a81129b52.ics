@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7e0a81129b52@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270114T183000
+DTEND;TZID=America/Los_Angeles:20270114T213000
+SUMMARY:141st SF Hardware Meetup | CES in SF @ Studio 45
+LOCATION:San Francisco\, CA\, San Francisco
+URL:https://luma.com/qjhi4bbw
+DESCRIPTION:Thursday evening\nhttps://luma.com/qjhi4bbw\n\nCome join for a
+  CES in SF to kickoff the year! With so many founders coming through the 
+ city\, we love hosting an evening of demos. Bring hardware demos! Thank y
+ ou to our sponsor! Flux helps you build working hardware. Its AI takes yo
+ u end to end\, from idea to schematic\, routed PCB\, and enclosure\, all 
+ in the browser\, so you can go from concept to a manufacturable prototype
+  faster. Thank you to our 
+END:VEVENT
+END:VCALENDAR

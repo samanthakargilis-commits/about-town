@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f02f101af316@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270106T193000
+DTEND;TZID=America/Los_Angeles:20270106T213000
+SUMMARY:Chan is Missing
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+URL:https://ticketing.uswest.veezi.com/purchase/20853?siteToken=d2atbcege5
+ knqsavntt91g1250
+DESCRIPTION:New in your area\nhttps://ticketing.uswest.veezi.com/purchase/
+ 20853?siteToken=d2atbcege5knqsavntt91g1250\n\nChan Is Missing\, 1982 Dire
+ cted by Wayne Wang ~Criterion Restoration~ Two cabbies search San Francis
+ co’s Chinatown for a mysterious character who has disappeared with thei
+ r $4000. Their quest leads them on a humorous\, if mundane\, journey whic
+ h illuminates the many problems experienced by Chinese-Americans trying t
+ o assimilate into contemporary American society.
+END:VEVENT
+END:VCALENDAR

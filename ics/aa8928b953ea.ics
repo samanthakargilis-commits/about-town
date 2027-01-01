@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aa8928b953ea@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270101T163000
+DTEND;TZID=America/Los_Angeles:20270101T223000
+SUMMARY:San Jose Holiday Lights
+LOCATION:Discovery Meadow\, 330 W San Carlos St\, San Jose\, CA 95110\, Sa
+ n Jose
+URL:https://ma.to/event/san-jose-holiday-lights-01-jan-2027
+DESCRIPTION:Fairs & festivals + Museum exhibits · San Jose\nhttps://ma.to
+ /event/san-jose-holiday-lights-01-jan-2027\n\nSan Jose Holiday Lights is 
+ a walk-through festival of 48 illuminated attractions across six themed z
+ ones at Discovery Meadow. Displays include dinosaurs\, a mermaid\, a gian
+ t laughing Santa\, ice tunnels\, Golden Christmas\, Enchanted Jungle\, Ca
+ lifornia Garden\, Mermaid Current\, Cactus Mirage\, and White Christmas W
+ onderland. Runs nightly 4:30 PM to 10:30 PM\, with last entry at 10 PM\, 
+ rain or shine. Site
+END:VEVENT
+END:VCALENDAR

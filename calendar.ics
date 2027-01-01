@@ -1,0 +1,946 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:About Town
+X-WR-CALDESC:One idea a day\, picked for you
+X-WR-TIMEZONE:America/Los_Angeles
+X-APPLE-CALENDAR-COLOR:#8E8E93
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e44befefa6f1@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270101T190000
+DTEND;TZID=America/Los_Angeles:20270101T210000
+SUMMARY:Top 9 NYE Picks in the Bay Area
+LOCATION:
+DESCRIPTION:The spectacular\, the free\, and the nights you will actually 
+ remember. FREE SF Fireworks at Midnight Midnight\, Ferry Building / Pier 
+ 14 The classic SF midnight\, free from the Embarcadero. FREE 7P Free 7pm 
+ Comedy at The Function 7pm\, 1414 Market St. Start free\, laugh early\, s
+ till make midnight anywhere. FREE 15+ No Cover Bars All night\, SF + Oakl
+ and Skip the cover charge\, DJs and toasts included. FREE Free Rides Home
+  8pm-5am\, Bay Area Muni\, AC Transit\, Caltrain and VTA free\, BART late
+  trains.\n\nTickets / RSVP: https://sf.funcheap.com/city-guide/1653192/\n
+ \nCraft + Comedy · Featured on Funcheap · free
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:db8df990ef71@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270102T140000
+DTEND;TZID=America/Los_Angeles:20270102T160000
+SUMMARY:Strings of Tomorrow: Free Youth Guzheng Concert at Great Star Thea
+ ter
+LOCATION:The Great Star Theater\, 636 Jackson St\, San Francisco\, CA 9413
+ 3\, San Francisco
+DESCRIPTION:Young students of guzheng educator Fang Yi share traditional C
+ hinese music on the guzheng\, a plucked zither\, in this free community c
+ oncert. Presented by Great Star Theater\n\nTickets / RSVP: https://sf.fun
+ cheap.com/strings-tomorrow-free-youth-guzheng-concert-great-star-theater-
+ sf/\n\nTheatre + Concerts · free · 2.3 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="The Great
+  Star Theater":geo:37.79636,-122.4058
+END:VEVENT
+BEGIN:VEVENT
+UID:7a753375b681@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270103T170000
+DTEND;TZID=America/Los_Angeles:20270103T200000
+SUMMARY:tinker nights ⟡ hardware hacking & playful experimentation
+LOCATION:Museum of Art and Digital Entertainment - (MADE)\, Museum of Art 
+ and Digital Entertainment - (MADE)\, 921 Washington St\, Oakland\, CA 946
+ 07\, USA\, Oakland
+DESCRIPTION:come take things apart\, put things together\, and dream up ne
+ w ways to play ⟡ tinker nights is an open gathering for artists\, maker
+ s\, designers\, and curious minds interested in experimenting with hardwa
+ re\, interactive systems\, and unusual ways of playing. learn to solder\,
+  mess around with circuits\, experiment with new technologies\, and explo
+ re the MADE’s huge collection of historical game hardware.\n\nTickets /
+  RSVP: https://luma.com/2fuw2vph\n\nCraft + Theatre · Oakland · free ·
+  9.5 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Museum of
+  Art and Digital Entertainment - (MADE)":geo:37.80199,-122.27436
+END:VEVENT
+BEGIN:VEVENT
+UID:f2b927c990ff@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270104T183000
+DTEND;TZID=America/Los_Angeles:20270104T203000
+SUMMARY:Shut Up and Write - In-person at Sana'a Cafe! - Monday Nights
+LOCATION:Sana’a cafe\, 199 New Montgomery St\, San Francisco\, CA San Fr
+ ancisco\, San Francisco
+DESCRIPTION:We're getting into our writing groove in person for the first 
+ time since the pandemic. The original Shut Up and Write\, formerly of Cro
+ ssroads Café in SF\, is now at Sana'a Cafe\, 199 New Montgomery Street\,
+  San Francisco\, CA 94105. Join us at our new location at Sana'a Cafe\, w
+ here there is wonderful Yemenite Coffee\, tea\, chai\, ice chocolate\, ot
+ her drinks\, and various tasty pastries to quench your writer's hunger an
+ d thirst while in our session.\n\nTickets / RSVP: https://www.meetup.com/
+ shutupandwritesfo/events/317843755/\n\nWriting + Comedy · 2.6 mi from ho
+ me
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Sana’a 
+ cafe":geo:37.78656,-122.39911
+END:VEVENT
+BEGIN:VEVENT
+UID:07b66d7988d5@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270105T193000
+DTEND;TZID=America/Los_Angeles:20270105T210000
+SUMMARY:January Non-Fiction Book Club: Mother Mary Comes to Me
+LOCATION:ONLINE only\, Menlo Park
+DESCRIPTION:The Non-Fiction Book Club dives into Mother Mary Comes to Me b
+ y Arundhati Roy. The Non-Fiction Book Club starts the reading year with M
+ other Mary Comes to Me by Arundhati Roy. You can order a copy of the book
+  from Kepler’s here . About the Book One of the best-reviewed books of 
+ the year\, a raw and deeply moving memoir that “pulses with compassion 
+ and moral outrage” (The Wall Street Journal) from the legendary author 
+ of The God of Small Things and The Ministry of Utmost Happiness that trac
+ es her…\n\nTickets / RSVP: https://www.keplers.org/upcoming-events-inte
+ rnal/non-fiction-jan-27\n\nReading + Writing · Your reading tastes · Me
+ nlo Park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d9fa23005eb@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270106T173000
+DTEND;TZID=America/Los_Angeles:20270106T181500
+SUMMARY:Free Mutants Concert + 1970s Bay Area Photo Exhibit
+LOCATION:San Francisco Main Library\, Koret Auditorium\, 100 Larkin Street
+ \, San Francisco\, CA 94102\, San Francisco
+DESCRIPTION:Legendary San Francisco local band\, MUTANTS\, take the San Fr
+ ancisco Public Library Koret Auditorium stage as part of the opening rece
+ ption of “The Wild\, The Beautiful\, and The Damned” exhibition\, cel
+ ebrating the 1970’s Bay Area music scene through the eyes of photograph
+ er Larry Schorr. Photographs of ...\n\nTickets / RSVP: https://sf.funchea
+ p.com/free-mutants-concert-1970s-bay-area-photo-exhibit-sf-main-library/\
+ n\nMuseum exhibits + Concerts · free · 1.8 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="San Franc
+ isco Main Library, Koret Auditorium":geo:37.77919,-122.41578
+END:VEVENT
+BEGIN:VEVENT
+UID:006192728b79@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Museum of Craft and Design
+LOCATION:
+DESCRIPTION:FREE Every First Thursday Rather than featuring paintings or t
+ raditional sculpture\, the museum showcases other types of artwork that r
+ ange from furniture\, kinetic sculptures\, and jewelry. – 2569 Third St
+ reet\, San Francisco – confirmed 12/27/26 2027 Free First Thursday Date
+ s January 7\, 2027 February 4\, 2027 March 4\, 2027 April 1\, 2027 May 6\
+ , 2027 June 3\, 2027 July 1\, 2027 August 5\, 2027 September 2\, 2027 Oct
+ ober 7\, 2027 November 4\, 2027 December 2\, 2027 *Please note that the m
+ useum may close for…\n\nTickets / RSVP: https://sf.funcheap.com/city-gu
+ ide/monthly-free-museum-days/\n\nCraft + Museum exhibits · Featured on F
+ uncheap · free
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be01fc2006ad@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270108T190000
+DTEND;TZID=America/Los_Angeles:20270108T220000
+SUMMARY:“Rush Hour Comedy Night” w/ SFs Best Black & Asian Comedians (
+ The Function)
+LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA\, San Fran
+ cisco
+DESCRIPTION:Welcome to ‘Rush Hour Comedy Night’ where laughter knows n
+ o bounds and cultural collisions are the name of the game. Join our dynam
+ ic duo of black and Asian comedians as they embark on a whirlwind adventu
+ re through the streets of humor\, weaving together their diverse backgrou
+ nds and ...\n\nTickets / RSVP: https://sf.funcheap.com/rush-hour-comedy-n
+ ight-w-sfs-best-black-asian-comedians-the-function-149/\n\nComedy + Craft
+  · free · 1.8 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="The Funct
+ ion":geo:37.77627,-122.4182
+END:VEVENT
+BEGIN:VEVENT
+UID:9869473b82f2@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270109T130000
+DTEND;TZID=America/Los_Angeles:20270109T210000
+SUMMARY:1080 Gallery Presents: Alex Ehmer Solo Exhibition
+LOCATION:1080 23rd Ave\, 1080 23rd Ave Oakland\, Oakland
+DESCRIPTION:We’re happy to announce our first ever solo show: “You can
+  only think of Halloween” by Alex Ehmer\, opening January 9\, 2027. @wa
+ xxplay @the1080gallery Alex Ehmer (b. SF) is a mixed-media artist working
+  with latex\, wax\, clay and discarded materials. Drawing on the readymad
+ e and on psychological and medical frameworks\, her work explores memory\
+ , repair and recovery through objects that evoke both care and damage\, a
+ nd it often invites the viewer to take part.\n\nTickets / RSVP: https://p
+ artiful.com/e/GWO5rNmRe7jEkgYlzSgC\n\nMuseum exhibits + Art · Oakland ·
+  free · 11.5 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="1080 23rd
+  Ave":geo:37.78101,-122.23683
+END:VEVENT
+BEGIN:VEVENT
+UID:1a02125d8bd9@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270110T110000
+DTEND;TZID=America/Los_Angeles:20270110T140000
+SUMMARY:“Lindy in the Park” Swing Dance Party (Golden Gate Park)
+LOCATION:JFK Drive Lindy Hop Spot\, JFK Dr. & Music Concourse Dr\, San Fra
+ ncisco\, CA\, San Francisco
+DESCRIPTION:Get ready to swing in Golden Gate Park every sunny Sunday at 
+ “Lindy in the Park\,” a weekly free event near the de Young Museum\, 
+ when the streets of Golden Gate Park are closed to traffic and the dancer
+ s take over. This in person event resumed ...\n\nTickets / RSVP: https://
+ sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-287/
+ \n\nDance nights + Museum exhibits · free · 2.3 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="JFK Drive
+  Lindy Hop Spot":geo:37.76937,-122.48218
+END:VEVENT
+BEGIN:VEVENT
+UID:d919fbe410c2@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Free French Cafe Music Dinner Concert (Scopo Divino)
+LOCATION:Scopo DiVino\, 2800 California Street San Francisco\, California 
+ 94115
+DESCRIPTION:Bistro Moustache plays French Café music\, a style that mixes
+  Manouche\, Gypsy Jazz\, Musette\, Swing\, and that was popular in France
+  before and after the Second World War\, and that is still very much aliv
+ e today. We go from the popular timeless classics (Les Feuilles Mortes\, 
+ ...\n\nTickets / RSVP: https://sf.funcheap.com/free-french-cafe-music-din
+ ner-concert-scopo-divino/\n\nConcerts · A yearly tradition · free · 0.
+ 3 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Scopo DiV
+ ino":geo:37.78815,-122.44079
+END:VEVENT
+BEGIN:VEVENT
+UID:c2d4c2c548dc@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270112T173000
+DTEND;TZID=America/Los_Angeles:20270112T190000
+SUMMARY:Silent Book Club + Reading Resolutions
+LOCATION:Sol Botanica\, 1355 Market St San Francisco\, San Francisco
+DESCRIPTION:Read and discuss books at Sol Botanica. Bring your current rea
+ d\, grab some food and a drink and connect with fellow book lovers. 📚 
+ New Year\, New Reads! Start the year with a reading resolution. Share a r
+ eading goal for 2027\, whether it's reading more\, exploring a new genre\
+ , tackling your TBR pile or discovering new authors. Get inspired by fell
+ ow readers and start the year with a fresh stack of books! At Silent Book
+  Club\, there's no assigned reading.\n\nTickets / RSVP: https://partiful.
+ com/e/8ZOfeA0lSJO07OujR43r\n\nReading + Comedy · free · 1.8 mi from hom
+ e
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Sol Botan
+ ica":geo:37.77654,-122.41681
+END:VEVENT
+BEGIN:VEVENT
+UID:e1d78f5e8e74@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Free Admission Day at Yerba Buena Center for the Arts (YBCA)
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission Street San Francisc
+ o\, CA 94103
+DESCRIPTION:Opened to the public in 1993\, YBCA was founded as the cultura
+ l anchor of San Francisco’s Yerba Buena Gardens neighborhood. Our work 
+ spans the realms of contemporary art\, performance\, film\, civic engagem
+ ent\, and public life. Centering artists as essential to social and cultu
+ ral movement\, YBCA ...\n\nTickets / RSVP: https://sf.funcheap.com/free-a
+ dmission-day-at-yerba-buena-center-for-the-arts-ybca-170/\n\nMuseum exhib
+ its + Art · free · 2.4 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Yerba Bue
+ na Center for the Arts":geo:37.78623,-122.40219
+END:VEVENT
+BEGIN:VEVENT
+UID:5ff880da6be2@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270114T210000
+DTEND;TZID=America/Los_Angeles:20270115T020000
+SUMMARY:Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots
+LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA\, San Fran
+ cisco
+DESCRIPTION:Sing all night. 1000+ songs. Crazy Hour $3 shots every hour! 
+ 🎤 CRAZY KARAOKE THURSDAYS AT THE FUNCTION Thursdays | 9PM until close 
+ Grab the mic and sing your heart out at San Francisco’s newest karaoke 
+ night. Free with RSVP – 21+ Whether you’re a ...\n\nTickets / RSVP: h
+ ttps://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-
+ shots-sf-15/\n\nSinging · Thursday evening · free · 1.8 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="The Funct
+ ion":geo:37.77627,-122.4182
+END:VEVENT
+BEGIN:VEVENT
+UID:a88ec3c776b0@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270115T200000
+DTEND;TZID=America/Los_Angeles:20270115T230000
+SUMMARY:STS9 | Live @ Castro Theatre\, San Francisco
+LOCATION:Castro Theatre\, 429 Castro Street San Francisco\, San Francisco
+DESCRIPTION:STS9 live at Castro Theatre in San Francisco on Friday\, Janua
+ ry 15. 🎶 Electronic · Jam band · Livetronica 🏟️ 1\,400-capacity
+  venue 🎟️ You need a ticket from Ticketmaster to get in. RSVP here t
+ o get a reminder before the show and see who's going.\n\nTickets / RSVP: 
+ https://partiful.com/e/sSYNBAAv8YknNpmzznkm\n\nGay / queer + Theatre · f
+ ree · 2.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Castro Th
+ eatre":geo:37.76199,-122.43475
+END:VEVENT
+BEGIN:VEVENT
+UID:51f3ee7e50c9@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270116T103000
+DTEND;TZID=America/Los_Angeles:20270116T120000
+SUMMARY:Free 2027 MLK Jr. Celebration w/ Youth Poetry Slam (San Leandro)
+LOCATION:Marina Community Center\, 15301 Wicks Boulevard\, San Leandro\, C
+ A\, San Leandro
+DESCRIPTION:Celebrate Dr. Martin Luther King\, Jr.’s legacy with live en
+ tertainment\, crafts\, and inspiring performances. San Leandro students i
+ n grades 3–12 are encouraged to participate in the Oratorical Festival 
+ and Poetry Slam. Join us to honor Dr. King’s vision and be inspired by 
+ the powerful voices ...\n\nTickets / RSVP: https://sf.funcheap.com/free-2
+ 027-mlk-jr-celebration-youth-poetry-slam-san-leandro/\n\nWriting + Fairs 
+ & festivals · A yearly tradition · San Leandro · free · 17.1 mi from 
+ home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Marina Co
+ mmunity Center":geo:37.68599,-122.16184
+END:VEVENT
+BEGIN:VEVENT
+UID:6314ab67d179@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Artist & Curator Talk: Rael San Fratello
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
+ , CA\, San Francisco
+DESCRIPTION:Join us for a talk with Ronald Rael and Virginia San Fratello\
+ , founders of the acclaimed design studio Rael San Fratello and the artis
+ ts featured in “Rael San Fratello: Prototypes and Provocations.” Foll
+ owing the talk\, exhibition curator René Morales will moderate a convers
+ ation with Rael and ...\n\nTickets / RSVP: https://sf.funcheap.com/artist
+ -curator-talk-rael-san-fratello/\n\nArt + Discourse · free · 2.4 mi fro
+ m home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Yerba Bue
+ na Center for the Arts":geo:37.78623,-122.40219
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4fee896dd4@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270118T190000
+DTEND;TZID=America/Los_Angeles:20270118T210000
+SUMMARY:“Lift Every Voice” Free MLK Day Gospel/Blues Concert at SF’s
+  Castro Theatre (2027)
+LOCATION:Castro Theatre\, 429 Castro St.\, San Francisco\, CA\, San Franci
+ sco
+DESCRIPTION:San Francisco International Arts Festival presents Lift Every 
+ Voice: A Singer Showcase\, a free MLK Day concert at the Castro Theatre c
+ elebrating Black music traditions including gospel\, blues and jazz. The 
+ program features the Dee Spencer Trio\, guest vocalist and MC Clairdee\, 
+ and 17 community ...\n\nTickets / RSVP: https://sf.funcheap.com/lift-voic
+ e-free-mlk-day-gospelblues-concert-sfs-castro-theatre-2027/\n\nGay / quee
+ r + Theatre · free · 2.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Castro Th
+ eatre":geo:37.76199,-122.43475
+END:VEVENT
+BEGIN:VEVENT
+UID:565c4cb0177c@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270119T210000
+DTEND;TZID=America/Los_Angeles:20270119T230000
+SUMMARY:Karaoke Tuesday
+LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco
+DESCRIPTION:Karaoke Tuesday returns to Neck of the Woods SF! Every Tuesday
+  night! Neck of the Woods 406 Clement St San Francisco\, CA 94118 8pm FRE
+ E Read More\n\nTickets / RSVP: https://www.ticketweb.com/event/karaoke-tu
+ esday-neck-of-the-woods-tickets/14227014?theme=nwoods&REFID=clientsitewp\
+ n\nSinging · free · 1.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Neck of t
+ he Woods":geo:37.78319,-122.46378
+END:VEVENT
+BEGIN:VEVENT
+UID:2ece55b9e8c3@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Free Art Workshop: Reimagined Landscape Collage
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
+ , CA\, San Francisco
+DESCRIPTION:Create art inspired by our programming at this drop-in art wor
+ kshop! All ages welcome\, all materials provided. Participants will reima
+ gine spaces and possibilities for an ideal future through markmaking and 
+ collage\, exploring both additive and reductive processes.\n\nTickets / R
+ SVP: https://sf.funcheap.com/free-art-workshop-reimagined-landscape-colla
+ ge/\n\nCraft + Art · free · 2.4 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Yerba Bue
+ na Center for the Arts":geo:37.78623,-122.40219
+END:VEVENT
+BEGIN:VEVENT
+UID:894cd06dc7e6@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Abiogenesis Artist Talk
+LOCATION:Heron Arts\, 7 Heron St\, San Francisco\, CA\, San Francisco
+DESCRIPTION:Hear directly from artists Philip Beesley & Casey Curran! Join
+  us January 21 for a compelling artist walk through of Abiogenesis\, a du
+ o exhibition featuring Philip Beesley and Casey Curran. Abiogenesis bring
+ s together the work of Philip Beesley and Casey Curran around an elusive 
+ phenomenon: the emergence ...\n\nTickets / RSVP: https://sf.funcheap.com/
+ abiogenesis-artist-talk/\n\nArt + Discourse · free · 2.3 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Heron Art
+ s":geo:37.7746,-122.40832
+END:VEVENT
+BEGIN:VEVENT
+UID:a0166cca65e6@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270122T190000
+DTEND;TZID=America/Los_Angeles:20270122T220000
+SUMMARY:“Rush Hour Comedy Night” w/ SFs Best Black & Asian Comedians (
+ The Function)
+LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA\, San Fran
+ cisco
+DESCRIPTION:Welcome to ‘Rush Hour Comedy Night’ where laughter knows n
+ o bounds and cultural collisions are the name of the game. Join our dynam
+ ic duo of black and Asian comedians as they embark on a whirlwind adventu
+ re through the streets of humor\, weaving together their diverse backgrou
+ nds and ...\n\nTickets / RSVP: https://sf.funcheap.com/rush-hour-comedy-n
+ ight-w-sfs-best-black-asian-comedians-the-function-151/\n\nComedy + Craft
+  · free · 1.8 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="The Funct
+ ion":geo:37.77627,-122.4182
+END:VEVENT
+BEGIN:VEVENT
+UID:e96ab1a62d5a@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270123T120000
+DTEND;TZID=America/Los_Angeles:20270123T170000
+SUMMARY:Richmond Lunar New Year Parade & Night Market
+LOCATION:Balboa St\, Balboa St San Francisco\, San Francisco
+DESCRIPTION:Balboa Street turns into a six-block Lunar New Year celebratio
+ n welcoming the Year of the Goat\, with a Good Luck Parade\, a night mark
+ et of local food vendors and community booths\, and a Magic Street Show t
+ o close the night. It runs Saturday\, January 23\, from 3:00 to 8:00 PM o
+ n Balboa Street\, with the parade from 4:30 to 5:30 PM and the Magic Stre
+ et Show from 6:30 to 7:00 PM. Attendance is free\; food and goods are for
+  sale. This event is not hosted by Partiful.\n\nTickets / RSVP: https://p
+ artiful.com/e/Na2koCQ6jaHw1x3YLcVX\n\nBig Bay Area traditions + Fairs & f
+ estivals · free · 1.6 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Balboa St
+ ":geo:37.77692,-122.47105
+END:VEVENT
+BEGIN:VEVENT
+UID:7176225a134e@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270124T110000
+DTEND;TZID=America/Los_Angeles:20270124T140000
+SUMMARY:“Lindy in the Park” Swing Dance Party (Golden Gate Park)
+LOCATION:JFK Drive Lindy Hop Spot\, JFK Dr. & Music Concourse Dr\, San Fra
+ ncisco\, CA\, San Francisco
+DESCRIPTION:Get ready to swing in Golden Gate Park every sunny Sunday at 
+ “Lindy in the Park\,” a weekly free event near the de Young Museum\, 
+ when the streets of Golden Gate Park are closed to traffic and the dancer
+ s take over. This in person event resumed ...\n\nTickets / RSVP: https://
+ sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-289/
+ \n\nDance nights + Museum exhibits · free · 2.3 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="JFK Drive
+  Lindy Hop Spot":geo:37.76937,-122.48218
+END:VEVENT
+BEGIN:VEVENT
+UID:2ee6f391ee23@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270125T200000
+DTEND;TZID=America/Los_Angeles:20270125T220000
+SUMMARY:“Motown On Mondays” DJ Night (Madrone Art Bar)
+LOCATION:Madrone Art Bar\, 500 Divisadero Street\, San Francisco\, CA 9411
+ 7\, San Francisco
+DESCRIPTION:Every Monday at Madrone\, dance the night away with hosts DJ G
+ ordo Cabeza and guest DJS spinning originals\, exclusive remixes\, and cl
+ ose relatives of your favorite Motown songs during M.O.M. Motown on Monda
+ ys. Motown on Mondays Every Monday | 7 pm to 2 am Madrone ...\n\nTickets 
+ / RSVP: https://sf.funcheap.com/motown-on-mondays-dj-night-madrone-art-ba
+ r-298/\n\nArt · free · 1.1 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Madrone A
+ rt Bar":geo:37.77424,-122.4374
+END:VEVENT
+BEGIN:VEVENT
+UID:2de4427d5de6@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270126T210000
+DTEND;TZID=America/Los_Angeles:20270126T230000
+SUMMARY:Karaoke Tuesday
+LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco
+DESCRIPTION:Karaoke Tuesday returns to Neck of the Woods SF! Every Tuesday
+  night! Neck of the Woods 406 Clement St San Francisco\, CA 94118 8pm FRE
+ E Read More\n\nTickets / RSVP: https://www.ticketweb.com/event/karaoke-tu
+ esday-neck-of-the-woods-tickets/14227694?theme=nwoods&REFID=clientsitewp\
+ n\nSinging · free · 1.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Neck of t
+ he Woods":geo:37.78319,-122.46378
+END:VEVENT
+BEGIN:VEVENT
+UID:7ea80d5815fb@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270127T193000
+DTEND;TZID=America/Los_Angeles:20270127T213000
+SUMMARY:Kirkland: A Signature Parody Musical (A Staged Reading)
+LOCATION:Marines' Memorial Theatre\, 609 Sutter Street\, San Francisco\, C
+ A 94102 San Francisco\, San Francisco
+DESCRIPTION:SF Sketchfest: The San Francisco Comedy Festival presents 3 we
+ eks of non-stop live sketch\, improv\, stand-up\, podcasts\, reunions\, a
+ nd more!\n\nTickets / RSVP: https://www.eventbrite.com/e/kirkland-a-signa
+ ture-parody-musical-a-staged-reading-tickets-2005095974034\n\nMusical the
+ atre + Reading · $32.13 · 2.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Marines' 
+ Memorial Theatre":geo:37.78891,-122.4104
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce9e776ffee@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270128T183000
+DTEND;TZID=America/Los_Angeles:20270128T203000
+SUMMARY:⭐ Book Club: "Funny Story" by Emily Henry
+LOCATION:Burlingame\, Burlingame
+DESCRIPTION:After such serious reads the last couple months\, let's go for
+  a fun rom-com to lighten the mood and kick off the new year! We'll discu
+ ss "Funny Story" which is currently Emily Henry's highest rated book on G
+ oodreads. There are several copies available at the library as well as th
+ e audiobook so it should be easy to get. The location is TBD but will be 
+ in the Burlingame/San Mateo/Foster City area. We'll decide after the Dece
+ mber meeting! Everyone will be waitlisted initially.\n\nTickets / RSVP: h
+ ttps://www.meetup.com/burlingame-san-mateo-20s-30s-40s/events/317857817/\
+ n\n⭐ Emily Henry · Comedy + Reading · Your reading tastes · Thursday
+  evening · Burlingame · 15.5 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Burlingam
+ e, Burlingame":geo:37.5781,-122.34731
+END:VEVENT
+BEGIN:VEVENT
+UID:c29944e94b88@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270129T190000
+DTEND;TZID=America/Los_Angeles:20270129T220000
+SUMMARY:“Rush Hour Comedy Night” w/ SFs Best Black & Asian Comedians (
+ The Function)
+LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA\, San Fran
+ cisco
+DESCRIPTION:Welcome to ‘Rush Hour Comedy Night’ where laughter knows n
+ o bounds and cultural collisions are the name of the game. Join our dynam
+ ic duo of black and Asian comedians as they embark on a whirlwind adventu
+ re through the streets of humor\, weaving together their diverse backgrou
+ nds and ...\n\nTickets / RSVP: https://sf.funcheap.com/rush-hour-comedy-n
+ ight-w-sfs-best-black-asian-comedians-the-function-152/\n\nComedy + Craft
+  · free · 1.8 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="The Funct
+ ion":geo:37.77627,-122.4182
+END:VEVENT
+BEGIN:VEVENT
+UID:271ffacf95ba@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270130T070000
+DTEND;TZID=America/Los_Angeles:20270130T150000
+SUMMARY:Chinatown Flower Market Fair
+LOCATION:Grant Ave\, Grant Ave San Francisco\, San Francisco
+DESCRIPTION:The weekend before Lunar New Year\, Grant Avenue fills with mo
+ re than 120 stalls of blossoms\, potted plants\, mandarin oranges\, candi
+ ed fruit\, and red-and-gold decorations. It is the classic Chinatown lead
+ -up to the holiday\, and free to browse. The fair runs Saturday\, January
+  30\, from 10:00 AM to 6:00 PM and Sunday\, January 31\, from 9:00 AM to 
+ 6:00 PM on Grant Avenue between Clay Street and Broadway. It is an open s
+ treet market\, so just show up. This event is not hosted by Partiful.\n\n
+ Tickets / RSVP: https://partiful.com/e/QVZfcIHuJc5AkDyCpDLE\n\nFairs & fe
+ stivals + Craft · free · 2.2 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Grant Ave
+ ":geo:37.79452,-122.40637
+END:VEVENT
+BEGIN:VEVENT
+UID:148feebfd00b@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270131T120000
+DTEND;TZID=America/Los_Angeles:20270131T140000
+SUMMARY:⭐ January 2027 Bookclub Discussion: The Handmaid’s Tale — Ma
+ rgaret Atwood
+LOCATION:Ghost Town Brewing - West Oakland Brewery & Taproom\, 1960 Adelin
+ e St\, Oakland\, CA 94607\, USA\, Oakland\, CA Oakland\, Oakland
+DESCRIPTION:**Our January Book Has Been Chosen!** 📚 Thanks to everyone 
+ who voted! Our first Books & Brew read of 2027 is: ***The Handmaid’s Ta
+ le — Margaret Atwood*** Grab a copy\, start reading\, and join us for a
+  thought-provoking conversation as we kick off the new year! **About the 
+ Book** In the Republic of Gilead\, a totalitarian regime that has replace
+ d the United States government\, women have been stripped of their rights
+  and assigned rigid roles within society.\n\nTickets / RSVP: https://www.
+ meetup.com/books-brew-oakland/events/317914948/\n\n⭐ Margaret Atwood ·
+  Discourse + Reading · Oakland · 9.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Ghost Tow
+ n Brewing - West Oakland Brewery & Taproom":geo:37.81418,-122.28416
+END:VEVENT
+BEGIN:VEVENT
+UID:10474daef235@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270202T183000
+DTEND;TZID=America/Los_Angeles:20270202T203000
+SUMMARY:⭐ February Book Club: Lost Lambs by by Madeline Cash
+LOCATION:Oakland\, Oakland
+DESCRIPTION:LOCATION TBD - STAY TUNED Decided that after our January book 
+ we could all benefit from a faster-paced read. I hope you all agree. ABOU
+ T THE BOOK **INTERNATIONAL BESTSELLER. One of *The New York Times Book Re
+ view* and *TIME*'s 100 Best Books of 2026\, and Named a Best Book of 2026
+  by the *Los Angeles Times*\, *The Guardian\, Oprah Daily\, USA TODAY\, M
+ arie Claire\, Dazed\, The Economist*\, *British Vogue*\, *The Independent
+  (UK)\, Kirkus\, Lit Hub* and Barnes & Noble.** The Flynn family is comin
+ g undone.\n\nTickets / RSVP: https://www.meetup.com/ladies-books-bites-ex
+ plorers-society/events/318027027/\n\n⭐ Madeline Cash · Reading + Weird
+  & unusual · Oakland · 9.6 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Oakland, 
+ Oakland":geo:37.80446,-122.27136
+END:VEVENT
+BEGIN:VEVENT
+UID:48463ea4f0ef@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:“Safe Words” Comedy & Hot Dogs
+LOCATION:SF\, 398 12th St\, San Francisco\, CA\, San Francisco
+DESCRIPTION:Safe Words is a comedy show at a leather bar that features the
+  talent of nationally touring comics\, to local favorites. Faces from Com
+ edy Central\, Conan\, Reddit & Vice have graced the stage. Even Margaret 
+ Cho (HBO\, 30 Rock) has stopped by. Every first Wednesday\, ...\n\nTicket
+ s / RSVP: https://sf.funcheap.com/safe-words-comedy-hot-dogs-sf-127/\n\nC
+ omedy + Theatre · free · 2.2 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="SF":geo:3
+ 7.76999,-122.41334
+END:VEVENT
+BEGIN:VEVENT
+UID:c9412c96a2a9@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270204T193000
+DTEND;TZID=America/Los_Angeles:20270204T213000
+SUMMARY:Trio Bohémo
+LOCATION:Presidio Theatre\, 99 Moraga Ave\, San Francisco
+DESCRIPTION:Presidio Theatre presents its 2025–2026 season with over 90 
+ performances in theatre\, dance\, music\, and film. View the full lineup 
+ and book tickets today.\n\nTickets / RSVP: https://www.cityboxoffice.com/
+ orderticketsvenue.asp?p=16041\n\nConcerts + A walk from home · Thursday 
+ evening · 1.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Presidio 
+ Theatre":geo:37.79889,-122.46054
+END:VEVENT
+BEGIN:VEVENT
+UID:b6aa14da2e1c@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270205T170000
+DTEND;TZID=America/Los_Angeles:20270205T213000
+SUMMARY:“Oakland First Fridays” Street Festival
+LOCATION:Telegraph & 27th\, Telegraph Ave and 27th St\, Oakland\, CA\, Oak
+ land
+DESCRIPTION:Oakland First Fridays is an immersive art and community experi
+ ence on the first Friday of each month from 5-9:30pm for five huge blocks
+  on Telegraph Avenue between 27th Street & 22nd Street. Photography from 
+ @skyhighoakland via Oakland First Fridays Oakland’s KONO district (Kore
+ atown/Northgate) springs to life ...\n\nTickets / RSVP: https://sf.funche
+ ap.com/oakland-first-fridays-street-festival-88/\n\nFairs & festivals + T
+ heatre · Oakland · free · 9.9 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Telegraph
+  & 27th":geo:37.81625,-122.26789
+END:VEVENT
+BEGIN:VEVENT
+UID:49c87b77d14d@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270206T140000
+DTEND;TZID=America/Los_Angeles:20270206T160000
+SUMMARY:what love gave me
+LOCATION:Manny's\, 3092 16th St San Francisco\, San Francisco
+DESCRIPTION:a cozy\, low-key afternoon to slow down and notice the love in
+  your life. all of it. love isn't only romantic. it's the friend who show
+ s up\, the family who shaped you\, the coworker who believed in you\, the
+  furry friend waiting at the door. come hang out\, make something with yo
+ ur hands\, and give all that love a little attention.\n\nTickets / RSVP: 
+ https://partiful.com/e/v5xsA0nzzgCPmD0Bpko5\n\nMeditation + Spirituality 
+ · free · 2.1 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Manny's":
+ geo:37.76506,-122.42172
+END:VEVENT
+BEGIN:VEVENT
+UID:076a4e55882d@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270208T130000
+DTEND;TZID=America/Los_Angeles:20270208T140000
+SUMMARY:Opera Goes to China: Chinese Culture on the Grand Stage
+LOCATION:JCCSF\, 3200 California Street\, San Francisco
+DESCRIPTION:China has fascinated opera composers for centuries. San Franci
+ sco Opera’s Kip Cranna explores the vivid world of Western operas on Ch
+ inese themes.\n\nTickets / RSVP: https://www.jccsf.org/event/opera-goes-t
+ o-china-chinese-culture-on-the-grand-stage/\n\nTheatre + Concerts · free
+  · 0.1 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="JCCSF":ge
+ o:37.78739,-122.44784
+END:VEVENT
+BEGIN:VEVENT
+UID:6e7839a04d3f@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270209T210000
+DTEND;TZID=America/Los_Angeles:20270209T230000
+SUMMARY:Karaoke Tuesday
+LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco
+DESCRIPTION:Karaoke Tuesday returns to Neck of the Woods SF! Every Tuesday
+  night! Neck of the Woods 406 Clement St San Francisco\, CA 94118 8pm FRE
+ E Read More\n\nTickets / RSVP: https://www.ticketweb.com/event/karaoke-tu
+ esday-neck-of-the-woods-tickets/14227614?theme=nwoods&REFID=clientsitewp\
+ n\nSinging · free · 1.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Neck of t
+ he Woods":geo:37.78319,-122.46378
+END:VEVENT
+BEGIN:VEVENT
+UID:ec51dd0a58a5@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270211T193000
+DTEND;TZID=America/Los_Angeles:20270211T213000
+SUMMARY:Kalani Pe'a & Taimane
+LOCATION:Presidio Theatre\, 99 Moraga Ave\, San Francisco
+DESCRIPTION:Four-time Grammy Award winner Kalani Pe‘a and ukulele virtuo
+ so Taimane unite for a vibrant celebration of Hawaiian artistry. Kalani P
+ e‘a is celebrated for\n\nTickets / RSVP: https://www.presidiotheatre.or
+ g/ticket-path?EventInstanceId=80401&ShowName=kalani-pea-taimane&ShowId=14
+ 3&performance=1\n\nA walk from home + Theatre · Thursday evening · 1.0 
+ mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Presidio 
+ Theatre":geo:37.79889,-122.46054
+END:VEVENT
+BEGIN:VEVENT
+UID:a1e718a836b0@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270212T200000
+DTEND;TZID=America/Los_Angeles:20270212T220000
+SUMMARY:LIVE MUSIC: Olas Perdidas
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+DESCRIPTION:LIVE MUSIC: Olas Perdidas 7:00 PM Doors 8:00 PM Music $27 ADV 
+ / $32 DOOR\n\nTickets / RSVP: https://ticketing.uswest.veezi.com/purchase
+ /20640?siteToken=d2atbcege5knqsavntt91g1250\n\nConcerts · 2.0 mi from ho
+ me
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="4 Star Th
+ eater":geo:37.78234,-122.48293
+END:VEVENT
+BEGIN:VEVENT
+UID:63ed53fb5dcc@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270213T220000
+DTEND;TZID=America/Los_Angeles:20270214T040000
+SUMMARY:TOM & COLLINS
+LOCATION:Halcyon SF\, 314 11th St\, San Francisco\, CA 94103\, USA San Fra
+ ncisco\, San Francisco
+DESCRIPTION:TOM & COLLINS the Mexico City duo known for their genre-defyin
+ g sound drawing international influences blended with Latin flair return 
+ to their SF home! SAGMO + MATONY support the global trailblazers on deck!
+ \n\nTickets / RSVP: https://dice.fm/event/6b1b2b7e87c2070001974a9b\n\nArt
+  · 2.1 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Halcyon S
+ F":geo:37.77146,-122.41392
+END:VEVENT
+BEGIN:VEVENT
+UID:bc0e552afeae@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270214T174500
+DTEND;TZID=America/Los_Angeles:20270214T194500
+SUMMARY:SF Valentine's Day Pillow Fight
+LOCATION:Embarcadero Plaza\, 1 Market St San Francisco\, San Francisco
+DESCRIPTION:Come beat your friends with love! The SF Valentine's Day Pillo
+ w Fight is a decades old tradition that is being revived back to its full
+ \, fluffly glory! Bring your friends\, bring a synthetic pillow (no feath
+ ers)\, bring a costume\, and come get lovingly smacked!! Stretch circle a
+ t 5:45\, countdown for the battle at 6pm sharp! See the article from last
+  year for inspo: https://www.thebolditalic.com/the-boop-that-conquered-sa
+ n-franciscos-valentine-s-day-pillow-fight/ everyone fight at your own ris
+ k!\n\nTickets / RSVP: https://partiful.com/e/TnyJFi2LDI9qjlnjMvHC\n\nWeir
+ d & unusual · free · 2.9 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Embarcade
+ ro Plaza":geo:37.79382,-122.39481
+END:VEVENT
+BEGIN:VEVENT
+UID:89fa3e734a23@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270216T210000
+DTEND;TZID=America/Los_Angeles:20270216T230000
+SUMMARY:Karaoke Tuesday
+LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco
+DESCRIPTION:Karaoke Tuesday returns to Neck of the Woods SF! Every Tuesday
+  night! Neck of the Woods 406 Clement St San Francisco\, CA 94118 8pm FRE
+ E Read More\n\nTickets / RSVP: https://www.ticketweb.com/event/karaoke-tu
+ esday-neck-of-the-woods-tickets/14227284?theme=nwoods&REFID=clientsitewp\
+ n\nSinging · free · 1.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Neck of t
+ he Woods":geo:37.78319,-122.46378
+END:VEVENT
+BEGIN:VEVENT
+UID:599b34e3bd61@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270219T220000
+DTEND;TZID=America/Los_Angeles:20270220T040000
+SUMMARY:ZORZA
+LOCATION:Halcyon SF\, 314 11th St\, San Francisco\, CA 94103\, USA San Fra
+ ncisco\, San Francisco
+DESCRIPTION:ZORZA the Canadian artist blending hard-hitting\, percussive t
+ echno and trance with nostalgic basslines and pop-leaning vocals makes he
+ r SF debut with her Internet Niche Fame Tour! CAT LIU + ELA MENTAL suppor
+ t the DJ and producer shaping the modern wave of hyper-techno\, trance\, 
+ hard dance\, and hyperpop!\n\nTickets / RSVP: https://dice.fm/event/6ae2b
+ ad9be58e90001b117f0\n\nArt · 2.1 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Halcyon S
+ F":geo:37.77146,-122.41392
+END:VEVENT
+BEGIN:VEVENT
+UID:fe1b45900488@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270220T100000
+DTEND;TZID=America/Los_Angeles:20270220T120000
+SUMMARY:SFMOMA
+LOCATION:
+DESCRIPTION:NEW for 2027! SFMOMA is bringing back a regular monthly free a
+ dmission day\, but with a new twist! Bay Area residents can now enjoy FRE
+ E admission on Second Sundays each month\, starting in February 2027. The
+  museum also offers periodic free family and community days\, and everyon
+ e 18 and under gets free admission every day. Plus\, you can explore 45\,
+ 000 square feet of art-filled public spaces without buying a ticket. See 
+ all free admission options .\n\nTickets / RSVP: https://www.sfmoma.org/fr
+ ee-days/\n\nMuseum exhibits + Art · Featured on Funcheap · free
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1fc8cdbf47fa@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270221T130000
+DTEND;TZID=America/Los_Angeles:20270221T150000
+SUMMARY:Improv Jam in Person
+LOCATION:Montclair Presbyterian\, 5701 Thornhill Drive\, Oakland\, CA Oakl
+ and\, Oakland
+DESCRIPTION:We warm up with improv games\, then do improvised scenes with 
+ various partners. This is a fun and supportive environment open to all. T
+ his jam takes place at Montclair Presbyterian. The church parking lot is 
+ at Grisborne Ave (Western end) and Thornhill Dr. There is street parking 
+ closer to the church entrance. There is no public transportation to Montc
+ lair on Sunday. Message the host to arrange a ride from the 40th St. BART
+  station.\n\nTickets / RSVP: https://www.meetup.com/oaktownimprov/events/
+ 317290037/\n\nComedy + Theatre · Oakland · 13.1 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Montclair
+  Presbyterian":geo:37.83419,-122.213
+END:VEVENT
+BEGIN:VEVENT
+UID:e9c9a40021a2@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270223T210000
+DTEND;TZID=America/Los_Angeles:20270223T230000
+SUMMARY:Karaoke Tuesday
+LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco
+DESCRIPTION:Karaoke Tuesday returns to Neck of the Woods SF! Every Tuesday
+  night! Neck of the Woods 406 Clement St San Francisco\, CA 94118 8pm FRE
+ E Read More\n\nTickets / RSVP: https://www.ticketweb.com/event/karaoke-tu
+ esday-neck-of-the-woods-tickets/14227534?theme=nwoods&REFID=clientsitewp\
+ n\nSinging · free · 1.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Neck of t
+ he Woods":geo:37.78319,-122.46378
+END:VEVENT
+BEGIN:VEVENT
+UID:62ff1b189d41@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Wellness Wednesday: Immersive Yoga with Headphones
+LOCATION:Filoli\, 86 Cañada Rd Woodside\, CA\, Woodside
+DESCRIPTION:Tune out the world and tune into your breath with silent disco
+ -style yoga in the garden.\n\nTickets / RSVP: https://filoli.org/whats-on
+ /events/wellness-wednesday-immersive-yoga-with-headphones/\n\nMeditation 
+ + Theatre · Woodside · 23.2 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="Filoli":g
+ eo:37.46992,-122.31135
+END:VEVENT
+BEGIN:VEVENT
+UID:e6828d6a4d3f@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270227T140000
+DTEND;TZID=America/Los_Angeles:20270227T153000
+SUMMARY:Shrek The Musical for Young Audiences
+LOCATION:The Presidio\, San Francisco
+DESCRIPTION:Presented by the Children’s Theatre Association of San Franc
+ isco\, this delightful musical adventure brings everyone’s favorite ogr
+ e and a colorful cast of fairy-tale characters to the stage. Based on the
+  beloved DreamWorks animated film and Broadway musical\, Shrek The Musica
+ l for Young Audiences celebrates friendship\, individuality and acceptanc
+ e in a fun-filled production for the whole family.\n\nTickets / RSVP: htt
+ ps://presidio.gov/explore/events/shrek-the-musical-for-young-audiences/20
+ 27-02-27/\n\nMusical theatre + Theatre · $15 – $20 · 1.2 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="The Presi
+ dio":geo:37.79879,-122.46458
+END:VEVENT
+BEGIN:VEVENT
+UID:f7b30a25b30a@about-town
+DTSTAMP:20270101T211046Z
+DTSTART;TZID=America/Los_Angeles:20270228T190000
+DTEND;TZID=America/Los_Angeles:20270228T210000
+SUMMARY:LIVE MUSIC: Breathing Room\, Dust Collector & more
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco
+DESCRIPTION:LIVE MUSIC: The Breathing Room Dust Collector Frank Liptak (De
+ but Album Release) Presented by The Long Road Society 6:00 PM Doors 7:00 
+ PM Music $15 ADV / $18 DOOR\n\nTickets / RSVP: https://ticketing.uswest.v
+ eezi.com/purchase/20641?siteToken=d2atbcege5knqsavntt91g1250\n\nConcerts 
+ · 2.0 mi from home
+TRANSP:TRANSPARENT
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-RADIUS=70;X-TITLE="4 Star Th
+ eater":geo:37.78234,-122.48293
+END:VEVENT
+END:VCALENDAR

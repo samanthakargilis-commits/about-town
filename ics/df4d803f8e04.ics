@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:df4d803f8e04@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270107T190000
+DTEND;TZID=America/Los_Angeles:20270107T210000
+SUMMARY:Hispanic Singles & Those Who Love Them
+LOCATION:Rick & Roxy's\, 2131 Lombard St\, San Francisco\, CA 94123\, USA\
+ , San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/iwanttodothatsf/events/317768081/
+DESCRIPTION:Discourse · Thursday evening\nhttps://www.meetup.com/iwanttod
+ othatsf/events/317768081/\n\nWhether you’re Hispanic or simply interest
+ ed in meeting Hispanic singles\, this is a wonderful opportunity to expan
+ d your social circle\, spark new friendships\, and perhaps even meet some
+ one special. **Adult** **Singles of all races and ethnicities are warmly 
+ welcome**. Dress to impress and enjoy an evening of lively conversation a
+ t a lovely restaurant. Our signature FUN Mixer Game makes it effortle
+END:VEVENT
+END:VCALENDAR

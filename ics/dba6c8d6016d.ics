@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dba6c8d6016d@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270130T100000
+DTEND;TZID=America/Los_Angeles:20270130T140000
+SUMMARY:Once Upon a Journal
+LOCATION:The Well\, 1200 N Center St Stockton\, Stockton
+URL:https://partiful.com/e/2FHahSB7II4lveO5zDJZ
+DESCRIPTION:Stockton\nhttps://partiful.com/e/2FHahSB7II4lveO5zDJZ\n\nOnce 
+ Upon a Journal ✨📖🧚. Every journal has a story. Come create yours.
+  Once upon a time... a group of creative souls gathered in a beautiful sp
+ ace to spend an afternoon surrounded by paper\, stories\, and a little bi
+ t of magic. Join us for Once Upon a Journal\, a one-of-a-kind four-hour j
+ ournaling experience in the heart of Stockton! This isn’t just a journa
+ ling event. It’s a chance to slow down\, con
+END:VEVENT
+END:VCALENDAR

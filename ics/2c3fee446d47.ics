@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2c3fee446d47@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T133000
+DTEND;TZID=America/Los_Angeles:20270102T153000
+SUMMARY:CANCELLED .....Say Goodbye to 2026 with a sing-a-long and pot-luck
+LOCATION:Danny's Home\, 975 Kilkenny Way\, Pinole\, CA Pinole\, Pinole
+URL:https://www.meetup.com/neighborhood-acoustic-jam-group/events/31795176
+ 8/
+DESCRIPTION:Pinole\nhttps://www.meetup.com/neighborhood-acoustic-jam-group
+ /events/317951768/\n\nI WILL NEED TO POSTPONE THIS EVENT DUE TO A SORE TH
+ ROAT THAT I JUST CAME DOWN WITH. Apologize for the short notice. It’s a
+ lways nice at this time of year to remember and celebrate the legacy thos
+ e musicians who have passed this year. I would encourage folks to bring a
+  song or two associated with one of these people. Also \, if you have los
+ t someone dear to you this past year\, perhaps you might want
+END:VEVENT
+END:VCALENDAR

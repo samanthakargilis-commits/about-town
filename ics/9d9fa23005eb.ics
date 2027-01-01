@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9d9fa23005eb@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270106T173000
+DTEND;TZID=America/Los_Angeles:20270106T181500
+SUMMARY:Free Mutants Concert + 1970s Bay Area Photo Exhibit
+LOCATION:San Francisco Main Library\, Koret Auditorium\, 100 Larkin Street
+ \, San Francisco\, CA 94102\, San Francisco
+URL:https://sf.funcheap.com/free-mutants-concert-1970s-bay-area-photo-exhi
+ bit-sf-main-library/
+DESCRIPTION:Museum exhibits + Concerts\nhttps://sf.funcheap.com/free-mutan
+ ts-concert-1970s-bay-area-photo-exhibit-sf-main-library/\n\nLegendary San
+  Francisco local band\, MUTANTS\, take the San Francisco Public Library K
+ oret Auditorium stage as part of the opening reception of “The Wild\, T
+ he Beautiful\, and The Damned” exhibition\, celebrating the 1970’s Ba
+ y Area music scene through the eyes of photographer Larry Schorr. Photogr
+ aphs of ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b02c9269ba9d@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270111T190000
+DTEND;TZID=America/Los_Angeles:20270111T220000
+SUMMARY:Eclectic Sessions
+LOCATION:Z Space\, 450 Florida Street\, San Francisco\, CA 94110 San Franc
+ isco\, San Francisco
+URL:https://www.eventbrite.com/e/eclectic-sessions-tickets-2007780652981
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/eclectic-sessio
+ ns-tickets-2007780652981\n\nFor months August\, November and December\, t
+ here will be different readings of new plays and BAR Exam Auditions led b
+ y Dr. Ashford himself!
+END:VEVENT
+END:VCALENDAR

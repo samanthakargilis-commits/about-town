@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ede52f05d399@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270121T150000
+DTEND;TZID=America/Los_Angeles:20270121T180000
+SUMMARY:ATRIUM Art Fair 2027 Opening Reception
+LOCATION:Minnesota Street Project\, 1275 Minnesota St San Francisco\, San 
+ Francisco
+URL:https://partiful.com/e/D8QuDp301Ogrx8LkW2Ul
+DESCRIPTION:Fairs & festivals + Art\nhttps://partiful.com/e/D8QuDp301Ogrx8
+ LkW2Ul\n\nMinnesota Street Project's free Bay Area gallery fair returns f
+ or a second edition during SF Art Week\, with more than 35 Bay Area galle
+ ries across two Dogpatch buildings for MSP's 10th anniversary year. The o
+ pening reception is the night to go. The reception is Thursday\, January 
+ 21\, from 6:00 to 9:00 PM at 1275 Minnesota Street\, and the fair runs th
+ rough Sunday\, January 24\, Friday and Saturday 12:
+END:VEVENT
+END:VCALENDAR

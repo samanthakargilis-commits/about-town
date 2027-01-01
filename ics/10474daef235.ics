@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:10474daef235@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270202T183000
+DTEND;TZID=America/Los_Angeles:20270202T203000
+SUMMARY:February Book Club: Lost Lambs by by Madeline Cash
+LOCATION:Oakland\, Oakland
+URL:https://www.meetup.com/ladies-books-bites-explorers-society/events/318
+ 027027/
+DESCRIPTION:⭐ Madeline Cash · Reading + Weird & unusual · Oakland\nhtt
+ ps://www.meetup.com/ladies-books-bites-explorers-society/events/318027027
+ /\n\nLOCATION TBD - STAY TUNED Decided that after our January book we cou
+ ld all benefit from a faster-paced read. I hope you all agree. ABOUT THE 
+ BOOK **INTERNATIONAL BESTSELLER. One of *The New York Times Book Review* 
+ and *TIME*'s 100 Best Books of 2026\, and Named a Best Book of 2026 by th
+ e *Los Angeles Times*\, *The Guardian\, Oprah Daily\, USA TODAY\, Marie C
+ laire\, Dazed\, The Economist*\, *British Vogue*
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:42d75012ef8c@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T100000
+DTEND;TZID=America/Los_Angeles:20270101T150000
+SUMMARY:2027 “First Day” Hike at Jack London State Park (North Bay)
+LOCATION:Jack London State Historic Park\, 2400 London Ranch Rd\, Glen Ell
+ en\, CA\, Glen Ellen
+URL:https://sf.funcheap.com/13th-annual-day-hike-jack-london-stat-park-nor
+ th-bay/
+DESCRIPTION:A yearly tradition · Glen Ellen\nhttps://sf.funcheap.com/13th
+ -annual-day-hike-jack-london-stat-park-north-bay/\n\nStart 2027 on the ri
+ ght foot with a First Day Hike at Jack London State Historic Park! Join p
+ ark volunteers for a New Year’s Day adventure through Sonoma County’s
+  beautiful landscapes\, with two hikes to choose from depending on your p
+ ace and appetite for a ...
+END:VEVENT
+END:VCALENDAR

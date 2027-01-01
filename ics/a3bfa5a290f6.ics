@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a3bfa5a290f6@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270107T000000
+DTEND;TZID=America/Los_Angeles:20270107T020000
+SUMMARY:19th Annual Reno Latin Dance Fest
+LOCATION:Silver Legacy Resort Casino\, Reno
+URL:https://ma.to/event/reno-latin-dance-fest-2027-07-jan-2027
+DESCRIPTION:Fairs & festivals · Reno\nhttps://ma.to/event/reno-latin-danc
+ e-fest-2027-07-jan-2027\n\nThe 19th Annual Reno Latin Dance Fest runs Jan
+ uary 7-11\, 2027 at the Silver Legacy Resort Casino in Reno. The festival
+  programme includes workshops\, showcases across three stages\, and four 
+ nights of socials and competitions. Featured performers include Inessence
+  Dance Co. (directed by Air Bryon and Samm Stroud)\, From Boston With Lov
+ e\, DJ Rekoh Suave\, and others. Directors Bryon and Samm Stroud wil
+END:VEVENT
+END:VCALENDAR

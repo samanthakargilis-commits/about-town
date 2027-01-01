@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:271ffacf95ba@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270130T070000
+DTEND;TZID=America/Los_Angeles:20270130T150000
+SUMMARY:Chinatown Flower Market Fair
+LOCATION:Grant Ave\, Grant Ave San Francisco\, San Francisco
+URL:https://partiful.com/e/QVZfcIHuJc5AkDyCpDLE
+DESCRIPTION:Fairs & festivals + Craft\nhttps://partiful.com/e/QVZfcIHuJc5A
+ kDyCpDLE\n\nThe weekend before Lunar New Year\, Grant Avenue fills with m
+ ore than 120 stalls of blossoms\, potted plants\, mandarin oranges\, cand
+ ied fruit\, and red-and-gold decorations. It is the classic Chinatown lea
+ d-up to the holiday\, and free to browse. The fair runs Saturday\, Januar
+ y 30\, from 10:00 AM to 6:00 PM and Sunday\, January 31\, from 9:00 AM to
+  6:00 PM on Grant Avenue between Clay Street and Broadway
+END:VEVENT
+END:VCALENDAR

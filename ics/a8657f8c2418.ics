@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a8657f8c2418@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270109T110000
+DTEND;TZID=America/Los_Angeles:20270109T130000
+SUMMARY:Single Lesbian/Bi/Trans/Queer + Dog Speed Dating (48-65 age)
+LOCATION:Headlands Brewing - Berkeley\, 1280 Gilman St\, Berkeley\, CA 947
+ 02\, USA\, Berkeley\, CA Berkeley\, Berkeley
+URL:https://www.meetup.com/together-date-and-friends/events/317929047/
+DESCRIPTION:Gay / queer · Berkeley\nhttps://www.meetup.com/together-date-
+ and-friends/events/317929047/\n\nBring your furry friend and find some ne
+ w people or maybe even a spark at this chill doggy meet-up **🌈🐶**Ar
+ e any LBTQ+ people looking for someone that loves dogs?!? 🐶**🌈** I 
+ am hosting an LBTQ+ Dog Speed Dating (age (Age 48-65) event over at Headl
+ ands Brewing in Berkeley!! 🐕 Whether you're a wonderful dog person\, l
+ ove rescue dogs\, or think all dogs are cute\, then this is a great oppor
+ tunity for yo
+END:VEVENT
+END:VCALENDAR

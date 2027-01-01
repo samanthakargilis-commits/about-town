@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00be2d523e04@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270106T190000
+DTEND;TZID=America/Los_Angeles:20270106T210000
+SUMMARY:Is It a Bit Queer Comedy Open Mic
+LOCATION:Azucar Lounge\, 299 9th St\, San Francisco\, San Francisco
+URL:https://ma.to/event/is-it-a-bit-queer-comedy-open-mic-06-jan-2027
+DESCRIPTION:Comedy + Singing\nhttps://ma.to/event/is-it-a-bit-queer-comedy
+ -open-mic-06-jan-2027\n\nIs It a Bit is a monthly queer comedy open mic h
+ osted by Andre Margatini with special guests\, held on first Wednesdays a
+ t Azucar Lounge. The open mic runs 7–9 pm\, with sign-ups from 6:30 pm 
+ before the show begins.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:70a35f220bb0@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270105T000000
+DTEND;TZID=America/Los_Angeles:20270105T020000
+SUMMARY:Tuesday Salsa Classes in SF
+LOCATION:San Francisco\, San Francisco
+URL:https://ma.to/event/tuesday-salsa-classes-in-sf-05-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/tuesday-salsa-classes-in
+ -sf-05-jan-2027\n\nSalsa dance classes run weekly on Tuesdays in San Fran
+ cisco\, led by @m_zagal27. The new term begins on Tuesday\, January 5\, a
+ nd registration is open.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2b3088d60808@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270109T103000
+DTEND;TZID=America/Los_Angeles:20270109T123000
+SUMMARY:Heartbeat Drums for Healing - South Bay
+LOCATION:Walnut Creek\, Walnut Creek
+URL:https://www.meetup.com/heartbeatdrumsforhealing/events/317925198/
+DESCRIPTION:Musical theatre + Singing · Walnut Creek\nhttps://www.meetup.
+ com/heartbeatdrumsforhealing/events/317925198/\n\n🥁 Heartbeat Drums fo
+ r Healing - South Bay ❤️ Sometimes there are no words. Sometimes we j
+ ust need a way to be together. Grief can be overwhelming\, and the feelin
+ gs surrounding loss and change aren’t always easy to express. Through a
+ ccessible drumming\, percussion\, reflection\, and singing\, we’ll crea
+ te a welcoming space to explore what we’re carrying\, connect with othe
+ rs\, and experience the healing 
+END:VEVENT
+END:VCALENDAR

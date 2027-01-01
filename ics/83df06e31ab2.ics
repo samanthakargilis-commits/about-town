@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:83df06e31ab2@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T120000
+DTEND;TZID=America/Los_Angeles:20270102T143000
+SUMMARY:Weekend Lunch at The Morris
+LOCATION:The Morris Restaurant\, San Francisco
+URL:https://ma.to/event/weekend-lunch-at-the-morris-02-jan-2027
+DESCRIPTION:Comedy\nhttps://ma.to/event/weekend-lunch-at-the-morris-02-jan
+ -2027\n\nThe Morris kicks off the new year with a gathering around the ta
+ ble for a long\, leisurely lunch in true Morris style. The lunch runs fro
+ m 12 to 2:30 PM and features roast chicken from Root Down Farm served wit
+ h golden fries and a rich Madeira mushroom gravy. An array of seasonal ve
+ getables and pâté is also available at the bar. Newcomers to the tradit
+ ion are welcome.
+END:VEVENT
+END:VCALENDAR

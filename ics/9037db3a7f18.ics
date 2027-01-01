@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9037db3a7f18@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:GLBT Historical Society Museum
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/monthly-free-museum-days/
+DESCRIPTION:Gay / queer + Museum exhibits · Featured on Funcheap\nhttps:/
+ /sf.funcheap.com/city-guide/monthly-free-museum-days/\n\nFREE First Wedne
+ sday Located in the heart of San Francisco’s Castro District\, the GLBT
+  Historical Society Museum is the first stand-alone museum of LGBTQ histo
+ ry and culture in the United States. Explore exhibitions celebrating San 
+ Francisco’s rich queer history and the broader LGBTQ movement. Admissio
+ n is free to everyone on the first Wednesday of every month\, thanks to s
+ ponsorship from the Bob R
+END:VEVENT
+END:VCALENDAR

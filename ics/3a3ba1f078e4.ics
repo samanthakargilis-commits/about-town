@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3a3ba1f078e4@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270102T100000
+DTEND;TZID=America/Los_Angeles:20270102T200000
+SUMMARY:San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Final Day
+ )
+LOCATION:The Westin St. Francis\, 335 Powell Street San Francisco\, CA 941
+ 02
+URL:https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-
+ final-day/
+DESCRIPTION:A yearly tradition\nhttps://sf.funcheap.com/san-franciscos-ico
+ nic-12-ft-tall-sugar-castle-final-day/\n\nThe Westin St. Francis’ iconi
+ c Sugar Castle celebrates 21 years of holiday magic in San Francisco. Thi
+ s nearly 12-foot-tall\, 1\,000-pound masterpiece features more than 20 to
+ wers\, 15 illuminated rooms\, and a running train\, bringing a whimsical 
+ French château to life in the heart of the ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:efa0835e5ec7@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270106T193000
+DTEND;TZID=America/Los_Angeles:20270106T213000
+SUMMARY:Learnmore Jonasi Live
+LOCATION:Cobb's Comedy Club\, 915 Columbus Avenue\, San Francisco\, CA\, S
+ an Francisco
+URL:https://ma.to/event/learnmore-jonasi-live-06-jan-2027
+DESCRIPTION:Comedy + Theatre · 2-drink minimum\nhttps://ma.to/event/learn
+ more-jonasi-live-06-jan-2027\n\nLearnmore Jonasi brings his stand-up come
+ dy show\, 'The Village Sent Me'\, to Cobb's Comedy Club in San Francisco.
+  A fresh voice in the comedy scene bringing his unique perspective to the
+  stage. Tickets are available through the link in the artist's bio or at 
+ CobbsComedy.com.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6b79db557c41@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270102T093000
+DTEND;TZID=America/Los_Angeles:20270102T150000
+SUMMARY:New Year’s 2027: SF’s Free Guided Walking Tour Weekend (49 Tou
+ rs)
+LOCATION:All Over San Francisco\, San Francisco\, CA
+URL:https://sf.funcheap.com/new-years-2027-sfs-free-guided-walking-tour-we
+ ekend-49-tours/
+DESCRIPTION:A yearly tradition\nhttps://sf.funcheap.com/new-years-2027-sfs
+ -free-guided-walking-tour-weekend-49-tours/\n\nStart 2027 off by learning
+  all about the city we love. San Francisco City Guides is ringing in the 
+ New Year with free guided walking tours throughout the city. It’s a gre
+ at excuse to get outside\, explore a different neighborhood\, and learn s
+ omething new about ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:812bf78dcee6@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270121T120000
+DTEND;TZID=America/Los_Angeles:20270121T173000
+SUMMARY:Guided Art Walk Tours\, Hosted by Big Art Loop at San Francisco Ar
+ t Week
+LOCATION:Pier 28\, Pier 28\, 28 Bay Trail\, San Francisco\, CA 94105\, USA
+ \, San Francisco
+URL:https://luma.com/uh5gds73
+DESCRIPTION:Art\nhttps://luma.com/uh5gds73\n\nThursday\, January 21 | Tour
+ s at: 12:00 PM\, 2:30 PM\, 4:30 PM Please register for one of the guided 
+ art walk time slots above. Space is limited. Discover San Francisco on a 
+ larger-than-life scale. Join Big Art Loop during San Francisco Art Week f
+ or three free guided art walks where we’ll explore monumental sculpture
+ s\, meet artists and discover the stories behind the extraordinary works 
+ transforming 
+END:VEVENT
+END:VCALENDAR

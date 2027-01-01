@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e450ee65fed0@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270103T110000
+DTEND;TZID=America/Los_Angeles:20270103T130000
+SUMMARY:Learn to Meditate
+LOCATION:Kadampa Meditation Center SF\, 3324 17th St\, San Francisco\, CA 
+ 94110\, USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/meditationinsanfrancisco-org/events/317921198/
+DESCRIPTION:Meditation\nhttps://www.meetup.com/meditationinsanfrancisco-or
+ g/events/317921198/\n\nDiscover how simple and enjoyable meditation can b
+ e. Learn practical techniques to calm the mind\, reduce stress\, and cult
+ ivate a more positive\, balanced outlook. Everyone is welcome. No experie
+ nce necessary. $12\; free for members. Learn more and register: https://w
+ ww.meditateinsanfrancisco.org/products/learn-to-meditate
+END:VEVENT
+END:VCALENDAR

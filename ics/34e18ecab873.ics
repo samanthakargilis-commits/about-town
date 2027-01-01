@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:34e18ecab873@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T090000
+DTEND;TZID=America/Los_Angeles:20270102T140000
+SUMMARY:Brunch Club with Monoclick
+LOCATION:Franko & Friends\, 2055 Union St Ste B\, San Francisco\, CA 94123
+ \, San Francisco
+URL:https://ma.to/event/brunch-club-with-monoclick-02-jan-2027
+DESCRIPTION:Art\nhttps://ma.to/event/brunch-club-with-monoclick-02-jan-202
+ 7\n\nBrunch Club features Monoclick at Franko & Friends on January 2\, 20
+ 27\, from 9am to 2pm. The Saturday session is part of the venue's January
+  Friday and Saturday artist programme.
+END:VEVENT
+END:VCALENDAR

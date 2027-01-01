@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a9042c392801@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Conservatory of Flowers
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/monthly-free-museum-days/
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/month
+ ly-free-museum-days/\n\nFREE First Tuesdays (Everyone) FREE Admission for
+  San Francisco Residents (Every Day with Valid ID) Opened in 1879\, this 
+ beautiful wood-and-glass Victorian greenhouse is the oldest public wood-a
+ nd-glass conservatory in North America. It houses nearly 2\,000 species o
+ f rare\, exotic and endangered plants from more than 50 countries. Admiss
+ ion is free for everyone on the first Tuesday of each month. S
+END:VEVENT
+END:VCALENDAR

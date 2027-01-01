@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:817b83cca2e9@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T000000
+DTEND;TZID=America/Los_Angeles:20270101T020000
+SUMMARY:MEGALOPOLIS Screening + Q&A
+LOCATION:Alamo Drafthouse\, 2550 Mission St\, San Francisco
+URL:https://ma.to/event/megalopolis-screening-qa-01-jan-2027
+DESCRIPTION:Discourse\nhttps://ma.to/event/megalopolis-screening-qa-01-jan
+ -2027\n\nThe Third Annual New Year's Day Celebration presents MEGALOPOLIS
+  on the big screen. The screening features a pre-recorded Q&A with direct
+ or Francis Ford Coppola. The modern American epic is followed by an exclu
+ sive featurette in which director Francis Ford Coppola reflects on the fi
+ lm\, his career\, and ideas for how we might work toward a better society
+ . Tickets are on sale at drafthouse.com.
+END:VEVENT
+END:VCALENDAR

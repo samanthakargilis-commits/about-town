@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5a87ec577ed6@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270109T170000
+DTEND;TZID=America/Los_Angeles:20270109T190000
+SUMMARY:Second Saturday of the Month - Live and In Person #40 -- BLUE BOOK
+ !
+LOCATION:San Francisco\, San Francisco
+URL:https://www.meetup.com/san-francisco-ukulele-meetup/events/317857804/
+DESCRIPTION:Singing + U-pick farms\nhttps://www.meetup.com/san-francisco-u
+ kulele-meetup/events/317857804/\n\nTHIS IS AN IN-PERSON MEETUP! **We cont
+ inue with our rotation of playing from only one of the three Daily Ukulel
+ e Books each month. This month we'll play from the Daily Ukulele -- Leap 
+ Year Edition book (the Blue Book).** If you'd like to play a song that is
+  NOT in the Blue Book\, please let me know in advance so I can post a lin
+ k to the song chart on our meetup page\, and please bring additional cop
+END:VEVENT
+END:VCALENDAR

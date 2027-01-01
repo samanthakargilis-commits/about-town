@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c2325da538ef@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270101T080000
+DTEND;TZID=America/Los_Angeles:20270101T140000
+SUMMARY:Bass Vault: New Years Day – Free Hardstyle\, Hardcore and Hard T
+ echno Party at DNA Lounge
+LOCATION:DNA Lounge\, 375 11th St.\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/bass-vault-years-day-free-hardstyle-hardcore-h
+ ard-techno-party-dna-lounge/
+DESCRIPTION:Fairs & festivals\nhttps://sf.funcheap.com/bass-vault-years-da
+ y-free-hardstyle-hardcore-hard-techno-party-dna-lounge/\n\nStart 2027 at 
+ full speed. Bass Vault takes over DNA Lounge on New Year’s Day morning 
+ with a free hardstyle\, hardcore and hard techno party from 8am to 2pm\, 
+ as part of the Sunrise Street Fest block party on 11th Street. Lineup: Ra
+ wb\, Scorpio\, Fris (birthday ...
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3a0374abd45f@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270109T130000
+DTEND;TZID=America/Los_Angeles:20270109T150000
+SUMMARY:LGBTQ Coffee & Friends at Poesia Cafe
+LOCATION:Poesia Cafe\, 4076 18th St Downstairs\, San Francisco\, CA 94114\
+ , USA\, San Francisco\, CA San Francisco\, San Francisco
+URL:https://www.meetup.com/quietly-queer-meetup-for-lgbtq-introverts-and-a
+ llies/events/317915825/
+DESCRIPTION:Gay / queer\nhttps://www.meetup.com/quietly-queer-meetup-for-l
+ gbtq-introverts-and-allies/events/317915825/\n\nJoin us for our recurring
+ \, relaxed LGBTQ coffee hang on Saturday\, January 9\, from 1PM! Open to 
+ LGBTQ+ adults of all backgrounds\, identities\, and generations. We'll be
+  meeting at Poesia Café in the heart of San Francisco's Castro neighborh
+ ood. **Since we're using the café's space for our gathering\, please be 
+ considerate and plan to purchase at least a beverage.** This is a low-pre
+ ssure\, come-as-you
+END:VEVENT
+END:VCALENDAR

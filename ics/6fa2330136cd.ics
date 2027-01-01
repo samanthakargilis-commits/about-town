@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6fa2330136cd@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270210T183000
+DTEND;TZID=America/Los_Angeles:20270210T220000
+SUMMARY:Casket Cassette/ Dustbowl Champion/ Lovers Peak
+LOCATION:Sunset Village Music Hall\, 4114 Judah Street\, San Francisco\, C
+ alifornia 94122\, United States San Francisco\, San Francisco
+URL:https://dice.fm/event/6b106062ea144900014c557d
+DESCRIPTION:New in your area\nhttps://dice.fm/event/6b106062ea144900014c55
+ 7d\n\nBig Leap Collective Presents: Dusbowl Champion (co-headline) Casket
+  Cassette (co-headline) Lovers Peak Wednesday February 10th 2027 Sunset V
+ illage Music Hall 4114 Judah St San Francisco\, CA 94122 $18 in adv $22 a
+ t the door Doors at 6:30pm ALL AGES
+END:VEVENT
+END:VCALENDAR

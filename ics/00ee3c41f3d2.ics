@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00ee3c41f3d2@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270106T190000
+DTEND;TZID=America/Los_Angeles:20270106T210000
+SUMMARY:Free Live Trivia
+LOCATION:Chief Sullivan's\, 622 Green St\, San Francisco
+URL:https://ma.to/event/free-live-trivia-06-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/free-live-trivia-06-jan-
+ 2027\n\nFree live trivia takes place every Wednesday from 7 to 9 p.m. at 
+ Chief Sullivan's\, 622 Green St near Columbus. Prizes are awarded to the 
+ top teams and for the best team name.
+END:VEVENT
+END:VCALENDAR

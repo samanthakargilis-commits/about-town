@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fe1b45900488@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270220T100000
+DTEND;TZID=America/Los_Angeles:20270220T120000
+SUMMARY:SFMOMA
+LOCATION:
+URL:https://www.sfmoma.org/free-days/
+DESCRIPTION:Museum exhibits + Art · Featured on Funcheap\nhttps://www.sfm
+ oma.org/free-days/\n\nNEW for 2027! SFMOMA is bringing back a regular mon
+ thly free admission day\, but with a new twist! Bay Area residents can no
+ w enjoy FREE admission on Second Sundays each month\, starting in Februar
+ y 2027. The museum also offers periodic free family and community days\, 
+ and everyone 18 and under gets free admission every day. Plus\, you can e
+ xplore 45\,000 square feet of art-filled public spaces without
+END:VEVENT
+END:VCALENDAR

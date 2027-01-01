@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:026d831a188c@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T110000
+DTEND;TZID=America/Los_Angeles:20270102T130000
+SUMMARY:Second Day Bike on Angel Island
+LOCATION:Angel Island State Park\, San Francisco Bay
+URL:https://ma.to/event/second-day-bike-on-angel-island-02-jan-2027
+DESCRIPTION:Animals · San Francisco Bay\nhttps://ma.to/event/second-day-b
+ ike-on-angel-island-02-jan-2027\n\nA guided bike ride circling Angel Isla
+ nd at a leisurely pace along a hilly paved road\, stopping along the way 
+ to hear stories of the island's people\, plants and animals. Participants
+  stop for lunch during the ride. Bring your own bike\, lunch and layers\;
+  youth must wear helmets. The cafe and bike rental will be closed. Tiburo
+ n and San Francisco ferries will be running. To attend\, email with your 
+ na
+END:VEVENT
+END:VCALENDAR

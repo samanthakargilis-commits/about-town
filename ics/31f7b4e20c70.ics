@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:31f7b4e20c70@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270216T150000
+DTEND;TZID=America/Los_Angeles:20270216T170000
+SUMMARY:Film: In Our Own Image—A Story of African American Art
+LOCATION:Presidio Branch Library\, 3150 Sacramento St\, San Francisco
+URL:https://sfpl.org/events/2027/02/16/film-our-own-image-story-african-am
+ erican-art
+DESCRIPTION:Art + Reading\nhttps://sfpl.org/events/2027/02/16/film-our-own
+ -image-story-african-american-art\n\nPreview the upcoming Independent Len
+ s documentary In Our Own Image: A Story of African American Art and parti
+ cipate in a post-screening discussion. In Our Own Image: A Story of Afric
+ an American Art explores African American art—from its roots on Souther
+ n plantations to its place on the world stage—while telling the stories
+  of the artists who create it\, the people who collect it and the era in 
+ whic
+END:VEVENT
+END:VCALENDAR

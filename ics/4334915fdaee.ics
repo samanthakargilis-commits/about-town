@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4334915fdaee@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270109T170000
+DTEND;TZID=America/Los_Angeles:20270109T190000
+SUMMARY:SMUT\, ARANCINI\, and WINE. OH MY!
+LOCATION:The Love Potion Library\, 284 Noe St San Francisco\, San Francisc
+ o
+URL:https://partiful.com/e/QL2BK16FmaksQOGcQhoY
+DESCRIPTION:Reading + Gay / queer · Your reading tastes\nhttps://partiful
+ .com/e/QL2BK16FmaksQOGcQhoY\n\nMAMOUNETTE ARANCINI IS POPPING UP AT THE L
+ OVE POTION LIBRARY ❣️📚 In the spirit of using Mamounette to showca
+ se other small businesses in SF\, we’re partnering with The Love Potion
+  Library in the Castro for an arancini wine night! Romance literature\, w
+ ine tasting and arancini...can you think of a better combo? We sure can
+ ’t. PREORDER ON HOTPLATE BY 1/7 - LINK ABOVE Current Menu Items: 🍷 B
+ ourguignon 
+END:VEVENT
+END:VCALENDAR

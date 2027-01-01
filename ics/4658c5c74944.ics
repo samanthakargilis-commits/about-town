@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4658c5c74944@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270107T170000
+DTEND;TZID=America/Los_Angeles:20270107T220000
+SUMMARY:Scannera Obscura
+LOCATION:111 Minna Gallery\, San Francisco
+URL:https://ma.to/event/scannera-obscura-07-jan-2027
+DESCRIPTION:Art · Thursday evening\nhttps://ma.to/event/scannera-obscura-
+ 07-jan-2027\n\nScannera Obscura is an intimate portrait sitting experienc
+ e developed with Charlotte Sorus. It reuses technology to create portrait
+ s captured line by line\, showing micro-expressions and each subject's en
+ ergy as the image develops. The sittings take place at Mini Minna\, 111 M
+ inna Gallery\, as part of First Thursday. Attendance is free\; a physical
+  print carries a small charge.
+END:VEVENT
+END:VCALENDAR

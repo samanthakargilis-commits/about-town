@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:82c3789c8165@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270108T193000
+DTEND;TZID=America/Los_Angeles:20270108T213000
+SUMMARY:Mini-Meetup: An Evening of Flamenco in Oakland
+LOCATION:Richmond\, Richmond
+URL:https://www.meetup.com/east-bay-over-60-social-club-meetup-group/event
+ s/317555909/
+DESCRIPTION:Richmond\nhttps://www.meetup.com/east-bay-over-60-social-club-
+ meetup-group/events/317555909/\n\nFind Meetup events so you can do more o
+ f what matters to you. Or create your own group and meet people near you 
+ who share your interests.
+END:VEVENT
+END:VCALENDAR

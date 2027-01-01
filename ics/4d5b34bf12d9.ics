@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4d5b34bf12d9@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270106T000000
+DTEND;TZID=America/Los_Angeles:20270106T020000
+SUMMARY:Intuitive Vision Boards
+LOCATION:Case for Making Art Room\, San Francisco
+URL:https://ma.to/event/intuitive-vision-boards-06-jan-2027
+DESCRIPTION:Art\nhttps://ma.to/event/intuitive-vision-boards-06-jan-2027\n
+ \nIntuitive Vision Boards is an in-person mixed-media workshop led by @si
+ mminjoy in the Case for Making Art Room. The workshop begins the new year
+  with intuitive art practices\, and attendees return home with a 2027 vis
+ ion board. It explores different approaches to vision boarding through ex
+ periments designed to move from rational thinking into the creative brain
+ . Participants learn to make meaning o
+END:VEVENT
+END:VCALENDAR

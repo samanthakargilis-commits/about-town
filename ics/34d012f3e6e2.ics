@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:34d012f3e6e2@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270117T170000
+DTEND;TZID=America/Los_Angeles:20270117T190000
+SUMMARY:Creative Games
+LOCATION:The Game Parlour\, 2300 Valdez St Suite B\, Oakland\, CA 94612\, 
+ USA\, Oakland\, CA Oakland\, Oakland
+URL:https://www.meetup.com/queer-fun-fridays/events/317652672/
+DESCRIPTION:Theatre · Oakland\nhttps://www.meetup.com/queer-fun-fridays/e
+ vents/317652672/\n\nDixit\, Telestrations\, or any other game that connec
+ ts to being CREATIVE! This is a second table because our group has grown!
+  Last time we were there there were enough open tables that we could have
+  taken two\, so let's take over two! $7 per person play fee paid directly
+  to Game Parlour. Gluten-free waffles and some seriously strange beverage
+ s available for purchase. Also\, fun is served. Don't hesit
+END:VEVENT
+END:VCALENDAR

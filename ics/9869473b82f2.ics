@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9869473b82f2@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270109T130000
+DTEND;TZID=America/Los_Angeles:20270109T210000
+SUMMARY:1080 Gallery Presents: Alex Ehmer Solo Exhibition
+LOCATION:1080 23rd Ave\, 1080 23rd Ave Oakland\, Oakland
+URL:https://partiful.com/e/GWO5rNmRe7jEkgYlzSgC
+DESCRIPTION:Museum exhibits + Art · Oakland\nhttps://partiful.com/e/GWO5r
+ NmRe7jEkgYlzSgC\n\nWe’re happy to announce our first ever solo show: 
+ “You can only think of Halloween” by Alex Ehmer\, opening January 9\,
+  2027. @waxxplay @the1080gallery Alex Ehmer (b. SF) is a mixed-media arti
+ st working with latex\, wax\, clay and discarded materials. Drawing on th
+ e readymade and on psychological and medical frameworks\, her work explor
+ es memory\, repair and recovery through objects that evoke both care
+END:VEVENT
+END:VCALENDAR

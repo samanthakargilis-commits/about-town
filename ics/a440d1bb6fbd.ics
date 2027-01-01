@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a440d1bb6fbd@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270109T210000
+DTEND;TZID=America/Los_Angeles:20270110T020000
+SUMMARY:NEW CHILLS January 9th 2027
+LOCATION:Lookout\, 3600 16th St San Francisco\, San Francisco
+URL:https://partiful.com/e/Izvpn3Qh4mroudlxLlT2
+DESCRIPTION:Gay / queer + Camp & Halloween\nhttps://partiful.com/e/Izvpn3Q
+ h4mroudlxLlT2\n\nNew Chills at The Lookout Beverly Chills + Newoncé Gaze
+ lle are BACK\, ringing in the new delicious year djing the best electrocl
+ ash\, jersey club\, hyperpop and dancehall all night AND pop up drag show
+ s SF's hottest legendary it-girls give it you again\, as if there’s any
+  other option?
+END:VEVENT
+END:VCALENDAR

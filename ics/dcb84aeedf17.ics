@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dcb84aeedf17@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270105T000000
+DTEND;TZID=America/Los_Angeles:20270105T020000
+SUMMARY:Osechi Ryori Experience
+LOCATION:Nisei\, San Francisco
+URL:https://ma.to/event/osechi-ryori-experience-05-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/osechi-ryori-experience-
+ 05-jan-2027\n\nThe Osechi Ryori Experience is a contemporary Japanese New
+  Year tasting menu at Nisei\, offered January 5–9\, 2027. Rooted in Jap
+ an’s Heian-period seasonal offerings\, the small dishes each carry a wi
+ sh. The progression includes treasures of the sea\, wagyu\, seasonal vege
+ tables\, soba and mochi soup\, and refined sweets. Each dish is crafted w
+ ith intention\, showcasing seasonal ingredients and Japanese c
+END:VEVENT
+END:VCALENDAR

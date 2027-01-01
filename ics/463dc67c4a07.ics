@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:463dc67c4a07@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T140000
+DTEND;TZID=America/Los_Angeles:20270101T200000
+SUMMARY:Into the Night Market
+LOCATION:City Station\, 701 Valencia Street\, San Francisco
+URL:https://ma.to/event/into-the-night-market-01-jan-2027
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/into-the-night-market-0
+ 1-jan-2027\n\nThe market takes place on the first day of 2027 in San Fran
+ cisco's Mission District at City Station\, 701 Valencia Street. Local bus
+ inesses\, live DJs and vintage finds are part of the market\, which runs 
+ from 2 PM to 8 PM.
+END:VEVENT
+END:VCALENDAR

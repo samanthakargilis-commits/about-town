@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1f371ba74a9d@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270101T110000
+DTEND;TZID=America/Los_Angeles:20270101T153000
+SUMMARY:Crumpet Land Holiday Tea
+LOCATION:Haas-Lilienthal House\, San Francisco
+URL:https://ma.to/event/crumpet-land-holiday-tea-01-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/crumpet-land-holiday-tea
+ -01-jan-2027\n\nCrown & Crumpet hosts a whimsical afternoon tea experienc
+ e inside the historic Haas-Lilienthal House. The event features festive d
+ écor\, charming details\, and delightful tea-time treats with a touch of
+  Victorian holiday wonder. Tickets are required and available for advance
+  purchase.
+END:VEVENT
+END:VCALENDAR

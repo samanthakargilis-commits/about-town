@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e935ae0df4a7@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T213000
+DTEND;TZID=America/Los_Angeles:20270101T233000
+SUMMARY:PAUL DURAN DJ Set
+LOCATION:Five Points Cocktail Bar\, 169 W. Santa Clara St.\, Santa Clara
+URL:https://ma.to/event/paul-duran-dj-set-01-jan-2027
+DESCRIPTION:Dance nights · Santa Clara\nhttps://ma.to/event/paul-duran-dj
+ -set-01-jan-2027\n\nPAUL DURAN performs a DJ set at Five Points Cocktail 
+ Bar on New Year's Day. The music starts at 9:30 PM and continues until la
+ st call. The DTSJ cocktail bar is open all weekend long for the New Year.
+END:VEVENT
+END:VCALENDAR

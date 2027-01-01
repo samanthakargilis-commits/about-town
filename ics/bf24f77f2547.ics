@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bf24f77f2547@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270102T160000
+DTEND;TZID=America/Los_Angeles:20270102T190000
+SUMMARY:Madrone x Gamescape: Monthly Game Night 🎲
+LOCATION:Madrone Art Bar\, 500 Divisadero St
+URL:https://partiful.com/e/JuK4Cs4yncJLZSgaXOER
+DESCRIPTION:Reading + Theatre\nhttps://partiful.com/e/JuK4Cs4yncJLZSgaXOER
+ \n\nKick off 2027 at Madrone on Saturday\, January 2nd for our monthly Ga
+ me Night with Gamescape! Skip the post-NYE slump and roll into the new ye
+ ar with a massive library of board games\, great drinks\, and a little fr
+ iendly competition. 🎲🍹 Whether you’re a serious strategist or jus
+ t here to play something fun\, there’ll be something for everyone. The 
+ Gamescape crew will be on hand to help you find a gam
+END:VEVENT
+END:VCALENDAR

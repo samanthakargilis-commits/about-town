@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4e9b00bd7180@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270108T100000
+DTEND;TZID=America/Los_Angeles:20270108T120000
+SUMMARY:No Regular Free Days
+LOCATION:
+URL:https://chsa.org/
+DESCRIPTION:Craft + Museum exhibits · Featured on Funcheap\nhttps://chsa.
+ org/\n\nChinese Historical Society of America (Chinatown\, 965 Clay St.) 
+ – No regular monthly free-admission day. The museum is currently open W
+ ednesday and Saturday\, 10 am-5 pm. Beginning January 8\, 2027\, Friday h
+ ours will be added\, 11 am-4 pm. Check the museum’s website for current
+  admission prices and special free-admission events. – updated 12/27/26
+  American Bookbinders Museum (SoMa\, 355 Clementina St.
+END:VEVENT
+END:VCALENDAR

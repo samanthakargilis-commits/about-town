@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b82b34b35798@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270119T173000
+DTEND;TZID=America/Los_Angeles:20270119T203000
+SUMMARY:Mahjong Learning Night for Beginners @ United Dumplings Bernal Hei
+ ghts
+LOCATION:525 Cortland Ave\, 525 Cortland Avenue\, San Francisco\, CA 94110
+  San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/mahjong-learning-night-for-beginners-unit
+ ed-dumplings-bernal-heights-tickets-2005722116844
+DESCRIPTION:New in your area\nhttps://www.eventbrite.com/e/mahjong-learnin
+ g-night-for-beginners-united-dumplings-bernal-heights-tickets-20057221168
+ 44\n\nLearn Hong Kong style mahjong over dumplings in San Francisco. 1st 
+ and 3rd Tuesdays\, 5:30 to 8:30 PM. No experience needed.
+END:VEVENT
+END:VCALENDAR

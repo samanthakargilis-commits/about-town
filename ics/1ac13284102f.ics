@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1ac13284102f@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270102T091500
+DTEND;TZID=America/Los_Angeles:20270102T111500
+SUMMARY:I stole this itinerary off TikTok: Bagels\, Alaïa\, & Durian Gela
+ to
+LOCATION:Legion of Honor\, 100 34th Ave San Francisco\, San Francisco
+URL:https://partiful.com/e/nEmV252QZz1zVNVOxKo9
+DESCRIPTION:Fairs & festivals + Museum exhibits\nhttps://partiful.com/e/nE
+ mV252QZz1zVNVOxKo9\n\nDirectly inspired by & copying the itinerary from a
+  video in which @willwanderforfood (Tiktok & IG) plays tourist in our fai
+ r city\, here's what's on deck (all timing flexible except for the Alaia 
+ exhibit which requires timed entry) • 9:15 AM – meet for bagels & bev
+ vies at The Laundromat SF & Constance Tea & Matcha • 10:30 AM – Legio
+ n of Honor for Alaïa Exhibit ($35 pp - timed ticket required) • 12
+END:VEVENT
+END:VCALENDAR

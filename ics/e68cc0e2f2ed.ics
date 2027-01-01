@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e68cc0e2f2ed@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T000000
+DTEND;TZID=America/Los_Angeles:20270101T020000
+SUMMARY:Proper NYE: New Year's Day
+LOCATION:Petco Park\, San Francisco
+URL:https://ma.to/event/proper-nye-2027-01-01
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/proper-nye-2027-01-01\n
+ \nProper NYE is a two-day EDM festival at Petco Park\, with New Year's Ev
+ e and New Year's Day editions on 12.31 and 01.01. The announced lineup in
+ cludes Ayybo\, Beltran\, Ben Sterling\, Canary Yellow\, Cassian\, Chris L
+ orenzo\, Clonee\, Kettama\, Josh Baker\, Gorgon City\, Dombresky\, Eli Br
+ own\, Fisher\, Hugel\, Tiga\, Four Tet\, Green Velvet\, Matroda\, INJI\, 
+ Jackie Hollander\, Kaskade\, Klangkuenstler\, Lane 8\, Massan
+END:VEVENT
+END:VCALENDAR

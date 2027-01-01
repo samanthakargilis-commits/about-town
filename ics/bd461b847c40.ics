@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bd461b847c40@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270101T060000
+DTEND;TZID=America/Los_Angeles:20270101T080000
+SUMMARY:Sunrise Street Fest
+LOCATION:11th Street\, 11th Street between Folsom & Harrison\, San Francis
+ co\, CA\, San Francisco
+URL:https://ma.to/event/sunrise-street-fest-2027-01-jan-2027
+DESCRIPTION:Gay / queer + Fairs & festivals\nhttps://ma.to/event/sunrise-s
+ treet-fest-2027-01-jan-2027\n\nThe inaugural Sunrise Street Fest is a fre
+ e\, 21+ indoor-outdoor New Year's Day block party on 11th Street between 
+ Folsom and Harrison in San Francisco\, from 6 AM to 8 PM. The festival fo
+ otprint covers the block with multiple outdoor stages including the Harri
+ son Stage (with the Stamina Takeover from 2pm-8pm) and Folsom Stage\, plu
+ s indoor venues like DNA Lounge\, The Budda\, BuzzWorks\, Butter\, and Be
+END:VEVENT
+END:VCALENDAR

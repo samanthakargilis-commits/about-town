@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:330d02d52585@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270101T080000
+DTEND;TZID=America/Los_Angeles:20270101T140000
+SUMMARY:California Hosts 99+ “First Day Hikes” on New Year’s Day 202
+ 7
+LOCATION:All Over the Bay Area\, SF Bay Area\, California
+URL:https://sf.funcheap.com/california-hosts-50-day-hikes-years-day/
+DESCRIPTION:A yearly tradition\nhttps://sf.funcheap.com/california-hosts-5
+ 0-day-hikes-years-day/\n\nStep into 2027 on the right foot and on the rig
+ ht trail! California State Parks is inviting outdoor enthusiasts to bring
+  their family and friends to the annual First Day Hikes on Friday\, Jan. 
+ 1\, to embrace a healthy start and breath in fresh air. This ...
+END:VEVENT
+END:VCALENDAR

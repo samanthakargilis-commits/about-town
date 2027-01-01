@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f2b5111f6580@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270101T000000
+DTEND;TZID=America/Los_Angeles:20270101T020000
+SUMMARY:Sacha at Redwood Room After Dark
+LOCATION:Redwood Room\, The Clift Royal Sonesta Hotel\, San Francisco\, Sa
+ n Francisco
+URL:https://ma.to/event/sacha-at-redwood-room-after-dark-01-jan-2027
+DESCRIPTION:Museum exhibits + Concerts\nhttps://ma.to/event/sacha-at-redwo
+ od-room-after-dark-01-jan-2027\n\nSacha performs live music celebrating t
+ he timeless elegance of the Great American Songbook and international jaz
+ z at Redwood Room in The Clift Royal Sonesta Hotel. The evening brings to
+ gether culture\, cocktails\, conversation and community\, with dressing u
+ p and a blend of vintage glamour and modern-day elegance. The gathering i
+ s envisioned as an inclusive artistic space where music brings people to
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9392a3cc878c@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270108T213000
+DTEND;TZID=America/Los_Angeles:20270109T003000
+SUMMARY:Night Tales | Live @ Audio SF\, San Francisco
+LOCATION:Audio SF\, 316 11th Street San Francisco\, San Francisco
+URL:https://partiful.com/e/1ZbM2TTO8QVmeRfdnCf2
+DESCRIPTION:New in your area\nhttps://partiful.com/e/1ZbM2TTO8QVmeRfdnCf2\
+ n\nNight Tales live at Audio SF in San Francisco on Friday\, January 8. 
+ 🎶 Electronic 🏟️ 3\,500-capacity venue 🎟️ You need a ticket f
+ rom See Tickets to get in. RSVP here to get a reminder before the show an
+ d see who's going.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:12a10d5a29fd@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270202T193000
+DTEND;TZID=America/Los_Angeles:20270202T210000
+SUMMARY:February Non-Fiction Book Club: Mark Twain by Chernow
+LOCATION:ONLINE only\, Menlo Park
+URL:https://www.keplers.org/upcoming-events-internal/non-fiction-feb-2027
+DESCRIPTION:Reading · Menlo Park\nhttps://www.keplers.org/upcoming-events
+ -internal/non-fiction-feb-2027\n\nJoin us to discuss Mark Twain by Ron Ch
+ ernow. Given the book’s length we will be reading this title across two
+  sessions.
+END:VEVENT
+END:VCALENDAR

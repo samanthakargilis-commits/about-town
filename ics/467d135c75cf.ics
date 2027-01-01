@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:467d135c75cf@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T180000
+DTEND;TZID=America/Los_Angeles:20270101T200000
+SUMMARY:Kara Hermann
+LOCATION:B K Collections\, 342 State St\, Los Altos
+URL:https://www.bandsintown.com/e/109214302?app_id=pkvts0on0m&came_from=28
+ 7&utm_medium=api&utm_source=partner_api&utm_campaign=event
+DESCRIPTION:Concerts · Los Altos\nhttps://www.bandsintown.com/e/109214302
+ ?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&ut
+ m_campaign=event\n\nAn acoustic performance from Bay Area singer-songwrit
+ er Kara Hermann\, blending folk\, blues\, and femme rock.
+END:VEVENT
+END:VCALENDAR

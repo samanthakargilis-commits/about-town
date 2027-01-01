@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:03c1dc881d9b@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T093000
+DTEND;TZID=America/Los_Angeles:20270102T113000
+SUMMARY:Monte Bello Preserve - Trail Maintenance: Bella Vista Trail
+LOCATION:Los Altos
+URL:http://www.openspace.org/events/volunteer-projects/monte-bello-preserv
+ e-trail-maintenance-bella-vista-trail
+DESCRIPTION:Los Altos\nhttp://www.openspace.org/events/volunteer-projects/
+ monte-bello-preserve-trail-maintenance-bella-vista-trail\n\nA trail maint
+ enance volunteer day at Monte Bello Preserve\, focusing on the Bella Vist
+ a Trail.
+END:VEVENT
+END:VCALENDAR

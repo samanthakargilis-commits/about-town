@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b1ecf6106276@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day Family Kayaking: Harbor Seals & an Aircraft Carri
+ er
+LOCATION:Near Encinal Boat Launch\, 1008 Ballena Blvd\, Alameda\, CA 94501
+ \, Alameda
+URL:https://sf.funcheap.com/years-day-family-kayaking-harbor-seals-aircraf
+ t-carrier/
+DESCRIPTION:Alameda\nhttps://sf.funcheap.com/years-day-family-kayaking-har
+ bor-seals-aircraft-carrier/\n\nStart the new year on the water! Family Ad
+ venture Squad leads an easy family paddle in Alameda’s calm\, protected
+  harbor\, all the way around the historic USS Hornet\, a WWII aircraft ca
+ rrier. Kayaking around an aircraft carrier: about 1.5 hours on calm\, pro
+ tected water. No paddling ...
+END:VEVENT
+END:VCALENDAR

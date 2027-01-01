@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e7b9427eb12c@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270109T173000
+DTEND;TZID=America/Los_Angeles:20270109T200000
+SUMMARY:Cupertino Film Festival
+LOCATION:Cupertino Senior Center\, 21251 Stevens Creek Blvd Cupertino\, Cu
+ pertino
+URL:https://partiful.com/e/x6EWp9fG4liqd5ezNV9W
+DESCRIPTION:Fairs & festivals · Cupertino\nhttps://partiful.com/e/x6EWp9f
+ G4liqd5ezNV9W\n\nyooooo we’re back with year 2 of the cupertino film fe
+ stival and we couldn’t be more excited. come join us at the cupertino s
+ enior center reception hall for a night packed with 6 of the bay area’s
+  finest short films. bring your friends\, family\, dates\, and situations
+ hips. extra bonus points for running a ✌️man at the event. happy holi
+ days and see you there 🎄!! warning: some featured films will be p
+END:VEVENT
+END:VCALENDAR

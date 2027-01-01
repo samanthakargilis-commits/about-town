@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d6a25be10788@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270128T190000
+DTEND;TZID=America/Los_Angeles:20270128T210000
+SUMMARY:Re—vision 2026 Launch Party
+LOCATION:Green Apple Books\, 1231 9th Ave San Francisco\, San Francisco
+URL:https://partiful.com/e/sQXuxcummZiUsGZCFboC
+DESCRIPTION:Reading + Writing · Your reading tastes · Thursday evening\n
+ https://partiful.com/e/sQXuxcummZiUsGZCFboC\n\nWhat do a washed-up child 
+ horse psychic\, an immortal snail\, and a retired racehorse have in commo
+ n? They’re all a part of SF’s hottest literary magazine from the Re
+ —vision Writing Club! This year’s magazine theme is Year of the (Troj
+ an) Horse\, where we feature written and illustrated works about horses\,
+  deceit\, and mythology. Our magazine launch party will take place at Gre
+ en Apple Books—so come t
+END:VEVENT
+END:VCALENDAR

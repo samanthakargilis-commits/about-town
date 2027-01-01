@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e96ab1a62d5a@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270123T120000
+DTEND;TZID=America/Los_Angeles:20270123T170000
+SUMMARY:Richmond Lunar New Year Parade & Night Market
+LOCATION:Balboa St\, Balboa St San Francisco\, San Francisco
+URL:https://partiful.com/e/Na2koCQ6jaHw1x3YLcVX
+DESCRIPTION:Big Bay Area traditions + Fairs & festivals\nhttps://partiful.
+ com/e/Na2koCQ6jaHw1x3YLcVX\n\nBalboa Street turns into a six-block Lunar 
+ New Year celebration welcoming the Year of the Goat\, with a Good Luck Pa
+ rade\, a night market of local food vendors and community booths\, and a 
+ Magic Street Show to close the night. It runs Saturday\, January 23\, fro
+ m 3:00 to 8:00 PM on Balboa Street\, with the parade from 4:30 to 5:30 PM
+  and the Magic Street Show from 6:30 to 7:00 PM. Attendance is free\; fo
+END:VEVENT
+END:VCALENDAR

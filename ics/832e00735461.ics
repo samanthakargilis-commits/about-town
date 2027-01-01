@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:832e00735461@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270109T120000
+DTEND;TZID=America/Los_Angeles:20270109T140000
+SUMMARY:Vision Board Food Drive @ Nido's Backyard
+LOCATION:NIDO's BackYard\, NIDO's BackYard\, 104 Oak St\, Oakland\, CA 946
+ 07\, USA\, Oakland
+URL:https://luma.com/41a4gb77
+DESCRIPTION:Craft + Art · Oakland\nhttps://luma.com/41a4gb77\n\nCome craf
+ t your own vision board and support our THIRD ANNUAL Food Drive at Nido's
+  Backyard! Meet fellow makers\, share ideas\, and spend a relaxing aftern
+ oon surrounded by art\, laughter\, and good company. All ages and experie
+ nce levels are welcome! During this event we will be collecting food dona
+ tions for the East Oakland Collective. Please bring at least 3 non perish
+ able food items. What’s the De
+END:VEVENT
+END:VCALENDAR

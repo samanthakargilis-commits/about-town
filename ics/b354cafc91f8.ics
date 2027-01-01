@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b354cafc91f8@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270105T000000
+DTEND;TZID=America/Los_Angeles:20270105T020000
+SUMMARY:Film: Steal This Story\, Please!
+LOCATION:The Roxie Theater\, San Francisco\, San Francisco
+URL:https://ma.to/event/film-steal-this-story-please-05-jan-2027
+DESCRIPTION:Theatre\nhttps://ma.to/event/film-steal-this-story-please-05-j
+ an-2027\n\nSteal This Story\, Please! is one of six titles still on The R
+ oxie's calendar after appearing among its 15 most popular films of 2026. 
+ The January 5 screening features Amy Goodman in person.
+END:VEVENT
+END:VCALENDAR

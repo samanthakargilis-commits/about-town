@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9e16427d008f@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270107T000000
+DTEND;TZID=America/Los_Angeles:20270107T020000
+SUMMARY:Frogman Double Feature Roadshow
+LOCATION:San Francisco
+URL:https://ma.to/event/frogman-double-feature-roadshow-07-jan-2027
+DESCRIPTION:Weird & unusual + Writing\nhttps://ma.to/event/frogman-double-
+ feature-roadshow-07-jan-2027\n\nThe nationwide Frogman double-feature roa
+ dshow opens with its January 7 kickoff\, presenting the found-footage fil
+ ms Frogman and Frogman Returns as a one-night screening. Writer and direc
+ tor Anthony Cousins and members of the filmmaking team appear in person f
+ or an introduction and post-screening Q&A. The programme includes creatur
+ es\, props\, tour merchandise and an exclusive first look at The Kentu
+END:VEVENT
+END:VCALENDAR

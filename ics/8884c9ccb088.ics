@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8884c9ccb088@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270101T170000
+DTEND;TZID=America/Los_Angeles:20270101T210000
+SUMMARY:QUEER Opening Reception
+LOCATION:MAG Galleries\, 3931 18th St\, San Francisco\, CA\, San Francisco
+URL:https://ma.to/event/queer-opening-reception-01-jan-2027
+DESCRIPTION:Gay / queer + Museum exhibits\nhttps://ma.to/event/queer-openi
+ ng-reception-01-jan-2027\n\nOpening reception for QUEER\, a group exhibit
+ ion with works by Joseph Abbati\, Emilie Dashe\, Gregory Climer and Jun Y
+ ang. The reception takes place at MAG Galleries in the Castro in conjunct
+ ion with Castro ArtWalk.
+END:VEVENT
+END:VCALENDAR

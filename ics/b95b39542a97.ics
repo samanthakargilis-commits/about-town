@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b95b39542a97@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270102T183000
+DTEND;TZID=America/Los_Angeles:20270102T203000
+SUMMARY:Bar Bingo at The Scarlet Fox
+LOCATION:The Scarlet Fox\, 1690 Hayes St\, San Francisco
+URL:https://ma.to/event/bar-bingo-at-the-scarlet-fox-02-jan-2027
+DESCRIPTION:Theatre\nhttps://ma.to/event/bar-bingo-at-the-scarlet-fox-02-j
+ an-2027\n\nBar bingo every Saturday from 6:30 to 8:30 PM at The Scarlet F
+ ox\, a wine bar at 1690 Hayes St between Central and Lyon in NoPA. Play i
+ s free\, and prizes are awarded every round. Hosted by San Francisco Triv
+ ia & Bingo.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a9eb767fcc4a@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270107T150000
+DTEND;TZID=America/Los_Angeles:20270107T190000
+SUMMARY:CATALYST | Art Exhibition Opening Reception
+LOCATION:Punk Majesty\, 1124 Sutter St San Francisco\, San Francisco
+URL:https://partiful.com/e/y0z9sh2QNB2v3QhikyG1
+DESCRIPTION:Museum exhibits + Art\nhttps://partiful.com/e/y0z9sh2QNB2v3Qhi
+ kyG1\n\nKick off 2027 at CATALYST\, featuring eight independent artists\,
+  underground art\, & rock ’n’ roll fashion at Punk Majesty’s SF sho
+ wroom. A new year brings bold new perspectives and creative possibilities
+ . Kick off 2027 immersed in independent art\, underground culture and cre
+ ative community at Punk Majesty. Join us during the First Thursday Art Wa
+ lk for the opening reception of CATALYST\, a group exh
+END:VEVENT
+END:VCALENDAR

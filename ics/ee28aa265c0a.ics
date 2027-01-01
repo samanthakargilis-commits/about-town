@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ee28aa265c0a@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270109T120000
+DTEND;TZID=America/Los_Angeles:20270109T150000
+SUMMARY:Three Kings Day Fiesta (Oakland)
+LOCATION:Peralta Hacienda Historical Park\, 2465 34th Ave.\, Oakland\, CA\
+ , Oakland
+URL:https://sf.funcheap.com/kings-day-fiesta-oakland/
+DESCRIPTION:Oakland\nhttps://sf.funcheap.com/kings-day-fiesta-oakland/\n\n
+ Close out the holiday season at our annual Three Kings Day Fiesta\, a cul
+ tural celebration for the whole neighborhood. Bring the family\, raise a 
+ cup of Mexican hot chocolate\, and start the new year together. There wil
+ l be slices of Rosca de Reyes\, the traditional holiday ...
+END:VEVENT
+END:VCALENDAR

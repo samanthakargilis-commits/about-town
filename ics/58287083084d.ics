@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:58287083084d@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270201T190000
+DTEND;TZID=America/Los_Angeles:20270201T203000
+SUMMARY:Daniel Grossman – Spies\, Lies & Diplomacy
+LOCATION:JCCSF\, 3200 California Street\, San Francisco
+URL:https://www.jccsf.org/event/daniel-grossman-spies-lies-diplomacy/
+DESCRIPTION:New in your area\nhttps://www.jccsf.org/event/daniel-grossman-
+ spies-lies-diplomacy/\n\nFormer U.S. diplomat Daniel Grossman shares stor
+ ies of KGB surveillance\, encounters with Putin and the courageous fight 
+ for Soviet Jews’ freedom.
+END:VEVENT
+END:VCALENDAR

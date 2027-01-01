@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:148feebfd00b@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270131T120000
+DTEND;TZID=America/Los_Angeles:20270131T140000
+SUMMARY:January 2027 Bookclub Discussion: The Handmaid’s Tale — Margar
+ et Atwood
+LOCATION:Ghost Town Brewing - West Oakland Brewery & Taproom\, 1960 Adelin
+ e St\, Oakland\, CA 94607\, USA\, Oakland\, CA Oakland\, Oakland
+URL:https://www.meetup.com/books-brew-oakland/events/317914948/
+DESCRIPTION:⭐ Margaret Atwood · Discourse + Reading · Oakland\nhttps:/
+ /www.meetup.com/books-brew-oakland/events/317914948/\n\n**Our January Boo
+ k Has Been Chosen!** 📚 Thanks to everyone who voted! Our first Books &
+  Brew read of 2027 is: ***The Handmaid’s Tale — Margaret Atwood*** Gr
+ ab a copy\, start reading\, and join us for a thought-provoking conversat
+ ion as we kick off the new year! **About the Book** In the Republic of Gi
+ lead\, a totalitarian regime that has replaced the United States governme
+ nt\, women have been stripped
+END:VEVENT
+END:VCALENDAR

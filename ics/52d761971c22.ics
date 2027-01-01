@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:52d761971c22@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270203T190000
+DTEND;TZID=America/Los_Angeles:20270203T200000
+SUMMARY:Matt Abrahams with Tina Seelig
+LOCATION:Kepler's Books\, 1010 El Camino Real Menlo Park\, CA\, 94025\, Me
+ nlo Park
+URL:https://www.keplers.org/upcoming-events-internal/abrahams
+DESCRIPTION:Reading + Art · Menlo Park\nhttps://www.keplers.org/upcoming-
+ events-internal/abrahams\n\n“Quick! What’s your take?” If that scen
+ ario makes your stomach drop\, you’re not alone. Join us as communicati
+ on expert Matt Abrahams helps us master the art of thinking on our feet a
+ nd speaking with confidence.
+END:VEVENT
+END:VCALENDAR

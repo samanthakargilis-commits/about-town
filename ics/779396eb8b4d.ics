@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:779396eb8b4d@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270117T140000
+DTEND;TZID=America/Los_Angeles:20270117T173000
+SUMMARY:SF Tea Rave II
+LOCATION:The Foundry SF\, The Foundry SF\, 1425 Folsom St\, San Francisco\
+ , CA 94103\, USA\, San Francisco
+URL:https://luma.com/sftearave2
+DESCRIPTION:Weird & unusual + Art\nhttps://luma.com/sftearave2\n\nTwo frie
+ nds\, Arielle Zuckerberg (AZ) and Mike Wang (ZM) dreamed something they t
+ hought would bring joy in San Francisco and turned out to be "pretty\, pr
+ etty" great! The first SF Tea Rave was a huge success! Turns out you can 
+ just DO THINGS! (P.S. the “secret” also got out: AZ is an amazing DJ\
+ , pure vibes). We're running it back in the new year. We got 200 people t
+ o attend in just 7 days... what is
+END:VEVENT
+END:VCALENDAR

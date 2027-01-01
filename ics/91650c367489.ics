@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:91650c367489@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T203000
+DTEND;TZID=America/Los_Angeles:20270101T223000
+SUMMARY:Marshall Law
+LOCATION:Pioneer Saloon\, 2925 Woodside Road\, Woodside
+URL:https://www.pioneersaloonmusic.com/events/w98s3d8t4etwtf54xm86ajy9t6hg
+ hd
+DESCRIPTION:Concerts · Woodside\nhttps://www.pioneersaloonmusic.com/event
+ s/w98s3d8t4etwtf54xm86ajy9t6hghd\n\nStay updated with the latest events i
+ n Palo Alto. Explore our comprehensive calendar featuring local festivals
+ \, concerts\, workshops\, and more. Plan your visit with Destination Palo
+  Alto.
+END:VEVENT
+END:VCALENDAR

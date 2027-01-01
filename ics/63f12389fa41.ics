@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:63f12389fa41@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270101T190000
+DTEND;TZID=America/Los_Angeles:20270101T223000
+SUMMARY:SF’s Free New Year’s Day (Jan 1) Comedy Night + Happy Hour All
+  Night 2027
+LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA\, San Fran
+ cisco
+URL:https://sf.funcheap.com/sfs-free-years-day-jan-1-comedy-night-happy-ho
+ ur-night-2027/
+DESCRIPTION:Comedy\nhttps://sf.funcheap.com/sfs-free-years-day-jan-1-comed
+ y-night-happy-hour-night-2027/\n\nSpend the first night of 2027 with The 
+ Function for two hilarious comedy shows and happy hour on holiday cocktai
+ ls all night New Year’s Day Comedy Night: Cheers to 2027! Start the New
+  Year right with big laughs\, delicious drinks\, and good vibes at The Fu
+ nction\, ...
+END:VEVENT
+END:VCALENDAR

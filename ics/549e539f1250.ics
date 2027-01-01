@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:549e539f1250@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270117T190000
+DTEND;TZID=America/Los_Angeles:20270117T210000
+SUMMARY:Single & Ready to Mingle - 50+
+LOCATION:Mog Asu Wine Bar & Bottle Shop\, 1 Blackfield Dr Ste 14\, Belvede
+ re Tiburon\, CA 94920\, USA\, Tiburon\, CA Tiburon\, Tiburon
+URL:https://www.meetup.com/iwanttodothatsf/events/317915192/
+DESCRIPTION:Tiburon\nhttps://www.meetup.com/iwanttodothatsf/events/3179151
+ 92/\n\nMeet new single friends\, 50+ at a fine venue! Make connections ea
+ sily with our FUN Mixer Game! Dress to impress and join us for a memorabl
+ e evening! **[TICKETS](https://www.eventbrite.com/e/marin-50-mixer-2027-t
+ ickets-2004622160846?aff=oddtdtcreator&keep_tld=true)**: $45 (early birds
+ ). $55 at the door (if space permits). These events often sell out\, so w
+ e recommend purchasing an advanced ticket **
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ff61828f59b7@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270115T200000
+DTEND;TZID=America/Los_Angeles:20270115T223000
+SUMMARY:Michiko Ogawa: Pancake Moon + Madalyn Merkey
+LOCATION:The Lab\, 2948 16th Street\, San Francisco\, California 94103\, U
+ nited States San Francisco\, San Francisco
+URL:https://dice.fm/event/6b2c6854d87d86000133b727
+DESCRIPTION:Musical theatre + Spirituality\nhttps://dice.fm/event/6b2c6854
+ d87d86000133b727\n\n*Pancake Moon* began at a time when I was thinking ab
+ out light as particles — the double-slit experiment\, and the possibili
+ ty of several worlds overlapping at once. Its layers were made separately
+ \, on different days and in different places: field recordings from Joshu
+ a Tree National Park and from a studio and the U-Bahn in Berlin\, organ\,
+  synthesizer\, shō. Each was improvised alone\, sharing only a 
+END:VEVENT
+END:VCALENDAR

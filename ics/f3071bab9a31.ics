@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f3071bab9a31@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270115T190000
+DTEND;TZID=America/Los_Angeles:20270115T203000
+SUMMARY:“Mortified Live” 21st Anniversary Show at Sketchfest
+LOCATION:The Barbary Stage\, 215 Jackson Street\, San Francisco\, CA 94111
+ \, San Francisco
+URL:https://sf.funcheap.com/mortified-live-21st-anniversary-show-at-sketch
+ fest-sf/
+DESCRIPTION:Comedy + Theatre\nhttps://sf.funcheap.com/mortified-live-21st-
+ anniversary-show-at-sketchfest-sf/\n\nAs heard on The Mortified Podcast\,
+  & seen on Netflix’s Mortified Nation\, check out Mortified – the nat
+ ional comedy/storytelling sensation live! Hear adults share their actual\
+ , embarrassing\, & hilarious teen diaries live in front of total stranger
+ s. Check out the hilarious comedy/storytelling phenomenon that’s been .
+ ..
+END:VEVENT
+END:VCALENDAR

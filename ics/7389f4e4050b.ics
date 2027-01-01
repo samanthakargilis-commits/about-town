@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7389f4e4050b@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:R&B and Ribs NYD 2027 Day Party at 1015 Folsom
+LOCATION:1015 Folsom\, 1015 Folsom St\, San Francisco\, CA\, San Francisco
+URL:https://sf.funcheap.com/rb-ribs-nyd-2027-day-party-1015-folsom-sf/
+DESCRIPTION:Gay / queer\nhttps://sf.funcheap.com/rb-ribs-nyd-2027-day-part
+ y-1015-folsom-sf/\n\nEase into 2027 with an afternoon of R&B\, dancing an
+ d barbecue in SoMa. R&B and Ribs returns for New Year’s Day on Friday\,
+  January 1 from 2 to 7pm\, and this year it moves indoors to 1015 Folsom 
+ because of the rain forecast\, so do ...
+END:VEVENT
+END:VCALENDAR

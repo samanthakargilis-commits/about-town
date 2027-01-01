@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:448d2bc87ced@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270127T180000
+DTEND;TZID=America/Los_Angeles:20270127T220000
+SUMMARY:2027 Public Domain Film Contest Screening & Party
+LOCATION:Internet Archive\, 300 Funston Avenue\, San Francisco\, CA 94118 
+ San Francisco\, San Francisco
+URL:https://www.eventbrite.com/e/2027-public-domain-film-contest-screening
+ -party-tickets-2006226136380
+DESCRIPTION:Weird & unusual\nhttps://www.eventbrite.com/e/2027-public-doma
+ in-film-contest-screening-party-tickets-2006226136380\n\nJoin us for a re
+ d-carpet screening of winning films & honorable mentions from the Interne
+ t Archive's 2027 Public Domain Film Contest.
+END:VEVENT
+END:VCALENDAR

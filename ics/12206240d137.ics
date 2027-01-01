@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:12206240d137@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T213000
+DTEND;TZID=America/Los_Angeles:20270103T013000
+SUMMARY:Save the Vinyl: All-Vinyl Night
+LOCATION:Arcana\, San Francisco
+URL:https://ma.to/event/save-the-vinyl-all-vinyl-night-02-jan-2027
+DESCRIPTION:New in your area\nhttps://ma.to/event/save-the-vinyl-all-vinyl
+ -night-02-jan-2027\n\nAn all-vinyl DJ night in the greenhouse at Arcana\,
+  featuring Jose Toro with house grooves\, breaks and other rare remixes. 
+ The event runs from 9:30pm to 1:30am\, with no cover charge.
+END:VEVENT
+END:VCALENDAR

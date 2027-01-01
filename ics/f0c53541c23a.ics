@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f0c53541c23a@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270102T030000
+SUMMARY:Sunset Sound System After-Party
+LOCATION:The Great Northern\, 119 Utah St.\, San Francisco\, San Francisco
+URL:https://ma.to/event/sunset-sound-system-nyd-after-party-01-jan-2027
+DESCRIPTION:Fairs & festivals\nhttps://ma.to/event/sunset-sound-system-nyd
+ -after-party-01-jan-2027\n\nSunset Sound System hosts its New Year’s Da
+ y after-party following IT’S A NEW DAY / BOC Block Party. The 21+ event
+  at The Great Northern runs 8pm–3am with Nicolas Lutz\; Still Rollin’
+  (Stacy Christine & DJ Kerry)\; Call & Response (Tooth\, 93FM\, & Garriso
+ n)\; TK b2b Dave Aju\; and Solar & Galen. A Sunset-only or combo ticket i
+ s required for entry\; a Sunset-only ticket does not include the block pa
+ rty. 
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4e3e9c91069b@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270101T170000
+DTEND;TZID=America/Los_Angeles:20270101T200000
+SUMMARY:Castro Art Walk
+LOCATION:Castro District\, 2324 Market St\, Ste B San Francisco\, San Fran
+ cisco
+URL:https://partiful.com/e/mTtjRMnDbE6mhQlduHBR
+DESCRIPTION:Gay / queer + Art\nhttps://partiful.com/e/mTtjRMnDbE6mhQlduHBR
+ \n\nThe January 1 Castro Art Walk runs from 5:00 to 8:00 pm. Nine partici
+ pating galleries and local merchants stay open late to host special event
+ s\, highlighting local and international artists. Guided and self-guided 
+ tours are available. The guided tour begins at 5:00 pm at stop #1\, The P
+ hotobooth Museum\, 2275 Market St. Participating locations: 1. The Photob
+ ooth Museum\, 2275 Market St.\; 2. Art House
+END:VEVENT
+END:VCALENDAR

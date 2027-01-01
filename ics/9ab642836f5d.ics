@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9ab642836f5d@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270116T180000
+DTEND;TZID=America/Los_Angeles:20270116T200000
+SUMMARY:Ballet of Lights
+LOCATION:
+URL:https://feverup.com/m/188731/reviews/
+DESCRIPTION:Theatre\nhttps://feverup.com/m/188731/reviews/\n\nBallet of Li
+ ghts Ballet of Lights will present a captivating new take on Tchaikovsky
+ ’s The Sleeping Beauty at San Francisco’s Brava Theater Center. Audie
+ nces can enjoy the timeless ballet transformed through graceful classical
+  choreography and stunning LED-illuminated costumes. Ballet of Lights: Sl
+ eeping Beauty in a Sparkling Show - 4.1877 · 325 reviews January 16\, 20
+ 27 6:00 PM + more dates Brava 
+END:VEVENT
+END:VCALENDAR

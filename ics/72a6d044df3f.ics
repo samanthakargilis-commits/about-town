@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:72a6d044df3f@bay-events
+DTSTAMP:20270101T211038Z
+DTSTART;TZID=America/Los_Angeles:20270103T200000
+DTEND;TZID=America/Los_Angeles:20270103T230000
+SUMMARY:Lord Huron | Live @ Fox Theater\, Oakland
+LOCATION:Fox Theater\, 1807 Telegraph Avenue Oakland\, Oakland
+URL:https://partiful.com/e/oT39natGfkwOKKGT9t1s
+DESCRIPTION:Theatre · Oakland\nhttps://partiful.com/e/oT39natGfkwOKKGT9t1
+ s\n\nLord Huron live at Fox Theater in Oakland on Sunday\, January 3. 
+ 🎶 Folk · Indie 🏟️ 2\,800-capacity venue 🎟️ You need a ticke
+ t from Ticketmaster to get in. RSVP here to get a reminder before the sho
+ w and see who's going.
+END:VEVENT
+END:VCALENDAR

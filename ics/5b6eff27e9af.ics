@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5b6eff27e9af@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270101T060000
+DTEND;TZID=America/Los_Angeles:20270101T080000
+SUMMARY:New Year's Day: Sunrise Street Fest
+LOCATION:11th Street btwn. Folsom & Harrison\, Folsom St San Francisco\, S
+ an Francisco
+URL:https://partiful.com/e/abdyGI2FXkNuLyk95YzF
+DESCRIPTION:Gay / queer + Fairs & festivals\nhttps://partiful.com/e/abdyGI
+ 2FXkNuLyk95YzF\n\n"History is being made on 11th Street! This New Year's 
+ Day\, San Francisco's nightlife community comes together to create the fi
+ rst-ever block party and music festival on 11th Street. For one day only\
+ , the heart of the city's entertainment district transforms into a massiv
+ e open-air celebration featuring 100+ DJs\, 8 stages\, food trucks\, loca
+ l vendors\, and thousands of music lovers welcoming the fir
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d63331abfabd@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T180000
+DTEND;TZID=America/Los_Angeles:20270101T210000
+SUMMARY:Downtown Los Altos
+LOCATION:Downtown Los Altos\, Main and State Streets\, Los Altos
+URL:https://business.losaltoschamber.org/events/details/los-altos-first-fr
+ iday-01-01-2027-2163
+DESCRIPTION:Concerts · Los Altos\nhttps://business.losaltoschamber.org/ev
+ ents/details/los-altos-first-friday-01-01-2027-2163\n\nA monthly evening 
+ event in downtown Los Altos where shops and restaurants extend their hour
+ s\, offering special activities\, refreshments\, and live music on the st
+ reets.
+END:VEVENT
+END:VCALENDAR

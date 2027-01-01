@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3b2068daceed@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270114T150000
+DTEND;TZID=America/Los_Angeles:20270114T170000
+SUMMARY:Haight-Ashbury Walking Tour With a Local Poet on the Human Be-In
+ ’s 60th Anniversary
+LOCATION:Meet in front of 1377 Haight Street\, 1377 Haight Street\, San Fr
+ ancisco\, San Francisco
+URL:https://sf.funcheap.com/haightashbury-walking-tour-local-poet-human-be
+ ins-60th-anniversary/
+DESCRIPTION:Writing + Theatre\nhttps://sf.funcheap.com/haightashbury-walki
+ ng-tour-local-poet-human-beins-60th-anniversary/\n\nOn January 14\, 1967\
+ , the Human Be-In filled Golden Gate Park and set the stage for the Summe
+ r of Love. Sixty years later to the day\, walk the neighborhood behind it
+  with someone who is part of its creative community today. Your guide is 
+ a poet\, ...
+END:VEVENT
+END:VCALENDAR

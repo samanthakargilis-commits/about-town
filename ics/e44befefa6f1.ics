@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e44befefa6f1@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270101T190000
+DTEND;TZID=America/Los_Angeles:20270101T210000
+SUMMARY:Top 9 NYE Picks in the Bay Area
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/1653192/
+DESCRIPTION:Craft + Comedy · Featured on Funcheap\nhttps://sf.funcheap.co
+ m/city-guide/1653192/\n\nThe spectacular\, the free\, and the nights you 
+ will actually remember. FREE SF Fireworks at Midnight Midnight\, Ferry Bu
+ ilding / Pier 14 The classic SF midnight\, free from the Embarcadero. FRE
+ E 7P Free 7pm Comedy at The Function 7pm\, 1414 Market St. Start free\, l
+ augh early\, still make midnight anywhere. FREE 15+ No Cover Bars All nig
+ ht\, SF + Oakland Skip the cover charge\, DJs and toasts included. FR
+END:VEVENT
+END:VCALENDAR

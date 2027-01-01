@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6c77699cf84e@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270102T110000
+DTEND;TZID=America/Los_Angeles:20270102T130000
+SUMMARY:New Years Day Hike & Picnic
+LOCATION:Rodeo beach costal trailhead\, Parking Lot\, Fort Cronkhite\, 110
+ 50 Mitchell Rd\, Mill Valley\, CA 94941\,\, Mill valley\, CA Mill valley\
+ , Mill valley
+URL:https://www.meetup.com/sf-conscious-womens-hiking-group/events/3179964
+ 01/
+DESCRIPTION:Meditation + Spirituality · Mill valley\nhttps://www.meetup.c
+ om/sf-conscious-womens-hiking-group/events/317996401/\n\nWeather permitti
+ ng! if too much rain\, we'll postpone for another day Let's gather for th
+ e new year in nature and with intention! We'll meet in the parking lot at
+  the Rodeo Beach Trailhead on Mitchell Road in the Marin Headlands (Mill 
+ Valley\, CA). Our hike will bring us through the beautiful Marin Headland
+ s with coastal views and a labyrinth overlooking the Pacific Ocean. Labyr
+ inths are sacred spac
+END:VEVENT
+END:VCALENDAR

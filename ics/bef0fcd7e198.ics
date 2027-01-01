@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bef0fcd7e198@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270102T110000
+DTEND;TZID=America/Los_Angeles:20270102T180000
+SUMMARY:Free 2027 Admission to SF’s Letterform Archive
+LOCATION:Letterform Archive\, 2325 Third Street\, Floor 4R\, San Francisco
+ \, San Francisco
+URL:https://sf.funcheap.com/free-2027-admission-sfs-letterform-archive-sf/
+DESCRIPTION:New in your area\nhttps://sf.funcheap.com/free-2027-admission-
+ sfs-letterform-archive-sf/\n\nLetterform Archive\, San Francisco’s inte
+ rnationally recognized center for design and typography\, announces that 
+ admission will be free to all visitors throughout 2027. The initiative fo
+ llows the success of the Archive’s year-end fundraising campaign\, whic
+ h rallied new members and donors around a shared vision: making the ...
+END:VEVENT
+END:VCALENDAR

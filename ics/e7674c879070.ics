@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e7674c879070@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270103T100000
+DTEND;TZID=America/Los_Angeles:20270103T113000
+SUMMARY:Write With Friends - First Sunday
+LOCATION:Haus Coffee\, Haus Coffee\, 3086 24th St\, San Francisco\, CA 941
+ 10\, USA\, San Francisco
+URL:https://luma.com/hb0vqj7e
+DESCRIPTION:Comedy\nhttps://luma.com/hb0vqj7e\n\nWrite With Friends is a f
+ un new way to connect and meet people from around the Bay\, through writi
+ ng! We'll start with a fun introduction game. Then there will be a writin
+ g activity where everyone writes for 30 minutes and afterwards and then b
+ reak into small groups of 2-3 to share what we each wrote. Everyone is fr
+ ee to connect and socialize for the remainder of the event. This meetup i
+ s meant to 
+END:VEVENT
+END:VCALENDAR

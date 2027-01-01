@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bb60250ede8c@bay-events
+DTSTAMP:20270101T211034Z
+DTSTART;TZID=America/Los_Angeles:20270107T170000
+DTEND;TZID=America/Los_Angeles:20270107T220000
+SUMMARY:Downtown First Thursdays with Ruby Ibarra x Fijiana | Jan 7\, 2027
+LOCATION:Natoma Cabana\, 90 Natoma Street\, San Francisco\, CA 94105 San F
+ rancisco\, San Francisco
+URL:https://www.eventbrite.com/e/downtown-first-thursdays-with-ruby-ibarra
+ -x-fijiana-jan-7-2027-tickets-2006213124461
+DESCRIPTION:Gay / queer + Camp & Halloween · Thursday evening\nhttps://ww
+ w.eventbrite.com/e/downtown-first-thursdays-with-ruby-ibarra-x-fijiana-ja
+ n-7-2027-tickets-2006213124461\n\nDowntown's free monthly street party ki
+ cks off 2027 with Bay Area rapper Ruby Ibarra and the Balikbayans\, plus 
+ Fijiana\, DJs\, drag\, food trucks\, and bingo on 2nd Street. It is one o
+ f the liveliest free nights downtown. The party runs Thursday\, January 7
+ \, from 5:00 to 10:00 PM on 2nd Street between Market and Howard\, with R
+ uby Ibarra on from 8:00 to 9:00 PM. It is free and all ages with an RSVP.
+  Thi
+END:VEVENT
+END:VCALENDAR

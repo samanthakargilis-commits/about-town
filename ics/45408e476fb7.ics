@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:45408e476fb7@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270107T173000
+DTEND;TZID=America/Los_Angeles:20270107T193000
+SUMMARY:Domus Californicus Reception
+LOCATION:Wessling Contemporary\, San Francisco
+URL:https://ma.to/event/domus-californicus-reception-07-jan-2027
+DESCRIPTION:Museum exhibits + Art · Thursday evening\nhttps://ma.to/event
+ /domus-californicus-reception-07-jan-2027\n\nWessling Contemporary presen
+ ts the opening reception for the group invitational "Domus Californicus |
+  Some Call It Home" on Thursday\, January 7\, 2027\, starting at 5:30 PM.
+  The exhibition remains on view through February 13\, 2027. It features w
+ ork by California artists Daniel Chen\, Jonathan Crow\, Jeff Dikio\, Don 
+ Hershman\, Michael McConnell\, Linda Pouliot\, and Randall Sexton. The se
+ ven artists explo
+END:VEVENT
+END:VCALENDAR

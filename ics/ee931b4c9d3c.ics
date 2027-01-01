@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ee931b4c9d3c@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270101T090000
+DTEND;TZID=America/Los_Angeles:20270101T110000
+SUMMARY:San Francisco Botanical Garden
+LOCATION:
+URL:https://sf.funcheap.com/city-guide/monthly-free-museum-days/
+DESCRIPTION:Featured on Funcheap\nhttps://sf.funcheap.com/city-guide/month
+ ly-free-museum-days/\n\nFREE Daily: 7:30–9 am (Enter via the Main Gate)
+  (Everyone) FREE Monthly: Second Tuesday of Every Month (Everyone) FREE H
+ oliday Admission: Thanksgiving\, Christmas & New Year’s Day (Everyone) 
+ FREE Admission for San Francisco Residents (Every Day with Valid ID) One 
+ of the most diverse gardens in the world\, the San Francisco Botanical Ga
+ rden is a beautiful 55-acre urban oasis in Golden Gate Park\, feat
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f8b6df3bfa43@bay-events
+DTSTAMP:20270101T211036Z
+DTSTART;TZID=America/Los_Angeles:20270105T183000
+DTEND;TZID=America/Los_Angeles:20270105T203000
+SUMMARY:TWELFTH NIGHT (on Twelfth Night)
+LOCATION:Standard Deviant Brewing\, 280 14th St San Francisco\, San Franci
+ sco
+URL:https://partiful.com/e/131taFoujlawzeVtBPso
+DESCRIPTION:Theatre\nhttps://partiful.com/e/131taFoujlawzeVtBPso\n\nGrab a
+  drink\, grab a friend\, come celebrate twelfth night with us! FREE Shake
+ speare\, in a bar. No director\, one rehearsal\, lots of laughs. Show up 
+ early to secure a seat\, see some bear baiting\, and share a toast with u
+ s!
+END:VEVENT
+END:VCALENDAR

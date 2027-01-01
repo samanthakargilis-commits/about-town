@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fe2d7cdd55c1@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270112T173000
+DTEND;TZID=America/Los_Angeles:20270112T210000
+SUMMARY:Sergey Levine: Long Horizon Sessions
+LOCATION:Founders\, Inc. | San Francisco Lab\, Founders\, Inc. | San Franc
+ isco Lab\, 2 Marina Blvd B300\, San Francisco\, CA 94123\, USA\, San Fran
+ cisco
+URL:https://luma.com/artifi-lwfv
+DESCRIPTION:Discourse\nhttps://luma.com/artifi-lwfv\n\nLong Horizon Sessio
+ ns are curated\, invite-only firesides with the people building the front
+ ier of AI. The series grew out of Long Horizon\, Encord's Physical AI con
+ ference. Each episode is accompanied by: Private chef Open bar with mixol
+ ogist Exclusive networking sessions For our first session we're joined by
+  Sergey Levine\, co-founder of Physical Intelligence and professor at UC 
+ Berkeley. He's one 
+END:VEVENT
+END:VCALENDAR

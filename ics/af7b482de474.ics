@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af7b482de474@bay-events
+DTSTAMP:20270101T211035Z
+DTSTART;TZID=America/Los_Angeles:20270107T200000
+DTEND;TZID=America/Los_Angeles:20270107T213000
+SUMMARY:I Am Not a Spy: Magic Show
+LOCATION:Great Star Theater\, Chinatown\, San Francisco\, San Francisco
+URL:https://ma.to/event/i-am-not-a-spy-magic-show-07-jan-2027
+DESCRIPTION:Weird & unusual + Comedy · Thursday evening\nhttps://ma.to/ev
+ ent/i-am-not-a-spy-magic-show-07-jan-2027\n\nThe 90-minute show blends co
+ medy\, magic and mind reading around a noir spy story. It includes a tick
+ ing time bomb that is fake\, and it won the Take the Stage Award at Holly
+ wood Fringe. The show is suitable for ages 8 and up and includes flashing
+  lights. Tickets are available\; doors open at 7pm for the 8pm performanc
+ e.
+END:VEVENT
+END:VCALENDAR

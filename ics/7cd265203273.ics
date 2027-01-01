@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//About Town//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7cd265203273@bay-events
+DTSTAMP:20270101T211037Z
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270101T220000
+SUMMARY:Mike Dillon & Punkadelick
+LOCATION:Ivy Room\, 860 San Pablo Av\, Albany\, CA\, Albany
+URL:https://ma.to/event/mike-dillon-punkadelick-2027-01-01
+DESCRIPTION:Concerts · Albany\nhttps://ma.to/event/mike-dillon-punkadelic
+ k-2027-01-01\n\nMike Dillon & Punkadelick bring their live instrumental r
+ ock show to Ivy Room on New Year's Day. The trio features Mike Dillon on 
+ vibes and percussion\, Brian Haas on keys\, and Nikki Glaspie on drums\, 
+ and is behind the debut album Inflorescence. Its sound draws together Duk
+ e Ellington and Augustus Pablo with Parliament's freak-funk and Meat Pupp
+ ets punk. Doors open at 7:30 PM and the show starts at
+END:VEVENT
+END:VCALENDAR
